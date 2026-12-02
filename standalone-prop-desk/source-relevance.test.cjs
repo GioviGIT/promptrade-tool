@@ -7,6 +7,7 @@ test('Namesakes cannot become Apex or Lucid sources; official subdomains and ind
  a.equal(R.relevant({url:'https://support.lucidtrading.com/en/articles/123',title:'LucidPro payouts'},lucid),true);
  a.equal(R.relevant({url:'https://reviews.example/apex-trader-funding',title:'Apex Trader Funding 50K EOD evaluation price'},apex),true);
  a.equal(R.relevant({url:'https://reviews.example/lucid-pro',title:'LucidPro Futures rules'},lucid),true);
+ a.equal(R.relevant({url:'https://propdesknews.com/firms/lucid-trading/promo-code/',title:'Lucid promo code'},lucid),true);
  a.equal(R.relevant({url:'https://apextraderfunding.com.fake.example/',title:'Home'},apex),false);
  a.equal(R.relevant({url:'https://dash.lucidtrading.com/login',title:'Dashboard'},lucid),false);
 });

@@ -11,7 +11,8 @@ function relevant(result,f,official=[]){const url=result.url||result.source;if(!
  const text=[url,result.title,result.sourceName,result.description].join(' '),n=norm(text),k=key(f);
  const names={apex:['apextraderfunding'],lucid:['lucidtrading','lucidpro','lucidflex','luciddaily'],mff:['myfundedfutures','mffu'],tradeify:['tradeify']}[k];
  const words=String(f.name||f.company||f.companyKey||'').toLowerCase().split(/\W+/).filter(x=>x.length>2&&!['futures','trading','funding','trader','markets'].includes(x));
- return (names?names.some(x=>n.includes(x)):words.length>0&&words.every(x=>n.includes(norm(x))))&&sector([result.title,result.sourceName,result.description,new URL(url).pathname].join(' '));
+ const context=[result.title,result.sourceName,result.description,new URL(url).pathname].join(' ');
+ return (names?names.some(x=>n.includes(x)):words.length>0&&words.every(x=>n.includes(norm(x))))&&(sector(context)||!!names&&/promo[ -]?code|discount[ -]?code|coupon/i.test(context));
 }
 function candidate(result){return tradableURL(result.url||result.source)&&sector([result.url,result.title,result.sourceName,result.description].join(' '));}
 function namedSection(o,p){return ['tradedeskhq.io','pickmyfuturesprop.com'].some(d=>inside(host(o.source),d))&&tradableURL(o.source)&&norm(o.company)===norm(p.company)&&norm(o.plan)===norm(p.plan)&&sector(o.sourceName);}

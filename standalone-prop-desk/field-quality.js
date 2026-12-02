@@ -13,6 +13,8 @@ function check(o){
  if(!ev.trim())return why('Evidenza non disponibile');
  if(['price','listPrice'].includes(field)){
   const n=number(v);if(!Number.isFinite(n)||n<=0)return why('Importo non valido');
+  if(field==='price'&&/expected cost per funded|pass rate|per \$1,000 of buying power/i.test(ev))return why('Stima di costo o rapporto, non prezzo di acquisto');
+  if(field==='price'&&[...ev.matchAll(/\$\s*(\d[\d,]*(?:\.\d{1,2})?)\s+less\b/gi)].some(m=>Math.abs(number(m[1])-n)<.005))return why('Differenza di prezzo, non prezzo di acquisto');
   if(new RegExp('\\$?'+n+'\\s*[kK]\\b').test(ev)&&!new RegExp('(?:\\$|USD\\s*)'+String(n).replace('.','\\.')+'(?![\\d.,]|\\s*[kK]\\b)').test(ev))return why('Size nominale, non prezzo');
   const amounts=[...ev.matchAll(/(?:\$|USD\s*)(\d[\d,]*(?:\.\d{1,2})?)(?!\d|\.\d)/g)].filter(m=>!/^\s*[kK]\b/.test(ev.slice(m.index+m[0].length))).map(m=>number(m[1]));
   if(!amounts.some(x=>Math.abs(x-n)<.005)&&!/"(?:price|currentPrice|finalPrice)"\s*:\s*\d/i.test(ev))return why('Importo non dimostrato dalla citazione; calcolo o selezione da verificare');
