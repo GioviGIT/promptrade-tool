@@ -1,0 +1,26 @@
+(function(root){'use strict';
+const known={apex:['apextraderfunding.com'],lucid:['lucidtrading.com'],mff:['myfundedfutures.com'],tradeify:['tradeify.co']};
+const norm=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'');
+function host(url){try{return new URL(url).hostname.toLowerCase();}catch{return '';}}
+const inside=(h,d)=>h===d||h.endsWith('.'+d);
+function key(f){const n=norm(f.companyKey||f.id||f.name||f.company).replace(/^found/,'');return ({apextraderfunding:'apex',lucidtrading:'lucid',myfundedfutures:'mff',mffbuilder:'mff'})[n]||n.replace(/^found/,'');}
+function domains(f){return known[key(f)]||[...(f.officialDomains||[]),...(f.sources||[]).filter(s=>s.sourceType!=='secondary').map(s=>host(s.url))].filter(Boolean);}
+function tradableURL(url){try{const u=new URL(url);return u.protocol==='https:'&&!/\.(?:png|jpe?g|gif|webp|svg|zip|woff2?)(?:$|\?)/i.test(u.pathname)&&!/\/(?:auth|login|signin|sign-in|signup|checkout|cart|dashboard)(?:\/|$)|\/buy\/?$/i.test(u.pathname)&&!/^dash\.|^dashboard\.|^dxfeed\./i.test(u.hostname);}catch{return false;}}
+const sector=s=>/futures|prop[\s_-]*(?:firm|trad)|funded[\s_-]*(?:trading|trader|account|futures)|evaluation|drawdown|payout|profit[\s_-]*target/i.test(String(s));
+function relevant(result,f,official=[]){const url=result.url||result.source;if(!tradableURL(url))return false;const h=host(url);if([...domains(f),...official.map(host)].some(d=>inside(h,d)))return true;
+ const text=[url,result.title,result.sourceName,result.description].join(' '),n=norm(text),k=key(f);
+ const names={apex:['apextraderfunding'],lucid:['lucidtrading','lucidpro','lucidflex','luciddaily'],mff:['myfundedfutures','mffu'],tradeify:['tradeify']}[k];
+ const words=String(f.name||f.company||f.companyKey||'').toLowerCase().split(/\W+/).filter(x=>x.length>2&&!['futures','trading','funding','trader','markets'].includes(x));
+ return (names?names.some(x=>n.includes(x)):words.length>0&&words.every(x=>n.includes(norm(x))))&&sector([result.title,result.sourceName,result.description,new URL(url).pathname].join(' '));
+}
+function candidate(result){return tradableURL(result.url||result.source)&&sector([result.url,result.title,result.sourceName,result.description].join(' '));}
+function namedSection(o,p){return ['tradedeskhq.io','pickmyfuturesprop.com'].some(d=>inside(host(o.source),d))&&tradableURL(o.source)&&norm(o.company)===norm(p.company)&&norm(o.plan)===norm(p.plan)&&sector(o.sourceName);}
+function clean(wide={},firms=[]){const matches=r=>{const f=firms.find(f=>key(f)===key(r));return f||{name:r.company||r.name||'',companyKey:r.companyKey};};
+ const sources=(wide.sources||[]).filter(r=>firms.some(f=>relevant(r,f))||candidate(r));
+ const byURL=new Map(sources.map(r=>[r.url,r]));
+ const plans=(wide.plans||[]).map(p=>({...p,observations:(p.observations||[]).filter(o=>relevant({...o,...byURL.get(o.source),url:o.source},matches(p))||namedSection(o,p))})).filter(p=>p.observations.length);
+ const signals=(wide.signals||[]).filter(r=>r.company?relevant(r,matches(r)):byURL.has(r.url||r.source)||candidate(r));
+ return {...wide,plans,sources,signals,sourceValidation:{removedSources:(wide.sources||[]).length-sources.length,policy:'Identità della società e settore prop trading; domini ufficiali distinti dagli omonimi'}};
+}
+const api={key,domains,tradableURL,sector,relevant,candidate,clean};if(typeof module==='object')module.exports=api;else root.DeskSourceRelevance=api;
+})(typeof window==='object'?window:globalThis);

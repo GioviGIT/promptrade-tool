@@ -232,231 +232,6 @@
           }
         },
         {
-          "field": "billing",
-          "value": "once",
-          "company": "Lucid Trading",
-          "plan": "LucidPro 50K · DLL ON / On Demand ON · da confermare",
-          "size": 50000,
-          "phase": "evaluation",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://damnpropfirms.com/trading-guides/lucid-trading-promo-vault-explained-permanent-access-to-discounts/",
-          "sourceName": "Lucid Trading Promo Vault Explained: Permanent Access to Discounts",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-12-02T12:31:35.174Z",
-          "publishedAt": "2026-04-07T02:59:28+00:00",
-          "contentUpdatedAt": "2026-07-26T11:25:28+00:00",
-          "evidence": "one-time fee",
-          "association": "ambiguous",
-          "status": "pending",
-          "quality": {
-            "ok": true
-          }
-        },
-        {
-          "field": "listPrice",
-          "value": 100000,
-          "company": "Lucid Trading",
-          "plan": "LucidPro 50K · DLL ON / On Demand ON · da confermare",
-          "size": 50000,
-          "phase": "evaluation",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://damnpropfirms.com/trading-guides/lucid-trading-promo-vault-explained-permanent-access-to-discounts/",
-          "sourceName": "Lucid Trading Promo Vault Explained: Permanent Access to Discounts",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-12-02T12:31:35.174Z",
-          "publishedAt": "2026-04-07T02:59:28+00:00",
-          "contentUpdatedAt": "2026-07-26T11:25:28+00:00",
-          "evidence": "Lucid Trading Promo Vault Explained: Permanent Access to Discounts\nSavings Example : A $100,000 LucidPro account saves $69.50 with the Vault discount.",
-          "association": "ambiguous",
-          "status": "pending",
-          "quality": {
-            "ok": true
-          }
-        },
-        {
-          "field": "price",
-          "value": 69.5,
-          "company": "Lucid Trading",
-          "plan": "LucidPro 50K · DLL ON / On Demand ON · da confermare",
-          "size": 50000,
-          "phase": "evaluation",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://damnpropfirms.com/trading-guides/lucid-trading-promo-vault-explained-permanent-access-to-discounts/",
-          "sourceName": "Lucid Trading Promo Vault Explained: Permanent Access to Discounts",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-12-02T12:31:35.174Z",
-          "publishedAt": "2026-04-07T02:59:28+00:00",
-          "contentUpdatedAt": "2026-07-26T11:25:28+00:00",
-          "evidence": "Lucid Trading Promo Vault Explained: Permanent Access to Discounts\nSavings Example : A $100,000 LucidPro account saves $69.50 with the Vault discount.",
-          "association": "ambiguous",
-          "status": "pending",
-          "conditions": {
-            "customer": "unknown",
-            "remainingUses": null,
-            "billing": "unknown"
-          },
-          "quality": {
-            "ok": true
-          }
-        },
-        {
-          "field": "price",
-          "value": 25000,
-          "company": "Lucid Trading",
-          "plan": "LucidPro 50K · DLL ON / On Demand ON · da confermare",
-          "size": 50000,
-          "phase": "evaluation",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://damnpropfirms.com/trading-guides/lucid-trading-promo-vault-explained-permanent-access-to-discounts/",
-          "sourceName": "Lucid Trading Promo Vault Explained: Permanent Access to Discounts",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-12-02T12:31:35.174Z",
-          "publishedAt": "2026-04-07T02:59:28+00:00",
-          "contentUpdatedAt": "2026-07-26T11:25:28+00:00",
-          "evidence": "Lucid Trading Promo Vault Explained: Permanent Access to Discounts / Account Types and Current Offers / Supported Account Plans\nLucid Trading offers three account options through the Promo Vault: LucidFlex , LucidPro , a",
-          "association": "ambiguous",
-          "status": "pending",
-          "ambiguity": "Più importi: ruolo del prezzo e opzione non univoci",
-          "quality": {
-            "ok": false,
-            "reason": "Importo non dimostrato dalla citazione; calcolo o selezione da verificare"
-          }
-        },
-        {
-          "field": "listPrice",
-          "value": 100000,
-          "company": "Lucid Trading",
-          "plan": "LucidPro 50K · DLL ON / On Demand ON · da confermare",
-          "size": 50000,
-          "phase": "evaluation",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://damnpropfirms.com/trading-guides/lucid-trading-promo-vault-explained-permanent-access-to-discounts/",
-          "sourceName": "Lucid Trading Promo Vault Explained: Permanent Access to Discounts",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-12-02T12:31:35.174Z",
-          "publishedAt": "2026-04-07T02:59:28+00:00",
-          "contentUpdatedAt": "2026-07-26T11:25:28+00:00",
-          "evidence": "Lucid Trading Promo Vault Explained: Permanent Access to Discounts / Account Types and Current Offers / Current Promotions\nFor instance, a $100,000 LucidPro account can save you about $69.50 per attempt when taking advan",
-          "association": "matched",
-          "status": "pending",
-          "quality": {
-            "ok": true
-          }
-        },
-        {
-          "field": "price",
-          "value": 69.5,
-          "company": "Lucid Trading",
-          "plan": "LucidPro 50K · DLL ON / On Demand ON · da confermare",
-          "size": 50000,
-          "phase": "evaluation",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://damnpropfirms.com/trading-guides/lucid-trading-promo-vault-explained-permanent-access-to-discounts/",
-          "sourceName": "Lucid Trading Promo Vault Explained: Permanent Access to Discounts",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-12-02T12:31:35.174Z",
-          "publishedAt": "2026-04-07T02:59:28+00:00",
-          "contentUpdatedAt": "2026-07-26T11:25:28+00:00",
-          "evidence": "Lucid Trading Promo Vault Explained: Permanent Access to Discounts / Account Types and Current Offers / Current Promotions\nFor instance, a $100,000 LucidPro account can save you about $69.50 per attempt when taking advan",
-          "association": "matched",
-          "status": "pending",
-          "conditions": {
-            "customer": "unknown",
-            "remainingUses": null,
-            "billing": "unknown"
-          },
-          "quality": {
-            "ok": true
-          }
-        },
-        {
-          "field": "listPrice",
-          "value": 11.2,
-          "company": "Lucid Trading",
-          "plan": "LucidPro 50K · DLL ON / On Demand ON · da confermare",
-          "size": 50000,
-          "phase": "evaluation",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://damnpropfirms.com/trading-guides/lucid-trading-promo-vault-explained-permanent-access-to-discounts/",
-          "sourceName": "Lucid Trading Promo Vault Explained: Permanent Access to Discounts",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-11-07T16:43:08.520Z",
-          "publishedAt": "2026-04-07T02:59:28+00:00",
-          "contentUpdatedAt": "2026-07-26T11:25:28+00:00",
-          "evidence": "Lucid Trading Promo Vault Explained: Permanent Access to Discounts / Benefits of Using the Promo Vault / Plan Your Account Scaling\nWith permanent discounts ranging from 30% to 50%, you can work toward Lucid Trading s lim",
-          "association": "matched",
-          "status": "pending"
-        },
-        {
-          "field": "price",
-          "value": 10,
-          "company": "Lucid Trading",
-          "plan": "LucidPro 50K · DLL ON / On Demand ON · da confermare",
-          "size": 50000,
-          "phase": "evaluation",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://damnpropfirms.com/trading-guides/lucid-trading-promo-vault-explained-permanent-access-to-discounts/",
-          "sourceName": "Lucid Trading Promo Vault Explained: Permanent Access to Discounts",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-11-07T16:43:08.520Z",
-          "publishedAt": "2026-04-07T02:59:28+00:00",
-          "contentUpdatedAt": "2026-07-26T11:25:28+00:00",
-          "evidence": "Lucid Trading Promo Vault Explained: Permanent Access to Discounts / Benefits of Using the Promo Vault / Plan Your Account Scaling\nWith permanent discounts ranging from 30% to 50%, you can work toward Lucid Trading s lim",
-          "association": "matched",
-          "status": "pending",
-          "conditions": {
-            "customer": "unknown",
-            "remainingUses": null,
-            "billing": "unknown"
-          }
-        },
-        {
-          "field": "onDemand",
-          "value": "true",
-          "company": "Lucid Trading",
-          "plan": "LucidPro 50K · DLL ON / On Demand ON · da confermare",
-          "size": 50000,
-          "phase": "funded",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://damnpropfirms.com/trading-guides/lucid-trading-promo-vault-explained-permanent-access-to-discounts/",
-          "sourceName": "Lucid Trading Promo Vault Explained: Permanent Access to Discounts",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-11-07T16:43:08.520Z",
-          "publishedAt": "2026-04-07T02:59:28+00:00",
-          "contentUpdatedAt": "2026-07-26T11:25:28+00:00",
-          "evidence": "Lucid Trading offers three account options through the Promo Vault: LucidFlex , LucidPro , and LucidDirect . These plans accommodate account balances of $25,000, $50,000, $100,000, and $150,000 [7] [2",
-          "association": "ambiguous",
-          "status": "pending",
-          "origin": "local-model"
-        },
-        {
           "field": "onDemand",
           "value": true,
           "company": "Lucid Trading",
@@ -479,358 +254,6 @@
           "quality": {
             "ok": true
           }
-        },
-        {
-          "field": "days",
-          "value": "missing",
-          "company": "Lucid Trading",
-          "plan": "LucidPro 50K · DLL ON / On Demand ON · da confermare",
-          "size": 50000,
-          "phase": "evaluation",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://damnpropfirms.com/trading-guides/lucid-trading-promo-vault-explained-permanent-access-to-discounts/",
-          "sourceName": "Lucid Trading Promo Vault Explained: Permanent Access to Discounts",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-11-06T15:49:37.273Z",
-          "publishedAt": "2026-04-07T02:59:28+00:00",
-          "contentUpdatedAt": "2026-07-26T11:25:28+00:00",
-          "evidence": "Lucid Trading offers three account options through the Promo Vault: LucidFlex , LucidPro , and LucidDirect . These plans accommodate account balances of $25,000, $50,000, $100,000, and $150,000 [7] [2",
-          "association": "ambiguous",
-          "status": "pending",
-          "origin": "local-model"
-        },
-        {
-          "field": "activation",
-          "value": "missing",
-          "company": "Lucid Trading",
-          "plan": "LucidPro 50K · DLL ON / On Demand ON · da confermare",
-          "size": 50000,
-          "phase": "funded",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://damnpropfirms.com/trading-guides/lucid-trading-promo-vault-explained-permanent-access-to-discounts/",
-          "sourceName": "Lucid Trading Promo Vault Explained: Permanent Access to Discounts",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-11-06T15:49:37.273Z",
-          "publishedAt": "2026-04-07T02:59:28+00:00",
-          "contentUpdatedAt": "2026-07-26T11:25:28+00:00",
-          "evidence": "Lucid Trading offers three account options through the Promo Vault: LucidFlex , LucidPro , and LucidDirect . These plans accommodate account balances of $25,000, $50,000, $100,000, and $150,000 [7] [2",
-          "association": "ambiguous",
-          "status": "pending",
-          "origin": "local-model"
-        },
-        {
-          "field": "capacity",
-          "value": "50000",
-          "company": "Lucid Trading",
-          "plan": "LucidPro 50K · DLL ON / On Demand ON · da confermare",
-          "size": 50000,
-          "phase": "funded",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://damnpropfirms.com/trading-guides/lucid-trading-promo-vault-explained-permanent-access-to-discounts/",
-          "sourceName": "Lucid Trading Promo Vault Explained: Permanent Access to Discounts",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-11-06T15:49:37.273Z",
-          "publishedAt": "2026-04-07T02:59:28+00:00",
-          "contentUpdatedAt": "2026-07-26T11:25:28+00:00",
-          "evidence": "These plans accommodate account balances of $25,000, $50,000, $100,000, and $150,000 [7] [2",
-          "association": "ambiguous",
-          "status": "pending",
-          "origin": "local-model"
-        },
-        {
-          "field": "fundedDays",
-          "value": "missing",
-          "company": "Lucid Trading",
-          "plan": "LucidPro 50K · DLL ON / On Demand ON · da confermare",
-          "size": 50000,
-          "phase": "funded",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://damnpropfirms.com/trading-guides/lucid-trading-promo-vault-explained-permanent-access-to-discounts/",
-          "sourceName": "Lucid Trading Promo Vault Explained: Permanent Access to Discounts",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-11-06T15:49:37.273Z",
-          "publishedAt": "2026-04-07T02:59:28+00:00",
-          "contentUpdatedAt": "2026-07-26T11:25:28+00:00",
-          "evidence": "Lucid Trading offers three account options through the Promo Vault: LucidFlex , LucidPro , and LucidDirect . These plans accommodate account balances of $25,000, $50,000, $100,000, and $150,000 [7] [2",
-          "association": "ambiguous",
-          "status": "pending",
-          "origin": "local-model"
-        },
-        {
-          "field": "drawdown",
-          "value": "missing",
-          "company": "Lucid Trading",
-          "plan": "LucidPro 50K · DLL ON / On Demand ON · da confermare",
-          "size": 50000,
-          "phase": "both",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://damnpropfirms.com/trading-guides/lucid-trading-promo-vault-explained-permanent-access-to-discounts/",
-          "sourceName": "Lucid Trading Promo Vault Explained: Permanent Access to Discounts",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-11-06T15:35:28.406Z",
-          "publishedAt": "2026-04-07T02:59:28+00:00",
-          "contentUpdatedAt": "2026-07-26T11:25:28+00:00",
-          "evidence": "Lucid Trading offers three account options through the promo vault: LucidFlex , LucidPro , and LucidDirect . These plans accommodate account balances of $25,000, $50,000, $100,000, and $150,000 [7] [2",
-          "association": "ambiguous",
-          "status": "pending",
-          "origin": "local-model"
-        },
-        {
-          "field": "platforms",
-          "value": "missing",
-          "company": "Lucid Trading",
-          "plan": "LucidPro 50K · DLL ON / On Demand ON · da confermare",
-          "size": 50000,
-          "phase": "both",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://damnpropfirms.com/trading-guides/lucid-trading-promo-vault-explained-permanent-access-to-discounts/",
-          "sourceName": "Lucid Trading Promo Vault Explained: Permanent Access to Discounts",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-11-06T15:49:37.273Z",
-          "publishedAt": "2026-04-07T02:59:28+00:00",
-          "contentUpdatedAt": "2026-07-26T11:25:28+00:00",
-          "evidence": "Lucid Trading offers three account options through the Promo Vault: LucidFlex , LucidPro , and LucidDirect . These plans accommodate account balances of $25,000, $50,000, $100,000, and $150,000 [7] [2",
-          "association": "ambiguous",
-          "status": "pending",
-          "origin": "local-model"
-        },
-        {
-          "field": "scalping",
-          "value": "missing",
-          "company": "Lucid Trading",
-          "plan": "LucidPro 50K · DLL ON / On Demand ON · da confermare",
-          "size": 50000,
-          "phase": "both",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://damnpropfirms.com/trading-guides/lucid-trading-promo-vault-explained-permanent-access-to-discounts/",
-          "sourceName": "Lucid Trading Promo Vault Explained: Permanent Access to Discounts",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-11-06T15:49:37.273Z",
-          "publishedAt": "2026-04-07T02:59:28+00:00",
-          "contentUpdatedAt": "2026-07-26T11:25:28+00:00",
-          "evidence": "Lucid Trading offers three account options through the Promo Vault: LucidFlex , LucidPro , and LucidDirect . These plans accommodate account balances of $25,000, $50,000, $100,000, and $150,000 [7] [2",
-          "association": "ambiguous",
-          "status": "pending",
-          "origin": "local-model"
-        },
-        {
-          "field": "coupon",
-          "value": "missing",
-          "company": "Lucid Trading",
-          "plan": "LucidPro 50K · DLL ON / On Demand ON · da confermare",
-          "size": 50000,
-          "phase": "evaluation",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://damnpropfirms.com/trading-guides/lucid-trading-promo-vault-explained-permanent-access-to-discounts/",
-          "sourceName": "Lucid Trading Promo Vault Explained: Permanent Access to Discounts",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-11-06T15:49:37.273Z",
-          "publishedAt": "2026-04-07T02:59:28+00:00",
-          "contentUpdatedAt": "2026-07-26T11:25:28+00:00",
-          "evidence": "Lucid Trading offers three account options through the Promo Vault: LucidFlex , LucidPro , and LucidDirect . These plans accommodate account balances of $25,000, $50,000, $100,000, and $150,000 [7] [2",
-          "association": "ambiguous",
-          "status": "pending",
-          "origin": "local-model"
-        },
-        {
-          "field": "billing",
-          "value": "monthly",
-          "company": "Lucid Trading",
-          "plan": "LucidPro 50K · DLL ON / On Demand ON · da confermare",
-          "size": 50000,
-          "phase": "evaluation",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://damnpropfirms.com/trading-guides/lucid-trading-promo-vault-explained-permanent-access-to-discounts/",
-          "sourceName": "Lucid Trading Promo Vault Explained: Permanent Access to Discounts",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-11-06T15:49:37.273Z",
-          "publishedAt": "2026-04-07T02:59:28+00:00",
-          "contentUpdatedAt": "2026-07-26T11:25:28+00:00",
-          "evidence": "Lucid Trading offers three account options through the Promo Vault: LucidFlex , LucidPro , and LucidDirect . These plans accommodate account balances of $25,000, $50,000, $100,000, and $150,000 [7] [2",
-          "association": "ambiguous",
-          "status": "pending",
-          "origin": "local-model"
-        },
-        {
-          "field": "eval_profit_target",
-          "value": "missing",
-          "company": "Lucid Trading",
-          "plan": "LucidPro 50K · DLL ON / On Demand ON · da confermare",
-          "size": 50000,
-          "phase": "evaluation",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://damnpropfirms.com/trading-guides/lucid-trading-promo-vault-explained-permanent-access-to-discounts/",
-          "sourceName": "Lucid Trading Promo Vault Explained: Permanent Access to Discounts",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-11-06T15:49:37.273Z",
-          "publishedAt": "2026-04-07T02:59:28+00:00",
-          "contentUpdatedAt": "2026-07-26T11:25:28+00:00",
-          "evidence": "Lucid Trading offers three account options through the Promo Vault: LucidFlex , LucidPro , and LucidDirect . These plans accommodate account balances of $25,000, $50,000, $100,000, and $150,000 [7] [2",
-          "association": "ambiguous",
-          "status": "pending",
-          "origin": "local-model"
-        },
-        {
-          "field": "eval_max_loss",
-          "value": "missing",
-          "company": "Lucid Trading",
-          "plan": "LucidPro 50K · DLL ON / On Demand ON · da confermare",
-          "size": 50000,
-          "phase": "evaluation",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://damnpropfirms.com/trading-guides/lucid-trading-promo-vault-explained-permanent-access-to-discounts/",
-          "sourceName": "Lucid Trading Promo Vault Explained: Permanent Access to Discounts",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-11-06T15:49:37.273Z",
-          "publishedAt": "2026-04-07T02:59:28+00:00",
-          "contentUpdatedAt": "2026-07-26T11:25:28+00:00",
-          "evidence": "Lucid Trading offers three account options through the Promo Vault: LucidFlex , LucidPro , and LucidDirect . These plans accommodate account balances of $25,000, $50,000, $100,000, and $150,000 [7] [2",
-          "association": "ambiguous",
-          "status": "pending",
-          "origin": "local-model"
-        },
-        {
-          "field": "eval_dll",
-          "value": "ON",
-          "company": "Lucid Trading",
-          "plan": "LucidPro 50K · DLL ON / On Demand ON · da confermare",
-          "size": 50000,
-          "phase": "evaluation",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://damnpropfirms.com/trading-guides/lucid-trading-promo-vault-explained-permanent-access-to-discounts/",
-          "sourceName": "Lucid Trading Promo Vault Explained: Permanent Access to Discounts",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-11-06T15:35:28.406Z",
-          "publishedAt": "2026-04-07T02:59:28+00:00",
-          "contentUpdatedAt": "2026-07-26T11:25:28+00:00",
-          "evidence": "Lucid Trading offers three account options through the promo vault: LucidFlex , LucidPro , and LucidDirect . These plans accommodate account balances of $25,000, $50,000, $100,000, and $150,000 [7] [2",
-          "association": "ambiguous",
-          "status": "pending",
-          "origin": "local-model"
-        },
-        {
-          "field": "eval_consistency",
-          "value": "missing",
-          "company": "Lucid Trading",
-          "plan": "LucidPro 50K · DLL ON / On Demand ON · da confermare",
-          "size": 50000,
-          "phase": "evaluation",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://damnpropfirms.com/trading-guides/lucid-trading-promo-vault-explained-permanent-access-to-discounts/",
-          "sourceName": "Lucid Trading Promo Vault Explained: Permanent Access to Discounts",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-11-06T15:49:37.273Z",
-          "publishedAt": "2026-04-07T02:59:28+00:00",
-          "contentUpdatedAt": "2026-07-26T11:25:28+00:00",
-          "evidence": "Lucid Trading offers three account options through the Promo Vault: LucidFlex , LucidPro , and LucidDirect . These plans accommodate account balances of $25,000, $50,000, $100,000, and $150,000 [7] [2",
-          "association": "ambiguous",
-          "status": "pending",
-          "origin": "local-model"
-        },
-        {
-          "field": "eval_contracts",
-          "value": "missing",
-          "company": "Lucid Trading",
-          "plan": "LucidPro 50K · DLL ON / On Demand ON · da confermare",
-          "size": 50000,
-          "phase": "evaluation",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://damnpropfirms.com/trading-guides/lucid-trading-promo-vault-explained-permanent-access-to-discounts/",
-          "sourceName": "Lucid Trading Promo Vault Explained: Permanent Access to Discounts",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-11-06T15:49:37.273Z",
-          "publishedAt": "2026-04-07T02:59:28+00:00",
-          "contentUpdatedAt": "2026-07-26T11:25:28+00:00",
-          "evidence": "Lucid Trading offers three account options through the Promo Vault: LucidFlex , LucidPro , and LucidDirect . These plans accommodate account balances of $25,000, $50,000, $100,000, and $150,000 [7] [2",
-          "association": "ambiguous",
-          "status": "pending",
-          "origin": "local-model"
-        },
-        {
-          "field": "eval_min_days",
-          "value": "missing",
-          "company": "Lucid Trading",
-          "plan": "LucidPro 50K · DLL ON / On Demand ON · da confermare",
-          "size": 50000,
-          "phase": "evaluation",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://damnpropfirms.com/trading-guides/lucid-trading-promo-vault-explained-permanent-access-to-discounts/",
-          "sourceName": "Lucid Trading Promo Vault Explained: Permanent Access to Discounts",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-11-06T15:49:37.273Z",
-          "publishedAt": "2026-04-07T02:59:28+00:00",
-          "contentUpdatedAt": "2026-07-26T11:25:28+00:00",
-          "evidence": "Lucid Trading offers three account options through the Promo Vault: LucidFlex , LucidPro , and LucidDirect . These plans accommodate account balances of $25,000, $50,000, $100,000, and $150,000 [7] [2",
-          "association": "ambiguous",
-          "status": "pending",
-          "origin": "local-model"
-        },
-        {
-          "field": "funded_max_loss",
-          "value": "missing",
-          "company": "Lucid Trading",
-          "plan": "LucidPro 50K · DLL ON / On Demand ON · da confermare",
-          "size": 50000,
-          "phase": "funded",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://damnpropfirms.com/trading-guides/lucid-trading-promo-vault-explained-permanent-access-to-discounts/",
-          "sourceName": "Lucid Trading Promo Vault Explained: Permanent Access to Discounts",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-11-06T15:49:37.273Z",
-          "publishedAt": "2026-04-07T02:59:28+00:00",
-          "contentUpdatedAt": "2026-07-26T11:25:28+00:00",
-          "evidence": "Lucid Trading offers three account options through the Promo Vault: LucidFlex , LucidPro , and LucidDirect . These plans accommodate account balances of $25,000, $50,000, $100,000, and $150,000 [7] [2",
-          "association": "ambiguous",
-          "status": "pending",
-          "origin": "local-model"
         },
         {
           "field": "drawdown",
@@ -976,85 +399,6 @@
           "status": "pending",
           "quality": {
             "ok": true
-          }
-        },
-        {
-          "field": "onDemand",
-          "value": true,
-          "company": "Lucid Trading",
-          "plan": "LucidPro 50K · DLL ON / On Demand ON · da confermare",
-          "size": 50000,
-          "phase": "funded",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://proptradercheck.com/firms/lucidtrading/50k",
-          "sourceName": "How much does the Lucid Trading 50K account cost? The cheapest Lucid Trading challenge at 50K in our latest check is LucidDaily Eval (Intraday) at $65.80. 4 other programs at this ",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-11-10T23:07:40.879Z",
-          "publishedAt": null,
-          "contentUpdatedAt": null,
-          "evidence": "on-demand payouts",
-          "association": "matched",
-          "status": "pending",
-          "quality": {
-            "ok": true
-          }
-        },
-        {
-          "field": "price",
-          "value": 1200,
-          "company": "Lucid Trading",
-          "plan": "LucidPro 50K · DLL ON / On Demand ON · da confermare",
-          "size": 50000,
-          "phase": "evaluation",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://proptradercheck.com/firms/lucidtrading/50k",
-          "sourceName": "How much does the Lucid Trading 50K account cost? The cheapest Lucid Trading challenge at 50K in our latest check is LucidDaily Eval (Intraday) at $65.80. 4 other programs at this ",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-11-10T23:07:40.879Z",
-          "publishedAt": null,
-          "contentUpdatedAt": null,
-          "evidence": "Lucid Trading 50K Account / LucidPro Eval\nRow = default config: DLL ON $1,200 (soft) with on-demand payouts. List $172, w/ VAULT $120.40 (30%), reset $120. Add-on: DLL OFF +$43 (list $215, w/ VAULT $150.50; reset $150), ",
-          "association": "ambiguous",
-          "status": "pending",
-          "ambiguity": "Più importi: ruolo del prezzo e opzione non univoci",
-          "quality": {
-            "ok": true
-          }
-        },
-        {
-          "field": "price",
-          "value": 11.2,
-          "company": "Lucid Trading",
-          "plan": "LucidPro 50K · DLL ON / On Demand ON · da confermare",
-          "size": 50000,
-          "phase": "evaluation",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://damnpropfirms.com/trading-guides/lucid-trading-promo-vault-explained-permanent-access-to-discounts/",
-          "sourceName": "Lucid Trading Promo Vault Explained: Permanent Access to Discounts",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-12-02T12:31:35.174Z",
-          "publishedAt": "2026-04-07T02:59:28+00:00",
-          "contentUpdatedAt": "2026-07-26T11:25:28+00:00",
-          "evidence": "Lucid Trading Promo Vault Explained: Permanent Access to Discounts / Benefits of Using the Promo Vault / Plan Your Account Scaling\nWith permanent discounts ranging from 30% to 50%, you can work toward Lucid Trading s lim",
-          "association": "matched",
-          "status": "pending",
-          "conditions": {
-            "customer": "unknown",
-            "remainingUses": null,
-            "billing": "unknown"
-          },
-          "quality": {
-            "ok": false,
-            "reason": "Importo non dimostrato dalla citazione; calcolo o selezione da verificare"
           }
         },
         {
@@ -6968,106 +6312,6 @@
           "quality": {
             "ok": true
           }
-        },
-        {
-          "field": "eval_profit_target",
-          "value": 1500,
-          "company": "FundedNext Futures",
-          "plan": "Rapid 50K",
-          "size": 50000,
-          "phase": "evaluation",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://www.eltraderfinanciado.com/it/review/fundednext",
-          "sourceName": "FundedNext: Vale la Pena? Recensione e Opinioni 2026",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-11-10T23:08:02.108Z",
-          "publishedAt": "2026-01-04T16:26:57.931743+00:00",
-          "contentUpdatedAt": "2026-11-10T20:43:06.552+00:00",
-          "evidence": "Profit Target $1,500",
-          "association": "matched",
-          "status": "pending",
-          "scopeLevel": "program",
-          "quality": {
-            "ok": true
-          }
-        },
-        {
-          "field": "drawdown",
-          "value": "EOD",
-          "company": "FundedNext Futures",
-          "plan": "Rapid 50K",
-          "size": 50000,
-          "phase": "both",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://www.eltraderfinanciado.com/it/review/fundednext",
-          "sourceName": "FundedNext: Vale la Pena? Recensione e Opinioni 2026",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-11-10T23:08:02.108Z",
-          "publishedAt": "2026-01-04T16:26:57.931743+00:00",
-          "contentUpdatedAt": "2026-11-10T20:43:06.552+00:00",
-          "evidence": "Drawdown EOD",
-          "association": "matched",
-          "status": "pending",
-          "scopeLevel": "program",
-          "quality": {
-            "ok": true
-          }
-        },
-        {
-          "field": "eval_profit_target",
-          "value": 3000,
-          "company": "FundedNext Futures",
-          "plan": "Rapid 50K",
-          "size": 50000,
-          "phase": "evaluation",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://www.eltraderfinanciado.com/it/review/fundednext",
-          "sourceName": "FundedNext: Vale la Pena? Recensione e Opinioni 2026",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-11-10T23:08:02.108Z",
-          "publishedAt": "2026-01-04T16:26:57.931743+00:00",
-          "contentUpdatedAt": "2026-11-10T20:43:06.552+00:00",
-          "evidence": "$50,000 | $299.99 $150.00 | $0 | $3,000 | $2,000 | - | 4/40 | $172.99 | Vai al sito",
-          "association": "matched",
-          "status": "pending",
-          "scopeLevel": "program",
-          "quality": {
-            "ok": true
-          }
-        },
-        {
-          "field": "eval_max_loss",
-          "value": 2000,
-          "company": "FundedNext Futures",
-          "plan": "Rapid 50K",
-          "size": 50000,
-          "phase": "evaluation",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://www.eltraderfinanciado.com/it/review/fundednext",
-          "sourceName": "FundedNext: Vale la Pena? Recensione e Opinioni 2026",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-11-10T23:08:02.108Z",
-          "publishedAt": "2026-01-04T16:26:57.931743+00:00",
-          "contentUpdatedAt": "2026-11-10T20:43:06.552+00:00",
-          "evidence": "$50,000 | $299.99 $150.00 | $0 | $3,000 | $2,000 | - | 4/40 | $172.99 | Vai al sito",
-          "association": "matched",
-          "status": "pending",
-          "scopeLevel": "program",
-          "quality": {
-            "ok": true
-          }
         }
       ],
       "signals": []
@@ -8086,28 +7330,6 @@
           "status": "pending"
         }
       ],
-      "signals": []
-    },
-    {
-      "id": "wide-1cbd7e6843cdb021",
-      "company": "Lucid Trading",
-      "companyKey": "lucid",
-      "plan": "payout requirements 50K",
-      "size": 50000,
-      "addons": [],
-      "option": "activation-unspecified",
-      "observations": [],
-      "signals": []
-    },
-    {
-      "id": "wide-02bbaf057246bf8f",
-      "company": "Lucid Trading",
-      "companyKey": "lucid",
-      "plan": "Before buying or resetting a 50K",
-      "size": 50000,
-      "addons": [],
-      "option": "activation-unspecified",
-      "observations": [],
       "signals": []
     },
     {
@@ -9170,212 +8392,6 @@
           "evidence": "EOD trailing drawdown",
           "association": "matched",
           "status": "pending",
-          "quality": {
-            "ok": true
-          }
-        },
-        {
-          "field": "activation",
-          "value": 0,
-          "company": "Apex Trader Funding",
-          "plan": "EOD 50K · No Activation Fee (nuovi acquisti)",
-          "size": 50000,
-          "phase": "funded",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://proptradingvibes.com/blog/apex-pricing-breakdown",
-          "sourceName": "Apex Trader Funding Pricing 2026: Full Cost Guide Current Apex pricing checked August 2026: EOD and Intraday eval prices , size-based PA fees , No Activation Fee option and total S",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-11-09T08:41:56.294Z",
-          "publishedAt": "2026-08-10T10:20:00.000Z",
-          "contentUpdatedAt": "2026-08-10T10:20:00.000Z",
-          "evidence": "No Activation Fee",
-          "association": "ambiguous",
-          "status": "pending",
-          "quality": {
-            "ok": true
-          }
-        },
-        {
-          "field": "price",
-          "value": 390,
-          "company": "Apex Trader Funding",
-          "plan": "EOD 50K · No Activation Fee (nuovi acquisti)",
-          "size": 50000,
-          "phase": "evaluation",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://proptradingvibes.com/blog/apex-pricing-breakdown",
-          "sourceName": "Apex Trader Funding Pricing 2026: Full Cost Guide Current Apex pricing checked August 2026: EOD and Intraday eval prices , size-based PA fees , No Activation Fee option and total S",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-11-09T08:41:56.294Z",
-          "publishedAt": "2026-08-10T10:20:00.000Z",
-          "contentUpdatedAt": "2026-08-10T10:20:00.000Z",
-          "evidence": "Apex Trader Funding Pricing 2026: Full Cost Guide / What does an Apex evaluation cost?\nAs of August 10, 2026, standard Apex evaluation prices range from $390 to $1,490 for EOD and from $167 to $599 for Intraday.",
-          "association": "ambiguous",
-          "status": "pending",
-          "ambiguity": "Più importi: ruolo del prezzo e opzione non univoci",
-          "quality": {
-            "ok": true
-          }
-        },
-        {
-          "field": "drawdown",
-          "value": "EOD",
-          "company": "Apex Trader Funding",
-          "plan": "EOD 50K · No Activation Fee (nuovi acquisti)",
-          "size": 50000,
-          "phase": "both",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://proptradingvibes.com/blog/apex-pricing-breakdown",
-          "sourceName": "Apex Trader Funding Pricing 2026: Full Cost Guide Current Apex pricing checked August 2026: EOD and Intraday eval prices , size-based PA fees , No Activation Fee option and total S",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-11-09T08:41:56.294Z",
-          "publishedAt": "2026-08-10T10:20:00.000Z",
-          "contentUpdatedAt": "2026-08-10T10:20:00.000Z",
-          "evidence": "Drawdown EOD",
-          "association": "ambiguous",
-          "status": "pending",
-          "quality": {
-            "ok": true
-          }
-        },
-        {
-          "field": "price",
-          "value": 99,
-          "company": "Apex Trader Funding",
-          "plan": "EOD 50K · No Activation Fee (nuovi acquisti)",
-          "size": 50000,
-          "phase": "evaluation",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://proptradingvibes.com/blog/apex-pricing-breakdown",
-          "sourceName": "Apex Trader Funding Pricing 2026: Full Cost Guide Current Apex pricing checked August 2026: EOD and Intraday eval prices , size-based PA fees , No Activation Fee option and total S",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-11-09T08:41:56.294Z",
-          "publishedAt": "2026-08-10T10:20:00.000Z",
-          "contentUpdatedAt": "2026-08-10T10:20:00.000Z",
-          "evidence": "Apex Trader Funding Pricing 2026: Full Cost Guide / What does an Apex Performance Account cost?\nUnder the Standard route, Apex PA prices vary by size. EOD runs from $99 to $159 and Intraday runs from $69 to $129.",
-          "association": "ambiguous",
-          "status": "pending",
-          "ambiguity": "Più importi: ruolo del prezzo e opzione non univoci",
-          "quality": {
-            "ok": true
-          }
-        },
-        {
-          "field": "price",
-          "value": 490,
-          "company": "Apex Trader Funding",
-          "plan": "EOD 50K · No Activation Fee (nuovi acquisti)",
-          "size": 50000,
-          "phase": "evaluation",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://proptradingvibes.com/blog/apex-pricing-breakdown",
-          "sourceName": "Apex Trader Funding Pricing 2026: Full Cost Guide Current Apex pricing checked August 2026: EOD and Intraday eval prices , size-based PA fees , No Activation Fee option and total S",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-11-09T08:41:56.294Z",
-          "publishedAt": "2026-08-10T10:20:00.000Z",
-          "contentUpdatedAt": "2026-08-10T10:20:00.000Z",
-          "evidence": "Apex Trader Funding Pricing 2026: Full Cost Guide / What is the Standard total before trading the PA?\nThe Standard total is the evaluation price plus the size-specific PA price after a pass. Before any public promotion, ",
-          "association": "ambiguous",
-          "status": "pending",
-          "ambiguity": "Più importi: ruolo del prezzo e opzione non univoci",
-          "quality": {
-            "ok": false,
-            "reason": "Importo non dimostrato dalla citazione; calcolo o selezione da verificare"
-          }
-        },
-        {
-          "field": "listPrice",
-          "value": 167,
-          "company": "Apex Trader Funding",
-          "plan": "EOD 50K · No Activation Fee (nuovi acquisti)",
-          "size": 50000,
-          "phase": "evaluation",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://proptradingvibes.com/blog/apex-pricing-breakdown",
-          "sourceName": "Apex Trader Funding Pricing 2026: Full Cost Guide Current Apex pricing checked August 2026: EOD and Intraday eval prices , size-based PA fees , No Activation Fee option and total S",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-11-09T08:41:56.294Z",
-          "publishedAt": "2026-08-10T10:20:00.000Z",
-          "contentUpdatedAt": "2026-08-10T10:20:00.000Z",
-          "evidence": "Apex Trader Funding Pricing 2026: Full Cost Guide / Frequently Asked Questions / How much is Apex Trader Funding?\nApex Trader Funding standard evaluation prices range from $167 for a $25K Intraday account to $1,490 for a",
-          "association": "matched",
-          "status": "pending",
-          "quality": {
-            "ok": true
-          }
-        },
-        {
-          "field": "price",
-          "value": 1490,
-          "company": "Apex Trader Funding",
-          "plan": "EOD 50K · No Activation Fee (nuovi acquisti)",
-          "size": 50000,
-          "phase": "evaluation",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://proptradingvibes.com/blog/apex-pricing-breakdown",
-          "sourceName": "Apex Trader Funding Pricing 2026: Full Cost Guide Current Apex pricing checked August 2026: EOD and Intraday eval prices , size-based PA fees , No Activation Fee option and total S",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-11-09T08:41:56.294Z",
-          "publishedAt": "2026-08-10T10:20:00.000Z",
-          "contentUpdatedAt": "2026-08-10T10:20:00.000Z",
-          "evidence": "Apex Trader Funding Pricing 2026: Full Cost Guide / Frequently Asked Questions / How much is Apex Trader Funding?\nApex Trader Funding standard evaluation prices range from $167 for a $25K Intraday account to $1,490 for a",
-          "association": "matched",
-          "status": "pending",
-          "conditions": {
-            "customer": "unknown",
-            "remainingUses": null,
-            "billing": "unknown"
-          },
-          "quality": {
-            "ok": true
-          }
-        },
-        {
-          "field": "price",
-          "value": 490,
-          "company": "Apex Trader Funding",
-          "plan": "EOD 50K · No Activation Fee (nuovi acquisti)",
-          "size": 50000,
-          "phase": "evaluation",
-          "platform": null,
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://proptradingvibes.com/blog/apex-pricing-breakdown",
-          "sourceName": "Apex Trader Funding Pricing 2026: Full Cost Guide Current Apex pricing checked August 2026: EOD and Intraday eval prices , size-based PA fees , No Activation Fee option and total S",
-          "sourceType": "secondary",
-          "method": "http",
-          "consultedAt": "2026-11-09T08:41:56.294Z",
-          "publishedAt": "2026-08-10T10:20:00.000Z",
-          "contentUpdatedAt": "2026-08-10T10:20:00.000Z",
-          "evidence": "Apex Trader Funding Pricing 2026: Full Cost Guide / Frequently Asked Questions / How much is the Apex $50K EOD evaluation?\nThe standard Apex Trader Funding $50K EOD evaluation price is $490 as of August 10, 2026.",
-          "association": "matched",
-          "status": "pending",
-          "conditions": {
-            "customer": "unknown",
-            "remainingUses": null,
-            "billing": "unknown"
-          },
           "quality": {
             "ok": true
           }
@@ -10475,16 +9491,6 @@
       "attemptedAt": "2026-12-02T12:31:37.323Z"
     },
     {
-      "url": "https://app-f.tradeify.co/auth/login",
-      "sourceType": "secondary",
-      "title": "Tradeify Futures - User Dashboard",
-      "readAt": "2026-11-03T16:29:18.680Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
       "url": "https://tradeify.co/post/instant-funding-prop-firm",
       "sourceType": "official",
       "title": "Tradeify Futures Prop Firm With Instant Funding",
@@ -10493,13 +9499,6 @@
       "contentUpdatedAt": "2026-11-08",
       "status": "read",
       "method": "http"
-    },
-    {
-      "url": "https://halcyontraderfunding.com/",
-      "sourceType": "official",
-      "status": "error",
-      "error": "HTTP 429",
-      "attemptedAt": "2026-11-29T05:50:22.332Z"
     },
     {
       "url": "https://halcyontraderfunding.kb.help/halcyon-prime-accounts/",
@@ -10560,13 +9559,6 @@
       "contentUpdatedAt": "2026-06-24T14:10:39+00:00",
       "status": "read",
       "method": "http"
-    },
-    {
-      "url": "https://halcyontraderfunding.com/?ref=GO",
-      "sourceType": "official",
-      "status": "error",
-      "error": "HTTP 429",
-      "attemptedAt": "2026-11-03T16:17:00.405Z"
     },
     {
       "url": "https://it.investing.com/indices/indices-futures",
@@ -10643,23 +9635,6 @@
       "attemptedAt": "2026-12-02T12:31:36.401Z"
     },
     {
-      "url": "https://lucid.co/lucidchart",
-      "sourceType": "secondary",
-      "status": "error",
-      "error": "HTTP 403",
-      "attemptedAt": "2026-12-02T12:31:36.748Z"
-    },
-    {
-      "url": "https://lucidmotors.com/",
-      "sourceType": "secondary",
-      "title": "Home | Lucid Motors",
-      "readAt": "2026-12-02T12:31:36.551Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
       "url": "https://blueguardian.com/futures",
       "sourceType": "official",
       "title": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
@@ -10678,48 +9653,6 @@
       "contentUpdatedAt": "2026-11-06T17:54:44Z",
       "status": "read",
       "method": "http"
-    },
-    {
-      "url": "https://it.wikipedia.org/wiki/Blue_(gruppo_musicale)",
-      "sourceType": "secondary",
-      "title": "Blue (gruppo musicale) - Wikipedia",
-      "readAt": "2026-11-03T16:29:21.767Z",
-      "publishedAt": "2006-02-23T01:07:49Z",
-      "contentUpdatedAt": "2026-10-21T20:03:58Z",
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.blueassistance.it/",
-      "sourceType": "secondary",
-      "title": "Blue Assistance - Servizi Sanitari, Welfare e Assistenza",
-      "readAt": "2026-11-03T16:29:22.279Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Blue",
-      "sourceType": "secondary",
-      "title": "Blue - Wikipedia",
-      "readAt": "2026-11-03T16:29:22.806Z",
-      "publishedAt": "2001-10-31T21:37:30Z",
-      "contentUpdatedAt": "2026-10-26T10:18:12Z",
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://halcyontraderfunding.com/",
-      "title": "Halcyon Lite — selezione browser NO Activation fee",
-      "sourceType": "official",
-      "readAt": "2026-11-03T16:32:04.624Z",
-      "selectedOptions": {
-        "activation": "none",
-        "product": "Lite"
-      },
-      "method": "browser-snapshot",
-      "status": "read"
     },
     {
       "url": "https://blueguardian.com/fr/blogs/blue-guardian-futures-multi-account-discounts",
@@ -10748,23 +9681,6 @@
       "readAt": "2026-12-02T12:31:35.956Z",
       "publishedAt": null,
       "contentUpdatedAt": "2026-11-17T03:26:27Z",
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://lucidtrading.com/dashboard/",
-      "sourceType": "official",
-      "status": "error",
-      "error": "HTTP 403",
-      "attemptedAt": "2026-12-02T12:31:36.596Z"
-    },
-    {
-      "url": "https://lucidmotors.com/gravity",
-      "sourceType": "secondary",
-      "title": "Gravity | Lucid Motors",
-      "readAt": "2026-12-02T12:31:36.619Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
       "status": "read",
       "method": "http"
     },
@@ -10900,33 +9816,6 @@
       "method": "http"
     },
     {
-      "url": "https://app.fundednext.com/auth",
-      "sourceType": "secondary",
-      "title": "FundedNext Login - Sign in to your FundedNext Account",
-      "readAt": "2026-12-02T12:31:45.808Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://it.trustpilot.com/review/fundednext.com",
-      "sourceType": "secondary",
-      "status": "error",
-      "error": "HTTP 403",
-      "attemptedAt": "2026-11-17T14:18:56.817Z"
-    },
-    {
-      "url": "https://it.investing.com/brokers/reviews/fundednext/",
-      "sourceType": "secondary",
-      "title": "FundedNext | Recensioni e opinioni 2026 - Investing.com",
-      "readAt": "2026-11-06T15:49:57.257Z",
-      "publishedAt": "2025-08-27T10:53:28+00:00",
-      "contentUpdatedAt": "2026-04-28T13:27:47+00:00",
-      "status": "read",
-      "method": "http"
-    },
-    {
       "url": "https://www.fundedfuturesfamily.com/",
       "sourceType": "official",
       "title": "Futures Prop Firm With Daily Payouts | Funded Futures Family",
@@ -10987,16 +9876,6 @@
       "method": "http"
     },
     {
-      "url": "https://www.fundedfuturesfamily.com/wp-content/uploads/2026/08/fff-prime-vs-lucidpro-chart-scaled.png",
-      "sourceType": "official",
-      "title": "",
-      "readAt": "2026-11-10T23:08:07.960Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
       "url": "https://intercom.help/funded-futures-family/en/articles/15715050-prime-payout-requirements",
       "sourceType": "official",
       "title": "Prime Payout Requirements | Funded Family One Help Center",
@@ -11026,56 +9905,6 @@
       "status": "error",
       "error": "HTTP 403",
       "attemptedAt": "2026-12-02T12:31:51.352Z"
-    },
-    {
-      "url": "https://www.ea.com/games/apex-legends/apex-legends",
-      "sourceType": "secondary",
-      "title": "Apex Legends Home - Electronic Arts",
-      "readAt": "2026-12-02T12:31:52.011Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.ea.com/it/games/apex-legends/apex-legends",
-      "sourceType": "secondary",
-      "title": "Home di Apex Legends - Electronic Arts",
-      "readAt": "2026-11-17T08:08:37.363Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.apex.it/",
-      "sourceType": "secondary",
-      "title": "Home - Apex",
-      "readAt": "2026-11-17T08:08:33.778Z",
-      "publishedAt": "2021-04-23T14:05:40+00:00",
-      "contentUpdatedAt": "2025-01-22T10:06:13+00:00",
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://it.wikipedia.org/wiki/Apex_Legends",
-      "sourceType": "secondary",
-      "title": "Apex Legends - Wikipedia",
-      "readAt": "2026-11-10T07:24:09.502Z",
-      "publishedAt": "2019-02-08T13:36:28Z",
-      "contentUpdatedAt": "2026-09-20T18:21:07Z",
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.oracle.com/apex/",
-      "sourceType": "secondary",
-      "title": "Oracle APEX",
-      "readAt": "2026-12-02T12:31:53.220Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
     },
     {
       "url": "https://bulenox.com/",
@@ -11208,56 +10037,6 @@
       "method": "http"
     },
     {
-      "url": "https://it.wikipedia.org/wiki/Alfa_(lettera)",
-      "sourceType": "secondary",
-      "title": "Alfa (lettera) - Wikipedia",
-      "readAt": "2026-11-29T05:50:06.587Z",
-      "publishedAt": "2005-11-24T15:45:25Z",
-      "contentUpdatedAt": "2026-11-18T14:52:03Z",
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://wumbo.net/symbols/alpha/",
-      "sourceType": "secondary",
-      "title": "Alpha Symbol (α)",
-      "readAt": "2026-12-02T12:31:58.570Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Alpha",
-      "sourceType": "secondary",
-      "title": "Alpha - Wikipedia",
-      "readAt": "2026-12-02T12:31:57.999Z",
-      "publishedAt": "2001-05-21T01:05:06Z",
-      "contentUpdatedAt": "2026-11-21T01:07:37Z",
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://it.piliapp.com/symbols/alpha/",
-      "sourceType": "secondary",
-      "title": "α Simbolo Alfa - PiliApp",
-      "readAt": "2026-11-29T05:50:07.961Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.alphaelettronica.com/",
-      "sourceType": "secondary",
-      "title": "Alpha Elettronica - Distribuzione di prodotti e accessori elettronici",
-      "readAt": "2026-11-29T05:50:09.064Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
       "url": "https://myfundedfutures.com/",
       "sourceType": "official",
       "title": "The Premier Futures Prop Firm - My Funded Futures",
@@ -11332,16 +10111,6 @@
       "sourceType": "official",
       "title": "Home | My Funded Futures Help Center",
       "readAt": "2026-12-02T12:32:04.302Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://dxfeed.myfundedfutures.com/",
-      "sourceType": "secondary",
-      "title": "Log in - MFFU",
-      "readAt": "2026-12-02T12:32:05.244Z",
       "publishedAt": null,
       "contentUpdatedAt": null,
       "status": "read",
@@ -11562,13 +10331,6 @@
       "method": "http"
     },
     {
-      "url": "https://www.cnn.com/markets/premarkets",
-      "sourceType": "secondary",
-      "status": "error",
-      "error": "HTTP 403",
-      "attemptedAt": "2026-12-02T12:32:22.263Z"
-    },
-    {
       "url": "https://www.investing.com/indices/indices-futures",
       "sourceType": "secondary",
       "title": "Stock Market Futures - Investing.com",
@@ -11713,16 +10475,6 @@
       "method": "http"
     },
     {
-      "url": "https://help.tradeifyfx.co/en/",
-      "sourceType": "secondary",
-      "title": "Home | Tradeify FX Help Center",
-      "readAt": "2026-11-17T08:07:04.837Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
       "url": "https://help.tradeify.co/en/",
       "sourceType": "official",
       "title": "Home | Tradeify Help Center",
@@ -11783,16 +10535,6 @@
       "method": "http"
     },
     {
-      "url": "https://alphaitalia.org/run-alpha/",
-      "sourceType": "secondary",
-      "title": "Come iniziare Alpha - Alpha Italy",
-      "readAt": "2026-11-06T15:50:20.676Z",
-      "publishedAt": "2021-06-15T13:43:17+00:00",
-      "contentUpdatedAt": "2024-01-02T08:19:11+00:00",
-      "status": "read",
-      "method": "http"
-    },
-    {
       "url": "https://help.myfundedfutures.com/en/collections/19718151-intraday-drawdown-rapid-plans",
       "sourceType": "official",
       "title": "Intraday Drawdown Rapid Plans | My Funded Futures Help Center",
@@ -11823,103 +10565,6 @@
       "method": "http"
     },
     {
-      "url": "https://it.wikipedia.org/wiki/Aqua_(gruppo_musicale)",
-      "sourceType": "secondary",
-      "title": "Aqua (gruppo musicale) - Wikipedia",
-      "readAt": "2026-11-08T17:50:49.584Z",
-      "publishedAt": "2006-05-08T21:50:27Z",
-      "contentUpdatedAt": "2026-06-27T03:19:41Z",
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.aqua.it/",
-      "sourceType": "secondary",
-      "title": "AQUA | Soluzioni per Dosaggio e Trattamento Acqua",
-      "readAt": "2026-11-29T05:50:11.538Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.aqua.it/cataloghi",
-      "sourceType": "secondary",
-      "title": "AQUA | Il catalogo dell'intera gamma di prodotti",
-      "readAt": "2026-11-29T05:50:12.146Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Aqua_(band)",
-      "sourceType": "secondary",
-      "title": "Aqua (band) - Wikipedia",
-      "readAt": "2026-11-07T16:43:56.784Z",
-      "publishedAt": "2004-02-04T01:42:41Z",
-      "contentUpdatedAt": "2026-10-31T23:25:32Z",
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.youtube.com/channel/UCXPUjGFDr4tcKkaFm6PiV-A",
-      "sourceType": "secondary",
-      "status": "error",
-      "error": "Parse Error: Header overflow",
-      "attemptedAt": "2026-12-02T12:32:07.842Z"
-    },
-    {
-      "url": "https://www.halcyon.net/",
-      "sourceType": "secondary",
-      "title": "Halcyon Dive Systems - Precision-crafted dive gear for explorers",
-      "readAt": "2026-12-02T12:32:21.173Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Halcyon",
-      "sourceType": "secondary",
-      "title": "Halcyon - Wikipedia",
-      "readAt": "2026-11-17T14:19:36.457Z",
-      "publishedAt": "2002-11-27T13:32:18Z",
-      "contentUpdatedAt": "2026-09-05T00:28:00Z",
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.halcyon.net/products",
-      "sourceType": "secondary",
-      "title": "Products - halcyon.net",
-      "readAt": "2026-12-02T12:32:21.326Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.talassadiving.com/marca-Halcyon",
-      "sourceType": "secondary",
-      "title": "Diving Equipment, Vendita e assistenza - Talassa Sport - Marca: halcyon",
-      "readAt": "2026-11-10T23:09:26.254Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.halcyonitalia.com/prodotti.htm",
-      "sourceType": "secondary",
-      "title": "Halcyon Prodotti",
-      "readAt": "2026-11-17T14:19:38.890Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
       "url": "https://www.bloomberg.com/markets/stocks/futures",
       "sourceType": "secondary",
       "title": "Futures - Bloomberg - Bloomberg Markets",
@@ -11936,33 +10581,6 @@
       "readAt": "2026-11-10T23:08:22.714Z",
       "publishedAt": "2026-07-08",
       "contentUpdatedAt": "2026-09-16",
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.eltraderfinanciado.com/it/review/bulenox",
-      "sourceType": "secondary",
-      "title": "Bulenox: Vale la Pena? Recensione e Opinioni 2026",
-      "readAt": "2026-11-10T23:08:23.883Z",
-      "publishedAt": "2026-01-04T16:26:57.931743+00:00",
-      "contentUpdatedAt": "2026-11-10T20:43:30.119+00:00",
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://wumbo.net/symbols/alpha/",
-      "sourceType": "secondary",
-      "status": "error",
-      "error": "Timeout fonte",
-      "attemptedAt": "2026-11-17T14:19:15.698Z"
-    },
-    {
-      "url": "https://it.wikipedia.org/wiki/Lucid_Motors",
-      "sourceType": "secondary",
-      "title": "Lucid Motors - Wikipedia",
-      "readAt": "2026-11-07T16:43:13.363Z",
-      "publishedAt": "2020-01-02T21:18:40Z",
-      "contentUpdatedAt": "2026-10-26T13:52:11Z",
       "status": "read",
       "method": "http"
     },
@@ -12010,16 +10628,6 @@
       "readAt": "2026-11-17T08:08:28.086Z",
       "publishedAt": "2026-07-27T11:48:50+00:00",
       "contentUpdatedAt": "2026-07-27T11:50:06+00:00",
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.alpha-studio.com/it",
-      "sourceType": "secondary",
-      "title": "ALPHA STUDIO: Maglieria e Abbigliamento",
-      "readAt": "2026-11-09T08:42:06.271Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
       "status": "read",
       "method": "http"
     },
@@ -12074,13 +10682,6 @@
       "method": "http"
     },
     {
-      "url": "https://medium.com/@jaems33/understanding-kalman-filters-with-python-2310e87b8f48",
-      "sourceType": "secondary",
-      "status": "error",
-      "error": "HTTP 403",
-      "attemptedAt": "2026-11-07T16:27:35.612Z"
-    },
-    {
       "url": "https://tradingonline.com/mercati-finanziari/futures/",
       "sourceType": "secondary",
       "title": "Futures: Cosa sono e come funzionano | Trading in Futures",
@@ -12096,16 +10697,6 @@
       "status": "error",
       "error": "HTTP 403",
       "attemptedAt": "2026-11-17T08:07:00.046Z"
-    },
-    {
-      "url": "https://lucidmotors.com/air-sapphire",
-      "sourceType": "secondary",
-      "title": "Air Sapphire | Lucid Motors",
-      "readAt": "2026-11-08T17:49:12.209Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
     },
     {
       "url": "https://www.premiertradingleague.com/",
@@ -12128,16 +10719,6 @@
       "method": "http"
     },
     {
-      "url": "https://x.com/Tradeify",
-      "sourceType": "secondary",
-      "title": "Tradeify (@Tradeify) / X",
-      "readAt": "2026-11-09T08:41:36.416Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
       "url": "https://help.fundednext.com/it/",
       "sourceType": "secondary",
       "title": "Home page | Centro assistenza FundedNext",
@@ -12146,13 +10727,6 @@
       "contentUpdatedAt": null,
       "status": "read",
       "method": "http"
-    },
-    {
-      "url": "https://www.ea.com/it/games/apex-legends/apex-legends",
-      "sourceType": "secondary",
-      "status": "error",
-      "error": "aborted",
-      "attemptedAt": "2026-11-08T17:49:57.124Z"
     },
     {
       "url": "https://proptradercheck.com/firms/bulenox/50k",
@@ -12185,26 +10759,6 @@
       "method": "http"
     },
     {
-      "url": "https://aquaassistenzadomiciliare.it/",
-      "sourceType": "secondary",
-      "title": "Aqua Assistenza Domiciliare - Servizi Sociali | Milano",
-      "readAt": "2026-11-17T08:09:24.184Z",
-      "publishedAt": "2024-03-27T10:37:34+00:00",
-      "contentUpdatedAt": "2024-07-22T09:00:02+00:00",
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://laquacollection.it/",
-      "sourceType": "secondary",
-      "title": "Laqua Collection - Boutique Hotel",
-      "readAt": "2026-11-08T17:50:54.194Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
       "url": "https://helpfutures.e8markets.com/en/articles/11864596-eod-dynamic-drawdown",
       "sourceType": "official",
       "title": "EOD Dynamic Drawdown | E8 Markets Help Center Futures",
@@ -12221,154 +10775,6 @@
       "readAt": "2026-11-29T05:50:21.207Z",
       "publishedAt": null,
       "contentUpdatedAt": "2026-11-16T07:32:16Z",
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.halcyon.net/products/halcyon-symbios-chest-mount-rebreather",
-      "sourceType": "secondary",
-      "title": "Symbios™ Chest Mount Rebreather – Compact & Connected",
-      "readAt": "2026-11-10T23:09:24.328Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://en.m.wikipedia.org/wiki/Halcyon",
-      "sourceType": "secondary",
-      "status": "error",
-      "error": "Redirect a fonte diversa non seguito",
-      "attemptedAt": "2026-12-02T12:32:20.596Z"
-    },
-    {
-      "url": "https://www.subito.it/annunci-italia/vendita/usato/?q=halcyon",
-      "sourceType": "secondary",
-      "title": "Halcyon - Vendita in tutta Italia - Subito.it",
-      "readAt": "2026-11-10T07:24:47.349Z",
-      "publishedAt": "2026-10-29T17:06:56",
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.reddit.com/r/MicrosoftRewards/comments/r8qjk5/bing_homepage_quiz/",
-      "sourceType": "secondary",
-      "title": "Bing homepage quiz : r/MicrosoftRewards - Reddit",
-      "readAt": "2026-11-08T17:51:35.005Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.reddit.com/r/BingHomepageQuiz/about/",
-      "sourceType": "secondary",
-      "title": "BingHomepageQuiz - Reddit",
-      "readAt": "2026-11-08T17:51:35.444Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.reddit.com/r/MicrosoftRewards/comments/r9ag3r/bing_homepage_quiz/",
-      "sourceType": "secondary",
-      "title": "Bing Homepage Quiz : r/MicrosoftRewards - Reddit",
-      "readAt": "2026-11-08T17:51:35.778Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.reddit.com/r/MicrosoftRewards/comments/1c3iarz/bing_homepage_quiz_not_working/",
-      "sourceType": "secondary",
-      "title": "Bing Homepage Quiz not working : r/MicrosoftRewards - Reddit",
-      "readAt": "2026-11-08T17:51:36.221Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.reddit.com/r/BingQuizAnswers/hot/",
-      "sourceType": "secondary",
-      "title": "BingQuizAnswers - Reddit",
-      "readAt": "2026-11-08T17:51:36.672Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.reddit.com/r/msp/comments/vqpq8q/why_is_advanced_ip_scanner_reaching_out_to/",
-      "sourceType": "secondary",
-      "title": "Why is \"Advanced IP Scanner\" reaching out to 188.40.30.100:80",
-      "readAt": "2026-11-08T17:51:37.276Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.reddit.com/r/networking/comments/8g2cbf/is_there_a_way_to_scan_a_local_network_for_the/",
-      "sourceType": "secondary",
-      "title": "Is there a way to scan a local network for the IPv6 addresses ... - Reddit",
-      "readAt": "2026-11-08T17:51:37.631Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.zhihu.com/question/1924507216939034159",
-      "sourceType": "secondary",
-      "status": "error",
-      "error": "HTTP 403",
-      "attemptedAt": "2026-11-08T17:51:38.953Z"
-    },
-    {
-      "url": "https://www.zhihu.com/question/463248297",
-      "sourceType": "secondary",
-      "status": "error",
-      "error": "HTTP 403",
-      "attemptedAt": "2026-11-08T17:51:39.704Z"
-    },
-    {
-      "url": "https://www.reddit.com/r/homelab/comments/10kycee/best_network_scanner/",
-      "sourceType": "secondary",
-      "title": "Best network scanner? : r/homelab - Reddit",
-      "readAt": "2026-11-08T17:51:41.084Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://lucid.co/it",
-      "sourceType": "secondary",
-      "status": "error",
-      "error": "HTTP 403",
-      "attemptedAt": "2026-11-09T08:41:33.354Z"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Lucid_Motors",
-      "sourceType": "secondary",
-      "title": "Lucid Motors - Wikipedia",
-      "readAt": "2026-12-02T12:31:36.810Z",
-      "publishedAt": "2016-11-04T09:06:45Z",
-      "contentUpdatedAt": "2026-11-23T17:20:10Z",
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.eltraderfinanciado.com/it/review/fundednext",
-      "sourceType": "secondary",
-      "title": "FundedNext: Vale la Pena? Recensione e Opinioni 2026",
-      "readAt": "2026-11-10T23:08:02.108Z",
-      "publishedAt": "2026-01-04T16:26:57.931743+00:00",
-      "contentUpdatedAt": "2026-11-10T20:43:06.552+00:00",
       "status": "read",
       "method": "http"
     },
@@ -12470,16 +10876,6 @@
       "method": "http"
     },
     {
-      "url": "https://www.traderfinanziato.it/2024/09/13/guida-completa-a-bulenox-per-i-trader-italiani/",
-      "sourceType": "secondary",
-      "title": "Guida completa a Bulenox per i trader italiani",
-      "readAt": "2026-11-10T07:24:13.190Z",
-      "publishedAt": "2024-09-13T13:51:05+00:00",
-      "contentUpdatedAt": "2024-09-17T14:13:03+00:00",
-      "status": "read",
-      "method": "http"
-    },
-    {
       "url": "https://www.fundedguide.com/prop-firms/lucid-trading/50k-pro",
       "sourceType": "secondary",
       "title": "The Lucid 50K LucidPro is a $50,000 futures evaluation costing $140.40 (list price $192). It has a $2,000 end-of-day trailing drawdown and a $3,000 profit target.",
@@ -12500,70 +10896,6 @@
       "method": "http"
     },
     {
-      "url": "https://it.m.wikipedia.org/wiki/Aqua_(gruppo_musicale)",
-      "sourceType": "secondary",
-      "status": "error",
-      "error": "Redirect a fonte diversa non seguito",
-      "attemptedAt": "2026-11-29T05:50:11.671Z"
-    },
-    {
-      "url": "https://en.m.wikipedia.org/wiki/Aqua_(band)",
-      "sourceType": "secondary",
-      "status": "error",
-      "error": "Redirect a fonte diversa non seguito",
-      "attemptedAt": "2026-12-02T12:32:07.190Z"
-    },
-    {
-      "url": "https://hdporncomics.com/artist/foxtide888/",
-      "sourceType": "secondary",
-      "title": "Artist : Foxtide888 - HD Porn Comics",
-      "readAt": "2026-11-10T23:09:17.843Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://e-hentai.org/tag/artist:foxtide888",
-      "sourceType": "secondary",
-      "title": "artist:foxtide888 - E-Hentai Galleries",
-      "readAt": "2026-11-10T23:09:18.316Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://hentaiera.com/artist/foxtide888/popular/?page=1",
-      "sourceType": "secondary",
-      "title": "Artist: Foxtide888 - Popular Page 1 - Hentai Manga, Doujinshi & Comic Porn",
-      "readAt": "2026-11-10T23:09:18.825Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://imhentai.xxx/artist/foxtide888/",
-      "sourceType": "secondary",
-      "title": "Artist: foxtide888 - Hentai Manga, Doujinshi & Porn Comics",
-      "readAt": "2026-11-10T23:09:19.295Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://myhentaicomics.com/gallery/artist/634",
-      "sourceType": "secondary",
-      "title": "Foxtide888 Hentai Comics HD Porn Comics - My Hentai Comics",
-      "readAt": "2026-11-10T23:09:20.069Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
       "url": "https://it.investing.com/commodities/real-time-futures",
       "sourceType": "secondary",
       "title": "Prezzi dei future delle materie prime - Investing.com",
@@ -12572,30 +10904,6 @@
       "contentUpdatedAt": null,
       "status": "read",
       "method": "http"
-    },
-    {
-      "url": "https://www.verpackungsregister.org/",
-      "sourceType": "secondary",
-      "status": "error",
-      "error": "Client network socket disconnected before secure TLS connection was established",
-      "attemptedAt": "2026-11-17T08:07:00.482Z"
-    },
-    {
-      "url": "https://www.verpackungsregister.org/en/registration/find-out-about-registrations",
-      "sourceType": "secondary",
-      "title": "Registering with the LUCID Packaging Register",
-      "readAt": "2026-11-17T08:07:01.127Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.tradeify.gg/",
-      "sourceType": "secondary",
-      "status": "error",
-      "error": "getaddrinfo ENOTFOUND www.tradeify.gg",
-      "attemptedAt": "2026-11-17T08:07:06.390Z"
     },
     {
       "url": "https://fundednext.com/futures#pricing-area?selected-plan=flex",
@@ -12646,41 +10954,11 @@
       "method": "http"
     },
     {
-      "url": "https://www.aquaofficial.com/",
-      "sourceType": "secondary",
-      "title": "Aqua | Official Site",
-      "readAt": "2026-12-02T12:32:07.742Z",
-      "publishedAt": "2018-01-18T11:35:12+00:00",
-      "contentUpdatedAt": "2022-05-10T13:30:40+00:00",
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://dxfeed.futureselite.com/",
-      "sourceType": "secondary",
-      "title": "Log in - FuturesElite",
-      "readAt": "2026-11-17T14:19:26.908Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
       "url": "https://helpfutures.blueguardian.com/en/articles/15654479-standard-account-rules",
       "sourceType": "official",
       "status": "error",
       "error": "Redirect a fonte diversa non seguito",
       "attemptedAt": "2026-12-02T12:32:14.125Z"
-    },
-    {
-      "url": "https://www.halcyon.ai/",
-      "sourceType": "secondary",
-      "title": "Halcyon Anti Ransomware and Cyber Resilience Platform",
-      "readAt": "2026-12-02T12:32:20.566Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
     },
     {
       "url": "https://helpfutures.fundednext.com/en/articles/17229667-what-is-fundednext-futures-rapid-pro-daily-challenge",
@@ -12740,154 +11018,11 @@
       "method": "http"
     },
     {
-      "url": "https://www.hotelaqua.it/",
-      "sourceType": "secondary",
-      "title": "Hotel Abano Terme - AQUA Hotel 3 stelle con centro termale",
-      "readAt": "2026-11-29T05:50:12.015Z",
-      "publishedAt": "2022-01-14T18:24:31+00:00",
-      "contentUpdatedAt": "2026-10-12T13:54:05+00:00",
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.wordreference.com/enit/halcyon",
-      "sourceType": "secondary",
-      "status": "error",
-      "error": "HTTP 418",
-      "attemptedAt": "2026-11-29T05:50:24.742Z"
-    },
-    {
-      "url": "https://www.halcyon.co.nz/",
-      "sourceType": "secondary",
-      "title": "Halcyon | Leading Lighting Specialists",
-      "readAt": "2026-11-29T05:50:26.791Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://sprunkin.com/",
-      "sourceType": "secondary",
-      "title": "Sprunki Game | Play Sprunki Mods Online",
-      "readAt": "2026-11-29T05:50:27.858Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.sprunky.org/sprunki",
-      "sourceType": "secondary",
-      "title": "Sprunki | Play Free Sprunki Music Mixing Game Online",
-      "readAt": "2026-11-29T05:50:28.080Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://poki.com/it/g/sprunki",
-      "sourceType": "secondary",
-      "title": "Sprunki - Gioca Online Gratis! | Poki",
-      "readAt": "2026-11-29T05:50:28.315Z",
-      "publishedAt": "2026-03-20",
-      "contentUpdatedAt": "2026-06-17",
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://sprunky.gg/",
-      "sourceType": "secondary",
-      "title": "Sprunky | Play Sprunky Games Online",
-      "readAt": "2026-11-29T05:50:28.758Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.crazygames.com/game/sprunki-itn",
-      "sourceType": "secondary",
-      "title": "Sprunki Play on CrazyGames",
-      "readAt": "2026-11-29T05:50:28.937Z",
-      "publishedAt": "2024-11-20",
-      "contentUpdatedAt": "2024-11-20",
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://kdosirak.poswel.co.kr/index.php",
-      "sourceType": "secondary",
-      "status": "error",
-      "error": "HTTP 403",
-      "attemptedAt": "2026-11-29T05:50:30.910Z"
-    },
-    {
-      "url": "https://kdosirak.poswel.co.kr/weekly_menu.php",
-      "sourceType": "secondary",
-      "status": "error",
-      "error": "HTTP 403",
-      "attemptedAt": "2026-11-29T05:50:31.205Z"
-    },
-    {
-      "url": "https://www.poswel.co.kr/faci/list?commonFacilitiesGbn=002",
-      "sourceType": "secondary",
-      "status": "error",
-      "error": "HTTP 403",
-      "attemptedAt": "2026-11-29T05:50:32.722Z"
-    },
-    {
-      "url": "https://m.poswel.co.kr/",
-      "sourceType": "secondary",
-      "status": "error",
-      "error": "HTTP 403",
-      "attemptedAt": "2026-11-29T05:50:34.214Z"
-    },
-    {
-      "url": "https://www.poswel.co.kr/movePage?page=contents/talent",
-      "sourceType": "secondary",
-      "status": "error",
-      "error": "HTTP 403",
-      "attemptedAt": "2026-11-29T05:50:34.502Z"
-    },
-    {
       "url": "https://damnpropfirms.com/trading-guides/lucid-trading-promo-vault-explained-permanent-access-to-discounts/",
       "sourceType": "secondary",
       "status": "error",
       "error": "Timeout fonte",
       "attemptedAt": "2026-12-02T12:18:23.908Z"
-    },
-    {
-      "url": "https://www.merriam-webster.com/dictionary/lucid",
-      "sourceType": "secondary",
-      "status": "error",
-      "error": "HTTP 403",
-      "attemptedAt": "2026-12-02T12:31:36.933Z"
-    },
-    {
-      "url": "https://dash.lucidtrading.com/",
-      "sourceType": "secondary",
-      "title": "DashboardLogin - Lucid Trading",
-      "readAt": "2026-12-02T12:31:37.051Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://lucid.co/",
-      "sourceType": "secondary",
-      "status": "error",
-      "error": "HTTP 403",
-      "attemptedAt": "2026-12-02T12:31:37.136Z"
-    },
-    {
-      "url": "https://www.youtube.com/@TradeifyTV",
-      "sourceType": "secondary",
-      "status": "error",
-      "error": "Parse Error: Header overflow",
-      "attemptedAt": "2026-12-02T12:31:37.835Z"
     },
     {
       "url": "https://help.tradeify.co/en/collections/15249681-general-faq",
@@ -12917,13 +11052,6 @@
       "method": "http"
     },
     {
-      "url": "https://www.trustpilot.com/review/fundednext.com",
-      "sourceType": "secondary",
-      "status": "error",
-      "error": "HTTP 403",
-      "attemptedAt": "2026-12-02T12:31:46.010Z"
-    },
-    {
       "url": "https://ct.fundednext.com/",
       "sourceType": "secondary",
       "title": "FundedNext - EURUSD",
@@ -12950,76 +11078,6 @@
       "readAt": "2026-12-02T12:31:50.639Z",
       "publishedAt": null,
       "contentUpdatedAt": "2026-11-10T00:26:11Z",
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.ea.com/games/apex-legends/apex-legends/buy",
-      "sourceType": "secondary",
-      "title": "Download Apex Legends - Electronic Arts",
-      "readAt": "2026-12-02T12:31:52.136Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://store.steampowered.com/app/1172470/Apex_Legends/",
-      "sourceType": "secondary",
-      "title": "Apex Legends™ on Steam",
-      "readAt": "2026-12-02T12:31:52.387Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Apex_Legends",
-      "sourceType": "secondary",
-      "title": "Apex Legends - Wikipedia",
-      "readAt": "2026-12-02T12:31:52.463Z",
-      "publishedAt": "2019-02-04T03:21:28Z",
-      "contentUpdatedAt": "2026-11-24T18:37:35Z",
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.apexvs.com/ApexUI/default.aspx",
-      "sourceType": "secondary",
-      "title": "Sign In - Apex Learning",
-      "readAt": "2026-12-02T12:31:52.826Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Apex_(2026_film)",
-      "sourceType": "secondary",
-      "title": "Apex (2026 film) - Wikipedia",
-      "readAt": "2026-12-02T12:31:52.881Z",
-      "publishedAt": "2024-07-19T15:18:25Z",
-      "contentUpdatedAt": "2026-11-20T17:12:19Z",
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.twitch.tv/directory/category/apex-legends",
-      "sourceType": "secondary",
-      "title": "Apex Legends - Twitch",
-      "readAt": "2026-12-02T12:31:53.277Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://apexlegends.wiki.gg/",
-      "sourceType": "secondary",
-      "title": "The Apex Legends Wiki",
-      "readAt": "2026-12-02T12:31:53.426Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
       "status": "read",
       "method": "http"
     },
@@ -13064,13 +11122,6 @@
       "method": "http"
     },
     {
-      "url": "https://www.trustpilot.com/review/bulenox.com",
-      "sourceType": "secondary",
-      "status": "error",
-      "error": "HTTP 403",
-      "attemptedAt": "2026-12-02T12:31:55.426Z"
-    },
-    {
       "url": "https://finseeds.com/intro/bulenox-review/",
       "sourceType": "secondary",
       "title": "Bulenox Review: A Funded Trader's Complete Guide",
@@ -13085,77 +11136,6 @@
       "sourceType": "official",
       "title": "Alpha Futures Discount Codes | DEC40, 40% Off All Accounts",
       "readAt": "2026-12-02T12:31:55.908Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.alpha.org/",
-      "sourceType": "secondary",
-      "title": "Alpha — Explore Faith",
-      "readAt": "2026-12-02T12:31:58.246Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://app.alpha.org/us/",
-      "sourceType": "secondary",
-      "title": "myAlpha",
-      "readAt": "2026-12-02T12:31:58.899Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.merriam-webster.com/dictionary/alpha",
-      "sourceType": "secondary",
-      "status": "error",
-      "error": "HTTP 403",
-      "attemptedAt": "2026-12-02T12:31:58.929Z"
-    },
-    {
-      "url": "https://alphausa.org/",
-      "sourceType": "secondary",
-      "title": "Alpha Course | Explore Life, Faith & Meaning | Alpha USA",
-      "readAt": "2026-12-02T12:31:59.163Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Alpha_%282026_film%29",
-      "sourceType": "secondary",
-      "title": "Alpha (2026 film) - Wikipedia",
-      "readAt": "2026-12-02T12:31:59.207Z",
-      "publishedAt": "2025-04-15T18:49:22Z",
-      "contentUpdatedAt": "2026-12-01T11:08:46Z",
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.imdb.com/title/tt28363783/",
-      "sourceType": "secondary",
-      "status": "error",
-      "error": "HTTP 202",
-      "attemptedAt": "2026-12-02T12:31:59.257Z"
-    },
-    {
-      "url": "https://www.imdb.com/title/tt4244998/",
-      "sourceType": "secondary",
-      "status": "error",
-      "error": "HTTP 202",
-      "attemptedAt": "2026-12-02T12:31:59.278Z"
-    },
-    {
-      "url": "https://www.alpha.org/run-alpha",
-      "sourceType": "secondary",
-      "title": "Run Alpha — Alpha",
-      "readAt": "2026-12-02T12:31:59.333Z",
       "publishedAt": null,
       "contentUpdatedAt": null,
       "status": "read",
@@ -13270,73 +11250,6 @@
       "contentUpdatedAt": null,
       "status": "read",
       "method": "http"
-    },
-    {
-      "url": "https://www.aquawater.com/ways-pay-your-bill",
-      "sourceType": "secondary",
-      "title": "Ways to Pay Your Bill | Aqua",
-      "readAt": "2026-12-02T12:32:07.111Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.aquawater.com/customers/aqua-eportal",
-      "sourceType": "secondary",
-      "title": "Aqua ePortal | Aqua",
-      "readAt": "2026-12-02T12:32:07.124Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://aqua.adobe.com/draw",
-      "sourceType": "secondary",
-      "title": "Free drawing online | Aqua",
-      "readAt": "2026-12-02T12:32:07.327Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.aquafinance.com/customers/",
-      "sourceType": "secondary",
-      "title": "Customers - Aqua Finance",
-      "readAt": "2026-12-02T12:32:07.446Z",
-      "publishedAt": "2024-12-20T17:48:21+00:00",
-      "contentUpdatedAt": "2026-08-19T18:47:23+00:00",
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://aqua.adobe.com/",
-      "sourceType": "secondary",
-      "title": "Aqua | Adobe for Kids | Drawing, Coloring & 3D Games",
-      "readAt": "2026-12-02T12:32:07.470Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.aquafinance.com/make-a-payment?action=index",
-      "sourceType": "secondary",
-      "title": "Make a Payment Easily with Aqua Finance",
-      "readAt": "2026-12-02T12:32:07.540Z",
-      "publishedAt": "2023-01-16T16:21:43+00:00",
-      "contentUpdatedAt": "2024-07-31T08:59:07+00:00",
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.bloomingdales.com/shop/aqua?id=1002851",
-      "sourceType": "secondary",
-      "status": "error",
-      "error": "HTTP 403",
-      "attemptedAt": "2026-12-02T12:32:07.959Z"
     },
     {
       "url": "https://faq.futureselite.com/en/articles/17584549-old-instant-rules-at-a-glance",
@@ -13497,16 +11410,6 @@
       "attemptedAt": "2026-12-02T12:32:15.689Z"
     },
     {
-      "url": "https://e8markets.com/",
-      "sourceType": "secondary",
-      "title": "SimFi™ Trading Platform — 150+ Markets, US-Based · E8Markets",
-      "readAt": "2026-12-02T12:32:16.717Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
       "url": "https://e8markets.com/e8-pro",
       "sourceType": "secondary",
       "title": "E8 Pro — Flat Fee, Daily Payouts, Keep 100% · E8Markets",
@@ -13527,16 +11430,6 @@
       "method": "http"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/E8_(mathematics)",
-      "sourceType": "secondary",
-      "title": "E8 (mathematics) - Wikipedia",
-      "readAt": "2026-12-02T12:32:17.298Z",
-      "publishedAt": "2004-05-11T11:49:33Z",
-      "contentUpdatedAt": "2026-11-14T05:35:39Z",
-      "status": "read",
-      "method": "http"
-    },
-    {
       "url": "https://e8futures.com/e8-zero",
       "sourceType": "official",
       "title": "E8 Zero — One Phase, Daily Payouts, 100% Payout",
@@ -13551,36 +11444,6 @@
       "sourceType": "official",
       "title": "E8 Signature Futures — 1-Step, 80% Payout · E8Markets",
       "readAt": "2026-12-02T12:32:18.038Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/E8",
-      "sourceType": "secondary",
-      "title": "E8 - Wikipedia",
-      "readAt": "2026-12-02T12:32:18.070Z",
-      "publishedAt": "2004-06-12T12:08:57Z",
-      "contentUpdatedAt": "2026-07-26T19:38:37Z",
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.e8angels.com/",
-      "sourceType": "secondary",
-      "title": "E8 Angels | Climate Tech Investors",
-      "readAt": "2026-12-02T12:32:18.322Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.e8angels.com/entrepreneurs",
-      "sourceType": "secondary",
-      "title": "For Entrepreneurs | E8 Angels",
-      "readAt": "2026-12-02T12:32:18.417Z",
       "publishedAt": null,
       "contentUpdatedAt": null,
       "status": "read",
@@ -13621,50 +11484,6 @@
       "sourceType": "official",
       "title": "Halcyon Dynamic | Halcyon Trader Funding LLC Help Center",
       "readAt": "2026-12-02T12:32:20.085Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.merriam-webster.com/dictionary/halcyon",
-      "sourceType": "secondary",
-      "status": "error",
-      "error": "HTTP 403",
-      "attemptedAt": "2026-12-02T12:32:20.664Z"
-    },
-    {
-      "url": "https://halcyon.io/",
-      "sourceType": "secondary",
-      "title": "Halcyon | AI Platform for Energy",
-      "readAt": "2026-12-02T12:32:20.821Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://www.halcyon.ai/platform/how-it-works",
-      "sourceType": "secondary",
-      "title": "How It Works - halcyon.ai",
-      "readAt": "2026-12-02T12:32:21.241Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://en.m.wikipedia.org/wiki/Halcyon_(genus)",
-      "sourceType": "secondary",
-      "status": "error",
-      "error": "Redirect a fonte diversa non seguito",
-      "attemptedAt": "2026-12-02T12:32:21.258Z"
-    },
-    {
-      "url": "https://github.com/HalcyonProject",
-      "sourceType": "secondary",
-      "title": "Halcyon - GitHub",
-      "readAt": "2026-12-02T12:32:22.135Z",
       "publishedAt": null,
       "contentUpdatedAt": null,
       "status": "read",
@@ -14101,38 +11920,6 @@
       "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
     },
     {
-      "source": "https://lucidmotors.com/",
-      "sourceType": "secondary",
-      "sourceName": "Home | Lucid Motors",
-      "consultedAt": "2026-12-02T12:31:36.551Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://lucidmotors.com/gravity",
-      "sourceType": "secondary",
-      "sourceName": "Gravity | Lucid Motors",
-      "consultedAt": "2026-12-02T12:31:36.619Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://en.wikipedia.org/wiki/Lucid_Motors",
-      "sourceType": "secondary",
-      "sourceName": "Lucid Motors - Wikipedia",
-      "consultedAt": "2026-12-02T12:31:36.810Z",
-      "publishedAt": "2016-11-04T09:06:45Z",
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://dash.lucidtrading.com/",
-      "sourceType": "secondary",
-      "sourceName": "DashboardLogin - Lucid Trading",
-      "consultedAt": "2026-12-02T12:31:37.051Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
       "source": "https://tradeify.co/post/instant-funding-prop-firm",
       "sourceType": "official",
       "sourceName": "Tradeify Futures Prop Firm With Instant Funding",
@@ -14150,12 +11937,6 @@
       "source": "https://fundednext.com/futures#pricing-area?selected-plan=rapid-pro",
       "sourceType": "official",
       "note": "Variante individuata: Start Challenge",
-      "company": "FundedNext Futures"
-    },
-    {
-      "source": "https://helpfutures.fundednext.com/en/articles/17229741-how-does-the-daily-loss-limit-add-on-works-on-the-rapid-pro-challenge-and-fundednext-account",
-      "sourceType": "official",
-      "note": "Variante individuata: How does the Daily Loss Limit Add-On works on the Rapid Pro Challenge And FundedNext Account",
       "company": "FundedNext Futures"
     },
     {
@@ -14181,32 +11962,12 @@
       "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
     },
     {
-      "source": "https://app.fundednext.com/auth",
-      "sourceType": "secondary",
-      "sourceName": "FundedNext Login - Sign in to your FundedNext Account",
-      "consultedAt": "2026-12-02T12:31:45.808Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
       "source": "https://fundednext.com/cfds",
       "sourceType": "official",
       "sourceName": "FundedNext CFDs - CFD Prop Trading Challenges",
       "consultedAt": "2026-12-02T12:31:45.877Z",
       "publishedAt": null,
       "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://fundednext.com/cfds#pricing-area?selected-plan=stellar-lite",
-      "sourceType": "official",
-      "note": "Variante individuata: Start Challenge",
-      "company": "FundedNext Futures"
-    },
-    {
-      "source": "https://fundednext.com/cfds/stellar-lite",
-      "sourceType": "official",
-      "note": "Variante individuata: Discover",
-      "company": "FundedNext Futures"
     },
     {
       "source": "https://ct.fundednext.com/",
@@ -14329,78 +12090,6 @@
       "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
     },
     {
-      "source": "https://www.ea.com/games/apex-legends/apex-legends",
-      "sourceType": "secondary",
-      "sourceName": "Apex Legends Home - Electronic Arts",
-      "consultedAt": "2026-12-02T12:31:52.011Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://www.ea.com/games/apex-legends/apex-legends/buy",
-      "sourceType": "secondary",
-      "sourceName": "Download Apex Legends - Electronic Arts",
-      "consultedAt": "2026-12-02T12:31:52.136Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://store.steampowered.com/app/1172470/Apex_Legends/",
-      "sourceType": "secondary",
-      "sourceName": "Apex Legends™ on Steam",
-      "consultedAt": "2026-12-02T12:31:52.387Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://en.wikipedia.org/wiki/Apex_Legends",
-      "sourceType": "secondary",
-      "sourceName": "Apex Legends - Wikipedia",
-      "consultedAt": "2026-12-02T12:31:52.463Z",
-      "publishedAt": "2019-02-04T03:21:28Z",
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://www.apexvs.com/ApexUI/default.aspx",
-      "sourceType": "secondary",
-      "sourceName": "Sign In - Apex Learning",
-      "consultedAt": "2026-12-02T12:31:52.826Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://en.wikipedia.org/wiki/Apex_(2026_film)",
-      "sourceType": "secondary",
-      "sourceName": "Apex (2026 film) - Wikipedia",
-      "consultedAt": "2026-12-02T12:31:52.881Z",
-      "publishedAt": "2024-07-19T15:18:25Z",
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://www.oracle.com/apex/",
-      "sourceType": "secondary",
-      "sourceName": "Oracle APEX",
-      "consultedAt": "2026-12-02T12:31:53.220Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://www.twitch.tv/directory/category/apex-legends",
-      "sourceType": "secondary",
-      "sourceName": "Apex Legends - Twitch",
-      "consultedAt": "2026-12-02T12:31:53.277Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://apexlegends.wiki.gg/",
-      "sourceType": "secondary",
-      "sourceName": "The Apex Legends Wiki",
-      "consultedAt": "2026-12-02T12:31:53.426Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
       "source": "https://bulenox.com/",
       "sourceType": "official",
       "sourceName": "Bulenox — Invest in Yourself",
@@ -14479,12 +12168,6 @@
       "company": "Alpha Futures"
     },
     {
-      "source": "https://alpha-futures.com/posts/what-is-alpha-prime-2026",
-      "sourceType": "official",
-      "note": "Variante individuata: Road to Alpha Prime",
-      "company": "Alpha Futures"
-    },
-    {
       "source": "https://alpha-futures.com/alpha-futures-discount-codes",
       "sourceType": "official",
       "sourceName": "Alpha Futures Discount Codes | DEC40, 40% Off All Accounts",
@@ -14503,52 +12186,10 @@
     {
       "source": "https://alpha-futures.com/de/posts/what-is-alpha-prime-2026",
       "sourceType": "official",
-      "note": "Variante individuata: Deutsch",
-      "company": "Alpha Futures"
-    },
-    {
-      "source": "https://alpha-futures.com/es/posts/what-is-alpha-prime-2026",
-      "sourceType": "official",
-      "note": "Variante individuata: Español",
-      "company": "Alpha Futures"
-    },
-    {
-      "source": "https://alpha-futures.com/fr/posts/what-is-alpha-prime-2026",
-      "sourceType": "official",
-      "note": "Variante individuata: Français",
-      "company": "Alpha Futures"
-    },
-    {
-      "source": "https://alpha-futures.com/it/posts/what-is-alpha-prime-2026",
-      "sourceType": "official",
-      "note": "Variante individuata: Italiano",
-      "company": "Alpha Futures"
-    },
-    {
-      "source": "https://alpha-futures.com/de/posts/what-is-alpha-prime-2026",
-      "sourceType": "official",
       "sourceName": "Was ist Alpha Prime? (2026) | Alpha Futures",
       "consultedAt": "2026-12-02T12:31:56.482Z",
       "publishedAt": null,
       "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://alpha-futures.com/es/posts/what-is-alpha-prime-2026",
-      "sourceType": "official",
-      "note": "Variante individuata: Español",
-      "company": "Alpha Futures"
-    },
-    {
-      "source": "https://alpha-futures.com/fr/posts/what-is-alpha-prime-2026",
-      "sourceType": "official",
-      "note": "Variante individuata: Français",
-      "company": "Alpha Futures"
-    },
-    {
-      "source": "https://alpha-futures.com/it/posts/what-is-alpha-prime-2026",
-      "sourceType": "official",
-      "note": "Variante individuata: Italiano",
-      "company": "Alpha Futures"
     },
     {
       "source": "https://alpha-futures.com/es/posts/what-is-alpha-prime-2026",
@@ -14561,18 +12202,6 @@
     {
       "source": "https://alpha-futures.com/fr/posts/what-is-alpha-prime-2026",
       "sourceType": "official",
-      "note": "Variante individuata: Français",
-      "company": "Alpha Futures"
-    },
-    {
-      "source": "https://alpha-futures.com/it/posts/what-is-alpha-prime-2026",
-      "sourceType": "official",
-      "note": "Variante individuata: Italiano",
-      "company": "Alpha Futures"
-    },
-    {
-      "source": "https://alpha-futures.com/fr/posts/what-is-alpha-prime-2026",
-      "sourceType": "official",
       "sourceName": "Qu'est-ce qu'Alpha Prime ? (2026) | Alpha Futures",
       "consultedAt": "2026-12-02T12:31:57.123Z",
       "publishedAt": null,
@@ -14581,70 +12210,8 @@
     {
       "source": "https://alpha-futures.com/it/posts/what-is-alpha-prime-2026",
       "sourceType": "official",
-      "note": "Variante individuata: Italiano",
-      "company": "Alpha Futures"
-    },
-    {
-      "source": "https://alpha-futures.com/it/posts/what-is-alpha-prime-2026",
-      "sourceType": "official",
       "sourceName": "Cosa è Alpha Prime? (2026) | Alpha Futures",
       "consultedAt": "2026-12-02T12:31:57.445Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://en.wikipedia.org/wiki/Alpha",
-      "sourceType": "secondary",
-      "sourceName": "Alpha - Wikipedia",
-      "consultedAt": "2026-12-02T12:31:57.999Z",
-      "publishedAt": "2001-05-21T01:05:06Z",
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://www.alpha.org/",
-      "sourceType": "secondary",
-      "sourceName": "Alpha — Explore Faith",
-      "consultedAt": "2026-12-02T12:31:58.246Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://wumbo.net/symbols/alpha/",
-      "sourceType": "secondary",
-      "sourceName": "Alpha Symbol (α)",
-      "consultedAt": "2026-12-02T12:31:58.570Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://app.alpha.org/us/",
-      "sourceType": "secondary",
-      "sourceName": "myAlpha",
-      "consultedAt": "2026-12-02T12:31:58.899Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://alphausa.org/",
-      "sourceType": "secondary",
-      "sourceName": "Alpha Course | Explore Life, Faith & Meaning | Alpha USA",
-      "consultedAt": "2026-12-02T12:31:59.163Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://en.wikipedia.org/wiki/Alpha_%282026_film%29",
-      "sourceType": "secondary",
-      "sourceName": "Alpha (2026 film) - Wikipedia",
-      "consultedAt": "2026-12-02T12:31:59.207Z",
-      "publishedAt": "2025-04-15T18:49:22Z",
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://www.alpha.org/run-alpha",
-      "sourceType": "secondary",
-      "sourceName": "Run Alpha — Alpha",
-      "consultedAt": "2026-12-02T12:31:59.333Z",
       "publishedAt": null,
       "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
     },
@@ -15011,14 +12578,6 @@
       "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
     },
     {
-      "source": "https://dxfeed.myfundedfutures.com/",
-      "sourceType": "secondary",
-      "sourceName": "Log in - MFFU",
-      "consultedAt": "2026-12-02T12:32:05.244Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
       "source": "https://myfundedfutures.com/studio",
       "sourceType": "official",
       "sourceName": "Studio #001–#003 are now Signature | MyFundedFutures",
@@ -15049,86 +12608,6 @@
       "consultedAt": "2026-12-02T12:32:06.124Z",
       "publishedAt": null,
       "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://www.aquawater.com/ways-pay-your-bill",
-      "sourceType": "secondary",
-      "sourceName": "Ways to Pay Your Bill | Aqua",
-      "consultedAt": "2026-12-02T12:32:07.111Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://www.aquawater.com/customers/aqua-eportal",
-      "sourceType": "secondary",
-      "sourceName": "Aqua ePortal | Aqua",
-      "consultedAt": "2026-12-02T12:32:07.124Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://aqua.adobe.com/draw",
-      "sourceType": "secondary",
-      "sourceName": "Free drawing online | Aqua",
-      "consultedAt": "2026-12-02T12:32:07.327Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://www.aquafinance.com/customers/",
-      "sourceType": "secondary",
-      "sourceName": "Customers - Aqua Finance",
-      "consultedAt": "2026-12-02T12:32:07.446Z",
-      "publishedAt": "2024-12-20T17:48:21+00:00",
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://aqua.adobe.com/",
-      "sourceType": "secondary",
-      "sourceName": "Aqua | Adobe for Kids | Drawing, Coloring & 3D Games",
-      "consultedAt": "2026-12-02T12:32:07.470Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://www.aquafinance.com/make-a-payment?action=index",
-      "sourceType": "secondary",
-      "sourceName": "Make a Payment Easily with Aqua Finance",
-      "consultedAt": "2026-12-02T12:32:07.540Z",
-      "publishedAt": "2023-01-16T16:21:43+00:00",
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://www.aquaofficial.com/",
-      "sourceType": "secondary",
-      "sourceName": "Aqua | Official Site",
-      "consultedAt": "2026-12-02T12:32:07.742Z",
-      "publishedAt": "2018-01-18T11:35:12+00:00",
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://futureselite.com/",
-      "sourceType": "official",
-      "note": "Variante individuata: \" alt=\"FuturesElite\" loading=\"eager\" width=\"124\" height=\"23\" class=\"menu-logo\">",
-      "company": "FuturesElite"
-    },
-    {
-      "source": "https://futureselite.com/elite-packs",
-      "sourceType": "official",
-      "note": "Variante individuata: Elite Packs",
-      "company": "FuturesElite"
-    },
-    {
-      "source": "https://futureselite.com/elite-packs",
-      "sourceType": "official",
-      "note": "Variante individuata: Open a pack. Change your account. Three cards in every pack, and most of them are ready from day one. Discounts, free resets, extra trading days and consistency removals go straight onto the FuturesElite accounts you already hold. Explore Elite Packs Ignition Pack Discounts and day skips Breakout Pack Boosts for active traders Market Maker Pack Free challenges inside Whale Pack No common cards Oracle Pack Rare or better on all three",
-      "company": "FuturesElite"
-    },
-    {
-      "source": "https://futureselite.com/",
-      "sourceType": "official",
-      "note": "Variante individuata: FuturesElite",
-      "company": "FuturesElite"
     },
     {
       "source": "https://faq.futureselite.com/en/articles/17584343-prime-rules-at-a-glance",
@@ -15257,34 +12736,10 @@
     {
       "source": "https://futureselite.com/elite-packs",
       "sourceType": "official",
-      "note": "Variante individuata: Elite Packs",
-      "company": "FuturesElite"
-    },
-    {
-      "source": "https://futureselite.com/elite-packs",
-      "sourceType": "official",
-      "note": "Variante individuata: Open a pack. Change your account. Three cards in every pack, and most of them are ready from day one. Discounts, free resets, extra trading days and consistency removals go straight onto the FuturesElite accounts you already hold. Explore Elite Packs Ignition Pack Discounts and day skips Breakout Pack Boosts for active traders Market Maker Pack Free challenges inside Whale Pack No common cards Oracle Pack Rare or better on all three",
-      "company": "FuturesElite"
-    },
-    {
-      "source": "https://futureselite.com/elite-packs",
-      "sourceType": "official",
       "sourceName": "Elite Packs | FuturesElite",
       "consultedAt": "2026-12-02T12:32:08.970Z",
       "publishedAt": null,
       "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://futureselite.com/elite-packs#fe-offer",
-      "sourceType": "official",
-      "note": "Variante individuata: Exclusive offer Buy the five account bundle: the fifth account is free, plus a Market Maker Pack and 10,000 pack credits. See the offer",
-      "company": "FuturesElite"
-    },
-    {
-      "source": "https://futureselite.com/elite-packs#fe-offer",
-      "sourceType": "official",
-      "note": "Variante individuata: Free with the five account bundle, plus 10,000 pack credits",
-      "company": "FuturesElite"
     },
     {
       "source": "https://faq.futureselite.com/en/collections/19693215-prime-accounts",
@@ -15773,14 +13228,6 @@
       "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
     },
     {
-      "source": "https://e8markets.com/",
-      "sourceType": "secondary",
-      "sourceName": "SimFi™ Trading Platform — 150+ Markets, US-Based · E8Markets",
-      "consultedAt": "2026-12-02T12:32:16.717Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
       "source": "https://e8markets.com/e8-pro",
       "sourceType": "secondary",
       "sourceName": "E8 Pro — Flat Fee, Daily Payouts, Keep 100% · E8Markets",
@@ -15794,14 +13241,6 @@
       "sourceName": "E8 Markets | Funded Trader Program - Trade with Our Capital",
       "consultedAt": "2026-12-02T12:32:17.248Z",
       "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://en.wikipedia.org/wiki/E8_(mathematics)",
-      "sourceType": "secondary",
-      "sourceName": "E8 (mathematics) - Wikipedia",
-      "consultedAt": "2026-12-02T12:32:17.298Z",
-      "publishedAt": "2004-05-11T11:49:33Z",
       "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
     },
     {
@@ -15821,36 +13260,6 @@
       "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
     },
     {
-      "source": "https://en.wikipedia.org/wiki/E8",
-      "sourceType": "secondary",
-      "sourceName": "E8 - Wikipedia",
-      "consultedAt": "2026-12-02T12:32:18.070Z",
-      "publishedAt": "2004-06-12T12:08:57Z",
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://www.e8angels.com/",
-      "sourceType": "secondary",
-      "sourceName": "E8 Angels | Climate Tech Investors",
-      "consultedAt": "2026-12-02T12:32:18.322Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://www.e8angels.com/entrepreneurs",
-      "sourceType": "secondary",
-      "sourceName": "For Entrepreneurs | E8 Angels",
-      "consultedAt": "2026-12-02T12:32:18.417Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://halcyontraderfunding.kb.help/halcyon-prime/",
-      "sourceType": "official",
-      "note": "Variante individuata: Halcyon Prime",
-      "company": "Halcyon Trader Funding"
-    },
-    {
       "source": "https://halcyontraderfunding.kb.help/",
       "sourceType": "official",
       "sourceName": "Home | Halcyon Trader Funding LLC Help Center",
@@ -15859,78 +13268,12 @@
       "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
     },
     {
-      "source": "https://halcyontraderfunding.kb.help/halcyon-lite-accounts/",
-      "sourceType": "official",
-      "note": "Variante individuata: Halcyon Lite Accounts",
-      "company": "Halcyon Trader Funding"
-    },
-    {
-      "source": "https://halcyontraderfunding.kb.help/halcyon-lite-reward-account-rewards-guide/",
-      "sourceType": "official",
-      "note": "Variante individuata: Halcyon Lite Reward Account - Rewards Guide",
-      "company": "Halcyon Trader Funding"
-    },
-    {
-      "source": "https://halcyontraderfunding.kb.help/halcyon-lite/",
-      "sourceType": "official",
-      "note": "Variante individuata: Show all",
-      "company": "Halcyon Trader Funding"
-    },
-    {
-      "source": "https://halcyontraderfunding.kb.help/halcyon-prime-reward-account-rewards-guide/",
-      "sourceType": "official",
-      "note": "Variante individuata: Halcyon Prime Reward Account - Rewards Guide",
-      "company": "Halcyon Trader Funding"
-    },
-    {
-      "source": "https://halcyontraderfunding.kb.help/halcyon-prime/",
-      "sourceType": "official",
-      "note": "Variante individuata: Show all",
-      "company": "Halcyon Trader Funding"
-    },
-    {
-      "source": "https://halcyontraderfunding.kb.help/halcyon-dynamic-accounts-full-guide/",
-      "sourceType": "official",
-      "note": "Variante individuata: Halcyon Dynamic Accounts - Full Guide",
-      "company": "Halcyon Trader Funding"
-    },
-    {
-      "source": "https://halcyontraderfunding.kb.help/halcyon-dynamic-reward-account-rewards-guide/",
-      "sourceType": "official",
-      "note": "Variante individuata: Halcyon Dynamic Reward Account - Rewards Guide",
-      "company": "Halcyon Trader Funding"
-    },
-    {
-      "source": "https://halcyontraderfunding.kb.help/halcyon-dynamic/",
-      "sourceType": "official",
-      "note": "Variante individuata: Show all",
-      "company": "Halcyon Trader Funding"
-    },
-    {
       "source": "https://halcyontraderfunding.kb.help/halcyon-prime/",
       "sourceType": "official",
       "sourceName": "Halcyon Prime | Halcyon Trader Funding LLC Help Center",
       "consultedAt": "2026-12-02T12:32:18.912Z",
       "publishedAt": null,
       "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://halcyontraderfunding.kb.help/halcyon-prime-reward-account-rewards-guide/",
-      "sourceType": "official",
-      "note": "Variante individuata: Halcyon Prime Reward Account - Rewards Guide",
-      "company": "Halcyon Trader Funding"
-    },
-    {
-      "source": "https://halcyontraderfunding.kb.help/halcyon-lite/",
-      "sourceType": "official",
-      "note": "Variante individuata: Halcyon Lite",
-      "company": "Halcyon Trader Funding"
-    },
-    {
-      "source": "https://halcyontraderfunding.kb.help/halcyon-lite/",
-      "sourceType": "official",
-      "note": "Variante individuata: Halcyon Lite",
-      "company": "Halcyon Trader Funding"
     },
     {
       "source": "https://halcyontraderfunding.kb.help/halcyon-lite/",
@@ -15943,68 +13286,8 @@
     {
       "source": "https://halcyontraderfunding.kb.help/halcyon-dynamic/",
       "sourceType": "official",
-      "note": "Variante individuata: Halcyon Dynamic",
-      "company": "Halcyon Trader Funding"
-    },
-    {
-      "source": "https://halcyontraderfunding.kb.help/halcyon-dynamic/",
-      "sourceType": "official",
-      "note": "Variante individuata: Halcyon Dynamic",
-      "company": "Halcyon Trader Funding"
-    },
-    {
-      "source": "https://halcyontraderfunding.kb.help/halcyon-dynamic/",
-      "sourceType": "official",
       "sourceName": "Halcyon Dynamic | Halcyon Trader Funding LLC Help Center",
       "consultedAt": "2026-12-02T12:32:20.085Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://www.halcyon.ai/",
-      "sourceType": "secondary",
-      "sourceName": "Halcyon Anti Ransomware and Cyber Resilience Platform",
-      "consultedAt": "2026-12-02T12:32:20.566Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://halcyon.io/",
-      "sourceType": "secondary",
-      "sourceName": "Halcyon | AI Platform for Energy",
-      "consultedAt": "2026-12-02T12:32:20.821Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://www.halcyon.net/",
-      "sourceType": "secondary",
-      "sourceName": "Halcyon Dive Systems - Precision-crafted dive gear for explorers",
-      "consultedAt": "2026-12-02T12:32:21.173Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://www.halcyon.ai/platform/how-it-works",
-      "sourceType": "secondary",
-      "sourceName": "How It Works - halcyon.ai",
-      "consultedAt": "2026-12-02T12:32:21.241Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://www.halcyon.net/products",
-      "sourceType": "secondary",
-      "sourceName": "Products - halcyon.net",
-      "consultedAt": "2026-12-02T12:32:21.326Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://github.com/HalcyonProject",
-      "sourceType": "secondary",
-      "sourceName": "Halcyon - GitHub",
-      "consultedAt": "2026-12-02T12:32:22.135Z",
       "publishedAt": null,
       "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
     },
@@ -16067,5 +13350,9 @@
   ],
   "partial": true,
   "omitted": 38,
-  "note": "Ricerca ampia ma limitata: fonti lette e tentativi visibili. I dati sono preliminari; nessuna conferma o modifica dell’inventario."
+  "note": "Ricerca ampia ma limitata: fonti lette e tentativi visibili. I dati sono preliminari; nessuna conferma o modifica dell’inventario.",
+  "sourceValidation": {
+    "removedSources": 130,
+    "policy": "Identità della società e settore prop trading; domini ufficiali distinti dagli omonimi"
+  }
 }

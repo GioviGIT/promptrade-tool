@@ -1,5 +1,5 @@
 from pathlib import Path
-import json,base64,zipfile,hashlib,os
+import json,base64,zipfile,hashlib,os,subprocess
 R=Path(__file__).resolve().parents[2];S=R/'standalone-prop-desk';D=R/'release/promptrade-tool-spark';P=D/'public';P.mkdir(parents=True,exist_ok=True)
 def read(n):return (S/n).read_text(encoding='utf-8-sig')
 def js(x):return json.dumps(x,ensure_ascii=False).replace('<','\\u003c')
@@ -16,13 +16,14 @@ def load(n,default):
  except FileNotFoundError:return default
 network=load('network-v02.json',{'offers':{},'sources':[]})
 wide=load('wide-findings.json',{})
+wide=json.loads(subprocess.run(['node','-e',"const R=require(process.argv[1]);let s='';process.stdin.on('data',x=>s+=x);process.stdin.on('end',()=>{const x=JSON.parse(s);process.stdout.write(JSON.stringify(R.clean(x.wide,x.firms)));});",str(S/'source-relevance.js')],input=json.dumps({'wide':wide,'firms':seed['firms']}),text=True,encoding="utf-8",capture_output=True,check=True).stdout)
 for f in seed['firms']:
  if f['id'] in network.get('offers',{}):f['offer']=network['offers'][f['id']]
 
 snapshot={'updatedAt':network.get('lastAttemptAt'),'network':{k:network[k] for k in ['offers','sources','lastAttemptAt','day','changes'] if k in network},'wide':{k:wide[k] for k in ['plans','sources','attempts','signals','checkedAt','lastSuccessAt','partial'] if k in wide}}
 if os.environ.get('GITHUB_REPOSITORY'):
  repo=os.environ['GITHUB_REPOSITORY'];snapshot['automation']={'enabled':True,'workflowUrl':'https://github.com/'+repo+'/actions/workflows/research.yml','description':'ogni giorno alle 05:21 UTC; anche avvio manuale su GitHub','lastRunUrl':'https://github.com/'+repo+'/actions/runs/'+os.environ.get('GITHUB_RUN_ID','')}
-model='\n'.join(read(n) for n in ['field-quality.js','desk-ux.js','opportunities.js','preliminary.js','evidence.js','selection.js','catalog-data.js','spark-accounting.js','spark-flow.js','exclusions.js'])
+model='\n'.join(read(n) for n in ['source-relevance.js','field-quality.js','desk-ux.js','opportunities.js','preliminary.js','evidence.js','selection.js','catalog-data.js','spark-accounting.js','spark-flow.js','exclusions.js'])
 app=read('app-v02.js').replace('/*WORKSPACE_UI*/',read('workspace-ui.js')+'\n'+read('comparison-ui.js')+'\n'+read('site-reference.js')+'\n'+read('spark-ui.js'))
 # These helpers use the shared reference, never a private API on static Hosting.
 app=app.replace("let publicReference=DESK_PUBLIC_REFERENCE;",'let publicReference=DESK_PUBLIC_REFERENCE;').replace("if(location.protocol!=='file:')fetch('/api/site-reference'", "if(false)fetch('/api/site-reference'")
