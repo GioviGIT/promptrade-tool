@@ -1,6 +1,12 @@
 (function(root){'use strict';
 const number=x=>Number(String(x).replace(/[$%\s]/g,'').replace(/,(?=\d{3}\b)/g,''));
 const infoTitle=x=>/\b(?:FAQ|snapshot|before buying|rules by|requirements|options compared|rules overview|overview|guide|explained|how to|comparison|review)\b/i.test(String(x||''));
+function priceRole(value,evidence){const n=number(value),text=String(evidence||'');
+ const match=(re)=>[...text.matchAll(re)].some(m=>Math.abs(number(m[1])-n)<.005);
+ if(match(/\b(?:list|original|regular|retail)(?:\s+(?:price|fee))?\s*[:=]?\s*\$\s*([\d,]+(?:\.\d{1,2})?)/gi))return 'listPrice';
+ if(match(/\b(?:evaluation price|discounted price|sale price|current price|final price|costing)\s*[:=]?\s*\$\s*([\d,]+(?:\.\d{1,2})?)/gi))return 'price';
+ return null;
+}
 function check(o){
  const field=o.field||'',ev=String(o.evidence||o.proof||'').normalize('NFKC').replace(/[\u2066-\u2069]/g,''),v=String(o.value??o.finalPrice??''),why=reason=>({ok:false,reason});
  if((/\/(?:cfds?|forex)(?:[/?#]|$)/i.test(o.source||'')||/\"market\"\s*:\s*\"(?:cfd|forex)\"/i.test(ev))&&!/\"market\"\s*:\s*\"futures\"|\bFutures\b/i.test(ev))return why('Fonte o prodotto di altro mercato, non Futures');
@@ -20,5 +26,5 @@ function check(o){
  return {ok:true};
 }
 function annotate(items){return (items||[]).map(o=>({...o,quality:check(o)}));}
-const api={check,annotate,infoTitle};if(typeof module==='object')module.exports=api;else root.DeskQuality=api;
+const api={check,annotate,infoTitle,priceRole};if(typeof module==='object')module.exports=api;else root.DeskQuality=api;
 })(typeof window==='object'?window:globalThis);

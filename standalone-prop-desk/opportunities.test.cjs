@@ -1,6 +1,15 @@
 const {test}=require('node:test'),a=require('node:assert/strict'),Q=require('./field-quality.js'),F=require('./wide-facts.cjs'),O=require('./opportunities.js'),M=require('./selection.js'),P=require('./preliminary.js'),C=require('./catalog-agent.cjs'),seed=require('./seed-v02.json');
 const fresh=()=>{const s=structuredClone(seed);s.accounts=[];s.activePlayer='ONE';s.criteria.maxFundedDays=6;s.criteria.fundedDaysRevision=20261103;return s;};
 const at=new Date().toISOString();
+test('Lucid inventory allows five but the actual evaluation price still has to meet the saved budget',()=>{
+ const s=fresh(),f=s.firms.find(f=>f.id==='lucid');s.firms=[f];f.offer=null;
+ s.accounts=[{id:'L1',player:s.activePlayer,firmKey:'lucid',phase:'funded'}];
+ const evidence='LucidPro 50K Evaluation price $140.40 List $192';
+ f.agentResearch={items:[{field:'price',value:192,evidence,association:'matched',source:'https://reviews.example/lucid-trading',consultedAt:'2026-11-10T12:00:00Z'},{field:'listPrice',value:140.4,evidence,association:'matched',source:'https://reviews.example/lucid-trading',consultedAt:'2026-11-10T12:00:00Z'}]};
+ s.criteria.maxPrice=140;let r=O.build(s,M,P).rows[0];a.equal(r.operational.qty,5);a.equal(r.quote.price,140.4);a.equal(r.qty,0);a.match(r.reason,/Prezzo fuori/);a.equal(r.quote.expired,true);
+ s.criteria.maxPrice=141;r=O.build(s,M,P).rows[0];a.equal(r.qty,5);a.equal(r.confirmedQty,0);
+ const parsed=F.observations({company:'Lucid Trading',plan:'Pro 50K'},{url:'https://reviews.example/lucid',sourceType:'secondary'},evidence+' One-Time Fee');a.ok(parsed.some(o=>o.field==='price'&&o.value===140.4));a.ok(parsed.some(o=>o.field==='listPrice'&&o.value===192));
+});
 function offer(price,coupon){return {finalPrice:price,coupon,source:'https://example.com/futures/50k',status:'pending',verifiedAt:at,proof:'50K challenge $'+price,remainingUses:null};}
 test('A 25K nominal size cannot be a 25-dollar price and never leaks into scoped prices',()=>{
  a.equal(Q.check({field:'price',value:'25',evidence:'50K evaluation $25K account size'}).ok,false);
