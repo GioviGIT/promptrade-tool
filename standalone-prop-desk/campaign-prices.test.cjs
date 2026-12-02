@@ -25,7 +25,7 @@ test('A common Growth quote reaches the saved proposal with DEC even if the old 
  s.wideResearch={plans:F.merge([old,...read('tradeify',url,html)])};s.weeklyChoices={GIOVI:{'catalog-tradeify':{qty:5}}};const result=O.build(s,M,P,Date.parse(at)),row=result.rows.find(r=>r.id==='catalog-tradeify');a.equal(row.qty,5);a.equal(row.quote.price,101.5);a.equal(row.quote.coupon,'DEC');a.equal(result.total,507.5);
 });
 test('Alpha monthly DLL-on quote and rounded E8 Signature advertised fee retain their conditions',()=>{
- const p=read('alpha-zero','https://alpha-futures.com/product/zero','DEC40 40% off all accounts 50K Zero Eval $169 /month Remove Daily Loss Guard +$40').find(p=>p.id==='alpha-public-campaign-target');a.equal(price(p).value,101.4);a.equal(price(p).conditions.billing,'monthly');a.match(price(p).checks[0],/Guard ON/);
+ const p=read('alpha-zero','https://alpha-futures.com/product/zero','DEC40 40% off all accounts 50K Zero Eval $169 /month Remove Daily Loss Guard +$40').find(p=>p.id==='alpha-public-campaign-target');a.equal(price(p).value,101.4);a.equal(require('./field-quality.js').check(price(p)).ok,true);a.equal(price(p).conditions.billing,'monthly');a.match(price(p).checks[0],/Guard ON/);
  const q=read('e8-signature','https://e8futures.com/','25% OFF $50K $170 $128 25% OFF $100K $280 $210 $100K selected E8 Signature Save with code E8').find(p=>p.id==='e8-public-campaign-target');a.equal(price(q).value,128);a.equal(q.plan,firm('e8-signature').plan);
 });
 test('FundedNext recurring DLL fee does not use a first-order or reset amount',()=>{

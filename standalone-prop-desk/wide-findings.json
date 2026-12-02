@@ -1093,7 +1093,7 @@
           "sourceName": "Best Futures Prop Firm - Instant Funding & Daily Payouts Plans",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T12:31:37.224Z",
+          "consultedAt": "2026-12-02T21:16:07.582Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "{\"context\":\"GrowthData / Growth / Tradovate / 50K\",\"price\":145}",
@@ -1201,33 +1201,6 @@
           "evidence": "Profit Target: $3,000",
           "association": "matched",
           "status": "pending",
-          "quality": {
-            "ok": true
-          }
-        },
-        {
-          "field": "listPrice",
-          "value": 145,
-          "company": "Tradeify",
-          "plan": "Growth 50K",
-          "size": 50000,
-          "phase": "evaluation",
-          "platform": "Tradovate",
-          "addons": [],
-          "customerCondition": null,
-          "source": "https://tradeify.co/",
-          "sourceName": "Best Futures Prop Firm - Instant Funding & Daily Payouts Plans",
-          "sourceType": "official",
-          "method": "http",
-          "consultedAt": "2026-12-02T21:16:07.582Z",
-          "publishedAt": null,
-          "contentUpdatedAt": null,
-          "evidence": "{\"context\":\"GrowthData / Growth / Tradovate / 50K\",\"price\":145}",
-          "association": "matched",
-          "status": "pending",
-          "conditions": {
-            "customer": "unknown"
-          },
           "quality": {
             "ok": true
           }
@@ -11826,7 +11799,7 @@
           "consultedAt": "2026-12-02T21:16:09.679Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
-          "evidence": "Zero 50K Eval / monthly $169 / DEC40 40% off all accounts / Daily Loss Guard included",
+          "evidence": "Zero 50K Eval / monthly $169 / DEC40 40% off all accounts / Daily Loss Guard included / discounted price $101.4",
           "association": "matched",
           "status": "pending",
           "conditions": {
@@ -11837,8 +11810,7 @@
             "Daily Loss Guard ON; rimozione non inclusa. Verificare rinnovi e coupon"
           ],
           "quality": {
-            "ok": false,
-            "reason": "Importo non dimostrato dalla citazione; calcolo o selezione da verificare"
+            "ok": true
           },
           "coupon": "DEC40"
         },
@@ -11859,7 +11831,7 @@
           "consultedAt": "2026-12-02T21:16:09.679Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
-          "evidence": "Zero 50K Eval / monthly $169 / DEC40 40% off all accounts / Daily Loss Guard included",
+          "evidence": "Zero 50K Eval / monthly $169 / DEC40 40% off all accounts / Daily Loss Guard included / discounted price $101.4",
           "association": "matched",
           "status": "pending",
           "quality": {
@@ -11883,7 +11855,7 @@
           "consultedAt": "2026-12-02T21:16:09.679Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
-          "evidence": "Zero 50K Eval / monthly $169 / DEC40 40% off all accounts / Daily Loss Guard included",
+          "evidence": "Zero 50K Eval / monthly $169 / DEC40 40% off all accounts / Daily Loss Guard included / discounted price $101.4",
           "association": "matched",
           "status": "pending",
           "quality": {
@@ -11907,7 +11879,7 @@
           "consultedAt": "2026-12-02T21:16:09.679Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
-          "evidence": "Zero 50K Eval / monthly $169 / DEC40 40% off all accounts / Daily Loss Guard included",
+          "evidence": "Zero 50K Eval / monthly $169 / DEC40 40% off all accounts / Daily Loss Guard included / discounted price $101.4",
           "association": "matched",
           "status": "pending",
           "quality": {

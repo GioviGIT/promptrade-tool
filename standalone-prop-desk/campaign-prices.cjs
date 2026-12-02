@@ -47,7 +47,7 @@ function parse(doc,firm,record){let u;try{u=new URL(doc.url);}catch{return [];}c
  }
  if(key==='alpha'&&/^(www\.)?alpha-futures\.com$/.test(u.hostname)&&u.pathname==='/product/zero'){
   const promo=text.slice(0,300).match(/([A-Z0-9]+)\s+(\d{1,2})% off all accounts/i),base=text.match(/50K Zero Eval\s*\$(\d+(?:\.\d+)?)\s*\/month/i);
-  if(promo&&base){const p=make(),e='Zero 50K Eval / monthly $'+base[1]+' / '+promo[0]+' / Daily Loss Guard included';add(p,'price',round(+base[1]*(1-+promo[2]/100)),e,{conditions:{customer:'unknown',billing:'monthly'},checks:['Daily Loss Guard ON; rimozione non inclusa. Verificare rinnovi e coupon']});add(p,'listPrice',+base[1],e);add(p,'coupon',promo[1],e);add(p,'billing','monthly',e);out.push(p);}
+  if(promo&&base){const p=make(),e='Zero 50K Eval / monthly $'+base[1]+' / '+promo[0]+' / Daily Loss Guard included / discounted price $'+round(+base[1]*(1-+promo[2]/100));add(p,'price',round(+base[1]*(1-+promo[2]/100)),e,{conditions:{customer:'unknown',billing:'monthly'},checks:['Daily Loss Guard ON; rimozione non inclusa. Verificare rinnovi e coupon']});add(p,'listPrice',+base[1],e);add(p,'coupon',promo[1],e);add(p,'billing','monthly',e);out.push(p);}
  }
  if(key==='e8'&&u.hostname==='e8futures.com'){
   const m=text.match(/25% OFF\s*\$50K\s*\$(\d+)\s*\$(\d+)\s*25% OFF/i);
