@@ -9819,6 +9819,129 @@
       ],
       "signals": [],
       "entityType": "plan"
+    },
+    {
+      "id": "wide-a723f208b7188ea0",
+      "company": "IQ Capital",
+      "companyKey": "iqcapital",
+      "plan": "Core Futures 50K",
+      "size": 50000,
+      "observations": [
+        {
+          "field": "price",
+          "value": 135,
+          "company": "IQ Capital",
+          "plan": "Core Futures 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://www.iqcapital.io/pricing",
+          "sourceName": "Pricing & Plans | IQ Capital",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T14:45:19.942Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "50K · $135 · Profit Target: $3,000 · Max Drawdown: $2,000 · Profit Split: 90%",
+          "association": "matched",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown"
+          },
+          "checks": [
+            "Prezzo pubblicizzato: verificare DLL, opzioni e condizioni al checkout"
+          ],
+          "quality": {
+            "ok": true
+          }
+        }
+      ],
+      "signals": [],
+      "entityType": "plan"
+    },
+    {
+      "id": "wide-8f3175bd0d8048d6",
+      "company": "IQ Capital",
+      "companyKey": "iqcapital",
+      "plan": "Rapid Futures 50K",
+      "size": 50000,
+      "observations": [
+        {
+          "field": "price",
+          "value": 135,
+          "company": "IQ Capital",
+          "plan": "Rapid Futures 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://www.iqcapital.io/pricing",
+          "sourceName": "Pricing & Plans | IQ Capital",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T14:45:19.942Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "50K · $135 · Profit Target: $3,000 · Max Drawdown: $2,000 · Profit Split: 80%",
+          "association": "matched",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown"
+          },
+          "checks": [
+            "Prezzo pubblicizzato: verificare DLL, opzioni e condizioni al checkout"
+          ],
+          "quality": {
+            "ok": true
+          }
+        }
+      ],
+      "signals": [],
+      "entityType": "plan"
+    },
+    {
+      "id": "wide-fcdbaf8b206a5f1b",
+      "company": "IQ Capital",
+      "companyKey": "iqcapital",
+      "plan": "Flex Futures 50K",
+      "size": 50000,
+      "observations": [
+        {
+          "field": "price",
+          "value": 139,
+          "company": "IQ Capital",
+          "plan": "Flex Futures 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://www.iqcapital.io/pricing",
+          "sourceName": "Pricing & Plans | IQ Capital",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T14:45:19.942Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "50K · $139 · Profit Target: $3,000 · Max Drawdown: $2,000 · Profit Split: 90%",
+          "association": "matched",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown"
+          },
+          "checks": [
+            "Prezzo pubblicizzato: verificare DLL, opzioni e condizioni al checkout"
+          ],
+          "quality": {
+            "ok": true
+          }
+        }
+      ],
+      "signals": [],
+      "entityType": "plan"
     }
   ],
   "sources": [
@@ -11916,6 +12039,14 @@
       "status": "read",
       "method": "http",
       "readAt": "2026-12-02T14:30:37.850Z"
+    },
+    {
+      "url": "https://www.iqcapital.io/pricing",
+      "title": "Pricing & Plans | IQ Capital",
+      "sourceType": "official",
+      "status": "read",
+      "method": "http",
+      "readAt": "2026-12-02T14:45:19.942Z"
     }
   ],
   "attempts": [
@@ -13716,7 +13847,7 @@
   "omitted": 38,
   "note": "Ricerca ampia ma limitata: fonti lette e tentativi visibili. I dati sono preliminari; nessuna conferma o modifica dell’inventario.",
   "sourceValidation": {
-    "removedSources": 130,
+    "removedSources": 0,
     "policy": "Identità della società e settore prop trading; domini ufficiali distinti dagli omonimi"
   },
   "lastTargetedReadAt": "2026-12-02T14:30:37.850Z"

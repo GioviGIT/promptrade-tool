@@ -19,7 +19,7 @@ jobs:
         with:
           node-version: '24'
       - name: Test catalog, sources and Player selection
-        run: node --test standalone-prop-desk/catalog-ui.test.cjs standalone-prop-desk/source-relevance.test.cjs standalone-prop-desk/wide-research.test.cjs standalone-prop-desk/exclusions.test.cjs standalone-prop-desk/opportunities.test.cjs standalone-prop-desk/spark-flow.test.cjs
+        run: node --test standalone-prop-desk/reference-pricing.test.cjs standalone-prop-desk/catalog-ui.test.cjs standalone-prop-desk/source-relevance.test.cjs standalone-prop-desk/wide-research.test.cjs standalone-prop-desk/exclusions.test.cjs standalone-prop-desk/opportunities.test.cjs standalone-prop-desk/spark-flow.test.cjs
       - run: node scripts/tool-spark/research.cjs
       - run: python3 scripts/tool-spark/build.py
       - name: Validate public package
