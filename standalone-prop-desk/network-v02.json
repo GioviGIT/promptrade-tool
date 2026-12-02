@@ -1,0 +1,591 @@
+{
+  "lastAttemptAt": "2026-11-29T05:49:38.598Z",
+  "day": "2026-11-29",
+  "offers": {
+    "lucid": {
+      "status": "pending",
+      "finalPrice": null,
+      "coupon": "VAULT",
+      "verifiedAt": null,
+      "source": "https://lucidtrading.com/?account=lucid-pro-50000",
+      "remainingUses": null,
+      "expiresAt": null,
+      "note": "Prezzo o variante non estratti in modo univoco: confermare manualmente.",
+      "checkedAt": "2026-11-29T05:49:38.598Z"
+    },
+    "tradeify": {
+      "status": "pending",
+      "finalPrice": null,
+      "coupon": "",
+      "verifiedAt": null,
+      "source": "https://tradeify.co/",
+      "remainingUses": null,
+      "expiresAt": null,
+      "note": "La pagina mostra banner e date promozionali non congruenti: nessun prezzo Growth 50K viene applicato automaticamente.",
+      "checkedAt": "2026-11-29T05:49:38.598Z",
+      "lastError": "HTTP 403"
+    },
+    "fundednext": {
+      "status": "verified",
+      "finalPrice": 134.99,
+      "coupon": "RAPID",
+      "verifiedAt": "2026-11-17T14:18:37.823Z",
+      "source": "https://helpfutures.fundednext.com/en/articles/16295692-fundednext-futures-rapid-daily-rapid-pro-up-to-50-discount-offer",
+      "remainingUses": null,
+      "expiresAt": null,
+      "note": "Rapid Pro 50K · DLL add-on · acquisti successivi per utente esistente. Prezzo pubblicato, da confermare al checkout.",
+      "listPrice": 299.99,
+      "proof": "50K | $299.99 | $134.99",
+      "checkedAt": "2026-11-29T05:49:38.598Z",
+      "lastError": "HTTP 404"
+    },
+    "fff": {
+      "status": "verified",
+      "finalPrice": 116.35,
+      "coupon": "FFF",
+      "verifiedAt": "2026-11-10T23:07:19.550Z",
+      "source": "https://www.fundedfuturesfamily.com/",
+      "remainingUses": null,
+      "expiresAt": null,
+      "note": "Prime Standard 50K · primo addebito mensile. Calcolo prudenziale con 35% (fascia dopo i primi 5 usi); non assume disponibilità del 45%. Rinnovi e scadenza da confermare al checkout.",
+      "listPrice": 179,
+      "proof": "$50,000 | $179/mo · 4 minis/40 micros | $204/mo · 5 minis/50 micros · PRIME — 40% OFF EVALS & RESETS (5 uses, then 35%",
+      "checkedAt": "2026-11-29T05:49:38.598Z",
+      "lastError": "Reindirizzamento a host diverso"
+    },
+    "alpha-zero": {
+      "status": "pending",
+      "finalPrice": null,
+      "coupon": "",
+      "verifiedAt": null,
+      "source": "https://alpha-futures.com/product/zero",
+      "remainingUses": null,
+      "expiresAt": null,
+      "note": "Listino Zero 50K presente; coupon non associato con certezza a questo piano. Serve preventivo della variante.",
+      "checkedAt": "2026-11-29T05:49:38.598Z"
+    },
+    "mff-builder": {
+      "status": "pending",
+      "finalPrice": null,
+      "coupon": "",
+      "verifiedAt": null,
+      "source": "https://myfundedfutures.com/",
+      "remainingUses": null,
+      "expiresAt": null,
+      "note": "Builder 50K individuato: 1 day, EOD, attivazione $0. Limite sim funded 1. Codice e sconto per acquisti successivi da confermare.",
+      "checkedAt": "2026-11-29T05:49:38.598Z"
+    },
+    "apex": {
+      "finalPrice": null,
+      "coupon": "",
+      "verifiedAt": null,
+      "source": "https://apextraderfunding.com/help-center/uncategorized/no-activation-fee-evaluations/",
+      "status": "pending",
+      "checkedAt": "2026-11-29T05:49:38.598Z",
+      "lastError": "HTTP 403"
+    },
+    "bulenox": {
+      "status": "pending",
+      "finalPrice": null,
+      "coupon": "",
+      "verifiedAt": null,
+      "source": "https://bulenox.com/",
+      "remainingUses": null,
+      "expiresAt": null,
+      "note": "Prezzo o variante non estratti in modo univoco: confermare manualmente.",
+      "checkedAt": "2026-11-29T05:49:38.598Z"
+    },
+    "aqua": {
+      "status": "pending",
+      "finalPrice": null,
+      "coupon": "",
+      "verifiedAt": null,
+      "source": "https://intercom.help/aquafutures-help-center/en/articles/16934774-standard-account-rules",
+      "remainingUses": null,
+      "expiresAt": null,
+      "note": "Prezzo o variante non estratti in modo univoco: confermare manualmente.",
+      "checkedAt": "2026-11-29T05:49:38.598Z"
+    },
+    "futureselite": {
+      "status": "pending",
+      "finalPrice": null,
+      "coupon": "",
+      "verifiedAt": null,
+      "source": "https://faq.futureselite.com/en/articles/17584343-prime-rules-at-a-glance",
+      "remainingUses": null,
+      "expiresAt": null,
+      "note": "Prezzo o variante non estratti in modo univoco: confermare manualmente.",
+      "checkedAt": "2026-11-29T05:49:38.598Z"
+    },
+    "blueguardian": {
+      "status": "pending",
+      "finalPrice": null,
+      "coupon": "",
+      "verifiedAt": null,
+      "source": "https://helpfutures.blueguardian.com/en/articles/15654479-standard-account-rules",
+      "remainingUses": null,
+      "expiresAt": null,
+      "note": "Prezzo o variante non estratti in modo univoco: confermare manualmente.",
+      "checkedAt": "2026-11-29T05:49:38.598Z",
+      "lastError": "Reindirizzamento a host diverso"
+    },
+    "e8-signature": {
+      "status": "pending",
+      "finalPrice": null,
+      "coupon": "",
+      "verifiedAt": null,
+      "source": "https://helpfutures.e8markets.com/en/articles/11755943-e8-signature",
+      "remainingUses": null,
+      "expiresAt": null,
+      "note": "Prezzo o variante non estratti in modo univoco: confermare manualmente.",
+      "checkedAt": "2026-11-29T05:49:38.598Z",
+      "lastError": "HTTP 403"
+    }
+  },
+  "sources": [
+    {
+      "id": "alpha-zero",
+      "urls": [
+        "https://alpha-futures.com/product/zero",
+        "https://help.alpha-futures.com/en/articles/11771813-zero-account-overview"
+      ],
+      "checkedAt": "2026-11-29T05:49:38.598Z",
+      "lastSuccessAt": "2026-11-29T05:49:38.598Z",
+      "signatureVersion": 2,
+      "status": "ok",
+      "hash": "87b1f2864c1b1464273256f374234ffbd117318b681bf00b5899d1d108c74a06",
+      "changed": true,
+      "offerStatus": "pending"
+    },
+    {
+      "id": "apex",
+      "urls": [
+        "https://apextraderfunding.com/help-center/uncategorized/no-activation-fee-evaluations/",
+        "https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-evaluations/"
+      ],
+      "checkedAt": "2026-11-29T05:49:38.598Z",
+      "lastSuccessAt": null,
+      "signatureVersion": null,
+      "status": "error",
+      "error": "HTTP 403",
+      "hash": null
+    },
+    {
+      "id": "aqua",
+      "urls": [
+        "https://intercom.help/aquafutures-help-center/en/articles/16934774-standard-account-rules",
+        "https://intercom.help/aquafutures-help-center/en/articles/16941660-payout-policy"
+      ],
+      "checkedAt": "2026-11-29T05:49:38.598Z",
+      "lastSuccessAt": "2026-11-29T05:49:38.598Z",
+      "signatureVersion": 2,
+      "status": "ok",
+      "hash": "af6253548e8b11d88d963c3c6000efc3903030d3038b5511c44e58006131be4a",
+      "changed": false,
+      "offerStatus": "pending"
+    },
+    {
+      "id": "blueguardian",
+      "urls": [
+        "https://helpfutures.blueguardian.com/en/articles/15654479-standard-account-rules",
+        "https://helpfutures.blueguardian.com/en/articles/15654479-standard-account-rules"
+      ],
+      "checkedAt": "2026-11-29T05:49:38.598Z",
+      "lastSuccessAt": "2026-11-10T23:07:19.550Z",
+      "signatureVersion": 2,
+      "status": "error",
+      "error": "Reindirizzamento a host diverso",
+      "hash": "43c9b81288fa4fcc8c9f3f21b5124d13853f229d764f5f77167e8a64d560cfab"
+    },
+    {
+      "id": "bulenox",
+      "urls": [
+        "https://bulenox.com/",
+        "https://bulenox.com/help-center/momentum"
+      ],
+      "checkedAt": "2026-11-29T05:49:38.598Z",
+      "lastSuccessAt": "2026-11-29T05:49:38.598Z",
+      "signatureVersion": 2,
+      "status": "ok",
+      "hash": "e5c1591c92bca1d875d290e320e6a8c3733d03cdaf15918021c6fba2f7b66eb9",
+      "changed": false,
+      "offerStatus": "pending"
+    },
+    {
+      "id": "e8-signature",
+      "urls": [
+        "https://helpfutures.e8markets.com/en/articles/11755943-e8-signature",
+        "https://helpfutures.e8markets.com/en/articles/11755943-e8-signature"
+      ],
+      "checkedAt": "2026-11-29T05:49:38.598Z",
+      "lastSuccessAt": "2026-11-10T23:07:19.550Z",
+      "signatureVersion": 2,
+      "status": "error",
+      "error": "HTTP 403",
+      "hash": "2b232856d2652113287f58c10570bdcc9f7515e8c49514819396e4103c7d1864"
+    },
+    {
+      "id": "fff",
+      "urls": [
+        "https://www.fundedfuturesfamily.com/",
+        "https://www.fundedfuturesfamily.com/prime-plan/"
+      ],
+      "checkedAt": "2026-11-29T05:49:38.598Z",
+      "lastSuccessAt": "2026-11-10T23:07:19.550Z",
+      "signatureVersion": 2,
+      "status": "error",
+      "error": "Reindirizzamento a host diverso",
+      "hash": "c95bffa632269760ea1594a0da8d74153bc10349d30426d1ffafce8f2a62fd19"
+    },
+    {
+      "id": "fundednext",
+      "urls": [
+        "https://helpfutures.fundednext.com/en/articles/16295692-fundednext-futures-rapid-daily-rapid-pro-up-to-50-discount-offer",
+        "https://helpfutures.fundednext.com/en/articles/17229667-what-is-fundednext-futures-rapid-pro-daily-challenge"
+      ],
+      "checkedAt": "2026-11-29T05:49:38.598Z",
+      "lastSuccessAt": "2026-11-17T14:18:37.823Z",
+      "signatureVersion": 2,
+      "status": "error",
+      "error": "HTTP 404",
+      "hash": "de241838dd8c391c6aad80f25409d1df0bb7cc81a69ab4d6d4b9b0b31850ad7d"
+    },
+    {
+      "id": "futureselite",
+      "urls": [
+        "https://faq.futureselite.com/en/articles/17584343-prime-rules-at-a-glance",
+        "https://faq.futureselite.com/en/articles/17584395-prime-funded-stage-and-payouts"
+      ],
+      "checkedAt": "2026-11-29T05:49:38.598Z",
+      "lastSuccessAt": "2026-11-29T05:49:38.598Z",
+      "signatureVersion": 2,
+      "status": "ok",
+      "hash": "a14e0940ded6ca302e75e74d58d8611e239839deb3a811a57d0aee54f7cc7cbc",
+      "changed": true,
+      "offerStatus": "pending"
+    },
+    {
+      "id": "lucid",
+      "urls": [
+        "https://lucidtrading.com/?account=lucid-pro-50000",
+        "https://support.lucidtrading.com/en/articles/12890029-lucidpro-evaluation-account"
+      ],
+      "checkedAt": "2026-11-29T05:49:38.598Z",
+      "lastSuccessAt": "2026-11-29T05:49:38.598Z",
+      "signatureVersion": 2,
+      "status": "ok",
+      "hash": "c68de2ceaa815dadd70af49d6b20c8f66f22db6c3d83295dd701d74f116b89f1",
+      "changed": false,
+      "offerStatus": "pending"
+    },
+    {
+      "id": "mff-builder",
+      "urls": [
+        "https://myfundedfutures.com/",
+        "https://help.myfundedfutures.com/en/articles/14290805-builder-plan-50k-a-comprehensive-guide"
+      ],
+      "checkedAt": "2026-11-29T05:49:38.598Z",
+      "lastSuccessAt": "2026-11-29T05:49:38.598Z",
+      "signatureVersion": 2,
+      "status": "ok",
+      "hash": "4d7123baf1a9f7fde15cf5cf0f23c3911e39e8dd8d78d20b98637093c25eada4",
+      "changed": true,
+      "offerStatus": "pending"
+    },
+    {
+      "id": "tradeify",
+      "urls": [
+        "https://tradeify.co/",
+        "https://help.tradeify.co/en/articles/10495915-growth-evaluation-accounts"
+      ],
+      "checkedAt": "2026-11-29T05:49:38.598Z",
+      "lastSuccessAt": "2026-11-02T21:45:46.724Z",
+      "signatureVersion": 2,
+      "status": "error",
+      "error": "HTTP 403",
+      "hash": "c48a367ecdfcb63a7fbb3e56bee2066748a375ef10b452581ce4e0eaa278d6f7"
+    }
+  ],
+  "changes": [
+    {
+      "id": "futureselite",
+      "at": "2026-11-29T05:49:38.598Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "mff-builder",
+      "at": "2026-11-29T05:49:38.598Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "alpha-zero",
+      "at": "2026-11-29T05:49:38.598Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "futureselite",
+      "at": "2026-11-17T08:06:42.340Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fundednext",
+      "at": "2026-11-17T08:06:42.340Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "e8-signature",
+      "at": "2026-11-10T23:07:19.550Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "mff-builder",
+      "at": "2026-11-10T23:07:19.550Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fff",
+      "at": "2026-11-10T23:07:19.550Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fff",
+      "at": "2026-11-10T07:23:23.332Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "blueguardian",
+      "at": "2026-11-09T08:41:19.578Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "mff-builder",
+      "at": "2026-11-09T08:41:19.578Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fff",
+      "at": "2026-11-09T08:41:19.578Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "blueguardian",
+      "at": "2026-11-08T17:48:56.794Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "mff-builder",
+      "at": "2026-11-08T17:48:56.794Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fff",
+      "at": "2026-11-08T17:48:56.794Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fff",
+      "at": "2026-11-07T16:43:00.233Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "blueguardian",
+      "at": "2026-11-07T16:26:13.996Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fundednext",
+      "at": "2026-11-07T16:26:13.996Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fff",
+      "at": "2026-11-07T16:26:13.996Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fff",
+      "at": "2026-11-06T15:49:28.605Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "mff-builder",
+      "at": "2026-11-06T15:35:21.107Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fundednext",
+      "at": "2026-11-06T15:35:21.107Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fff",
+      "at": "2026-11-06T15:35:21.107Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fff",
+      "at": "2026-11-05T19:52:12.506Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "blueguardian",
+      "at": "2026-11-05T19:51:53.525Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "alpha-zero",
+      "at": "2026-11-05T19:51:53.525Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fundednext",
+      "at": "2026-11-05T19:51:53.525Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fff",
+      "at": "2026-11-05T19:51:53.525Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fff",
+      "at": "2026-11-03T17:59:30.681Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fff",
+      "at": "2026-11-03T13:16:43.660Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fff",
+      "at": "2026-11-03T13:14:34.488Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fff",
+      "at": "2026-11-02T21:45:46.724Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fff",
+      "at": "2026-11-02T09:31:41.096Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fff",
+      "at": "2026-11-02T09:15:18.325Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fff",
+      "at": "2026-11-01T20:32:31.146Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fff",
+      "at": "2026-11-01T18:09:18.093Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "bulenox",
+      "at": "2026-11-01T11:37:05.950Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fff",
+      "at": "2026-11-01T11:37:05.950Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fff",
+      "at": "2026-10-31T22:46:05.890Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fff",
+      "at": "2026-10-31T22:06:40.644Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fff",
+      "at": "2026-10-31T22:02:23.515Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fff",
+      "at": "2026-10-31T21:43:15.328Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fff",
+      "at": "2026-10-31T21:17:03.429Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fff",
+      "at": "2026-10-31T17:13:55.828Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fff",
+      "at": "2026-10-31T15:30:22.158Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "aqua",
+      "at": "2026-10-30T19:43:29.359Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fff",
+      "at": "2026-10-30T19:43:29.359Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fff",
+      "at": "2026-10-30T18:28:31.418Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "alpha-zero",
+      "at": "2026-10-30T18:24:21.099Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fff",
+      "at": "2026-10-30T18:24:21.099Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fff",
+      "at": "2026-10-30T14:04:09.394Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fff",
+      "at": "2026-10-30T14:03:57.900Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fff",
+      "at": "2026-10-30T14:03:33.075Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fff",
+      "at": "2026-10-30T14:03:17.767Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fundednext",
+      "at": "2026-10-30T14:03:17.767Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
+    {
+      "id": "fff",
+      "at": "2026-10-30T11:48:31.346Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+.desk-*
+*.local.json
+*accounting*.csv
+node_modules/
+.env*
+*firebase*account*.json
+gha-creds-*.json

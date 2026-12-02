@@ -1,0 +1,3730 @@
+{
+  "schemaVersion": 2,
+  "selectionMethod": "20 operatori Futures con offerta 50K e fonti pubbliche. Selezione editoriale, non graduatoria di solidità o garanzia di affidabilità.",
+  "researchedAt": "2026-10-23T14:38:22Z",
+  "updatedAt": "2026-12-02T10:09:21.465Z",
+  "nextDue": "Daily / Europe/Rome",
+  "plans": [
+    {
+      "id": "topstep",
+      "firm": "Topstep",
+      "plan": "Trading Combine Standard",
+      "accountSize": 50000,
+      "phase": "evaluation",
+      "currency": "USD",
+      "target": 3000,
+      "drawdown": 2000,
+      "drawdownMode": "eod",
+      "fee": 49,
+      "billing": "Mensile",
+      "activation": 149,
+      "dailyLoss": null,
+      "minis": 5,
+      "micros": 50,
+      "minDays": 2,
+      "consistencyPercent": 55,
+      "consistencyBasis": "target",
+      "consistencyBoundary": "inclusive",
+      "platforms": [
+        "TopstepX",
+        "Quantower via TopstepX"
+      ],
+      "fundedNotes": "Express: percorso Standard o Consistency. Non confondere il target del Combine con la consistency XFA.",
+      "notes": "DLL opzionale: verificare il percorso acquistato.",
+      "verifiedAt": "2026-10-23T14:38:22Z",
+      "sources": [
+        {
+          "id": "topstep-rules",
+          "url": "https://help.topstep.com/en/articles/8284197-trading-combine-parameters",
+          "scope": "Trading Combine Standard · 50K · evaluation",
+          "fields": [
+            "target",
+            "drawdown"
+          ],
+          "parser": "table",
+          "extract": {
+            "mode": "parameters",
+            "fields": {
+              "target": "^Profit Target$",
+              "drawdown": "^Maximum Loss Limit$",
+              "minDays": "^Minimum trading days$",
+              "minis": {
+                "label": "^Maximum Position Size$",
+                "pattern": "(\\d+) mini"
+              },
+              "micros": {
+                "label": "^Maximum Position Size$",
+                "pattern": "/\\s*(\\d+) micro"
+              },
+              "consistencyPercent": "^Consistency Target$"
+            }
+          }
+        },
+        {
+          "id": "topstep-price",
+          "url": "https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions",
+          "scope": "Trading Combine Standard 50K",
+          "fields": [
+            "fee",
+            "activation"
+          ],
+          "parser": "table",
+          "extract": {
+            "mode": "accounts",
+            "tableIndex": 0,
+            "fields": {
+              "fee": "^Standard Path$"
+            }
+          }
+        },
+        {
+          "id": "topstep-dd",
+          "url": "https://help.topstep.com/en/articles/8284204-what-is-the-maximum-loss-limit",
+          "scope": "Trading Combine",
+          "fields": [
+            "drawdown"
+          ],
+          "parser": "table",
+          "extract": {
+            "mode": "accounts",
+            "fields": {
+              "drawdown": "^Maximum Loss Limit$"
+            }
+          }
+        }
+      ],
+      "evidence": {
+        "target": {
+          "sourceId": "topstep-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "$50K | Profit Target | $3,000"
+        },
+        "drawdown": {
+          "sourceId": "topstep-dd",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "$50K | Maximum Loss Limit | $2,000"
+        },
+        "fee": {
+          "sourceId": "topstep-price",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "50K | Standard Path | $49/month"
+        },
+        "activation": {
+          "sourceId": "topstep-price",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "minis": {
+          "sourceId": "topstep-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "$50K | Maximum Position Size | 5 mini / 50 micro"
+        },
+        "micros": {
+          "sourceId": "topstep-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "$50K | Maximum Position Size | 5 mini / 50 micro"
+        },
+        "minDays": {
+          "sourceId": "topstep-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "$50K | Minimum trading days | 2"
+        },
+        "consistencyPercent": {
+          "sourceId": "topstep-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "$50K | Consistency Target | 55% of Profit Target"
+        }
+      },
+      "reviewRequired": true,
+      "status": "review",
+      "lastCheckedAt": "2026-12-02T10:09:21.465Z",
+      "confirmedFields": 8,
+      "reachableSources": 3,
+      "updateIssues": [
+        "Testo ufficiale modificato: topstep-rules",
+        "Testo ufficiale modificato: topstep-price",
+        "Testo ufficiale modificato: topstep-dd"
+      ]
+    },
+    {
+      "id": "apex",
+      "firm": "Apex Trader Funding",
+      "plan": "Intraday Evaluation",
+      "accountSize": 50000,
+      "phase": "evaluation",
+      "currency": "USD",
+      "target": 3000,
+      "drawdown": 2000,
+      "drawdownMode": "intraday",
+      "fee": 249,
+      "billing": "Listino · piattaforma da verificare",
+      "activation": null,
+      "dailyLoss": 0,
+      "minis": 6,
+      "micros": null,
+      "minDays": 0,
+      "consistencyPercent": 0,
+      "consistencyBasis": "none",
+      "consistencyBoundary": "inclusive",
+      "platforms": [
+        "Rithmic",
+        "Tradovate",
+        "WealthCharts"
+      ],
+      "fundedNotes": "Nuovo PA Intraday 50K: cinque giorni da 200 USD, consistency inferiore al 50%, saldo minimo 52.600 USD per richiesta. Attivazione Standard da verificare.",
+      "notes": "Intraday Standard 50K: listino pubblicizzato 249 USD, coupon SAVENOW 24,90 USD; 5-Pack 95 USD. Vendor e condizioni finali aperti. Non è il piano EOD.",
+      "verifiedAt": "2026-10-23T14:38:22Z",
+      "sources": [
+        {
+          "id": "apex-rules",
+          "url": "https://apextraderfunding.com/help-center/evaluation-accounts-ea/intraday-trailing-drawdown-evaluations/",
+          "scope": "Intraday Evaluation · 50K · evaluation",
+          "fields": [
+            "target",
+            "drawdown"
+          ],
+          "parser": "monitor"
+        },
+        {
+          "id": "apex-costs-apex-browser",
+          "url": "https://apextraderfunding.com/?picker_balance=50k&picker_fee=standard&picker_type=trail-intraday",
+          "scope": "50K Intraday Standard advertised list, vendor not selected",
+          "parser": "monitor",
+          "fields": [
+            "fee"
+          ]
+        },
+        {
+          "id": "apex-facts-fundedActivation",
+          "url": "https://apextraderfunding.com/help-center/uncategorized/no-activation-fee-evaluations/",
+          "scope": "Intraday Evaluation 50K · costi/funded documentati",
+          "parser": "monitor",
+          "fields": []
+        },
+        {
+          "id": "apex-facts-fundedDeadline",
+          "url": "https://apextraderfunding.com/help-center/billing/pa-activation-process-deadline-explained/",
+          "scope": "Intraday Evaluation 50K · costi/funded documentati",
+          "parser": "monitor",
+          "fields": []
+        },
+        {
+          "id": "apex-facts-fundedPayout",
+          "url": "https://apextraderfunding.com/help-center/intraday-trailing-drawdown-accounts/intraday-trailing-drawdown-payouts/",
+          "scope": "Intraday Evaluation 50K · costi/funded documentati",
+          "parser": "monitor",
+          "fields": []
+        }
+      ],
+      "evidence": {
+        "target": {
+          "sourceId": "apex-rules",
+          "url": "https://apextraderfunding.com/help-center/evaluation-accounts-ea/intraday-trailing-drawdown-evaluations/",
+          "verifiedAt": "2026-11-14T16:57:33.380Z",
+          "method": "editorial-official-source",
+          "sourceHash": "64858c71bee365f09a270681fe70000debb97d61f7dc5e9aca8dc846f3d09169",
+          "note": "Intraday evaluation 50K; no fixed minimum, may pass in a day"
+        },
+        "drawdown": {
+          "sourceId": "apex-rules",
+          "url": "https://apextraderfunding.com/help-center/evaluation-accounts-ea/intraday-trailing-drawdown-evaluations/",
+          "verifiedAt": "2026-11-14T16:57:33.380Z",
+          "method": "editorial-official-source",
+          "sourceHash": "64858c71bee365f09a270681fe70000debb97d61f7dc5e9aca8dc846f3d09169",
+          "note": "Intraday evaluation 50K; no fixed minimum, may pass in a day"
+        },
+        "minis": {
+          "sourceId": "apex-rules",
+          "url": "https://apextraderfunding.com/help-center/evaluation-accounts-ea/intraday-trailing-drawdown-evaluations/",
+          "verifiedAt": "2026-11-14T16:57:33.380Z",
+          "method": "editorial-official-source",
+          "sourceHash": "64858c71bee365f09a270681fe70000debb97d61f7dc5e9aca8dc846f3d09169",
+          "note": "Intraday evaluation 50K; no fixed minimum, may pass in a day"
+        },
+        "minDays": {
+          "sourceId": "apex-rules",
+          "url": "https://apextraderfunding.com/help-center/evaluation-accounts-ea/intraday-trailing-drawdown-evaluations/",
+          "verifiedAt": "2026-11-14T16:57:33.380Z",
+          "method": "editorial-official-source",
+          "sourceHash": "64858c71bee365f09a270681fe70000debb97d61f7dc5e9aca8dc846f3d09169",
+          "note": "Intraday evaluation 50K; no fixed minimum, may pass in a day"
+        },
+        "consistencyPercent": {
+          "sourceId": "apex-rules",
+          "url": "https://apextraderfunding.com/help-center/evaluation-accounts-ea/intraday-trailing-drawdown-evaluations/",
+          "verifiedAt": "2026-11-14T16:57:33.380Z",
+          "method": "editorial-official-source",
+          "sourceHash": "64858c71bee365f09a270681fe70000debb97d61f7dc5e9aca8dc846f3d09169",
+          "note": "Intraday evaluation 50K; no fixed minimum, may pass in a day"
+        },
+        "dailyLoss": {
+          "sourceId": "apex-rules",
+          "url": "https://apextraderfunding.com/help-center/evaluation-accounts-ea/intraday-trailing-drawdown-evaluations/",
+          "verifiedAt": "2026-11-14T16:57:33.380Z",
+          "method": "editorial-official-source",
+          "sourceHash": "64858c71bee365f09a270681fe70000debb97d61f7dc5e9aca8dc846f3d09169",
+          "note": "Intraday evaluation 50K; no fixed minimum, may pass in a day"
+        },
+        "fee": {
+          "sourceId": "apex-costs-apex-browser",
+          "url": "https://apextraderfunding.com/?picker_balance=50k&picker_fee=standard&picker_type=trail-intraday",
+          "verifiedAt": "2026-11-14T17:18:14.636Z",
+          "method": "editorial-official-source",
+          "sourceHash": "24a5ca14046caec7d689a714dc0174e0cc4f0c02018958bf90a9e2688446fc23",
+          "note": "50K Intraday Standard advertised list, vendor not selected"
+        }
+      },
+      "reviewRequired": true,
+      "status": "review",
+      "lastCheckedAt": "2026-12-02T10:09:21.465Z",
+      "confirmedFields": 0,
+      "reachableSources": 0,
+      "updateIssues": [
+        "apex-rules: HTTP 403",
+        "apex-costs-apex-browser: HTTP 403",
+        "apex-facts-fundedActivation: HTTP 403",
+        "apex-facts-fundedDeadline: HTTP 403",
+        "apex-facts-fundedPayout: HTTP 403"
+      ],
+      "publicFacts": [
+        {
+          "key": "price",
+          "label": [
+            "Listino / promo pubblicizzata",
+            "List / advertised promotion"
+          ],
+          "value": [
+            "249 USD / 24,90 USD con SAVENOW",
+            "USD 249 / USD 24.90 with SAVENOW"
+          ],
+          "variant": [
+            "50K Intraday Standard · vendor non selezionato",
+            "50K Intraday Standard · vendor not selected"
+          ],
+          "phase": "evaluation",
+          "status": "confirmed",
+          "source": {
+            "url": "https://apextraderfunding.com/?picker_balance=50k&picker_fee=standard&picker_type=trail-intraday",
+            "verifiedAt": "2026-11-14T17:18:14.636Z",
+            "hash": "24a5ca14046caec7d689a714dc0174e0cc4f0c02018958bf90a9e2688446fc23",
+            "excerpt": "$249.00",
+            "method": "browser-rendered"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "failed"
+        },
+        {
+          "key": "bundle",
+          "label": [
+            "5-Pack pubblicizzato",
+            "Advertised 5-Pack"
+          ],
+          "value": [
+            "950 USD / 95 USD con coupon (19 USD/conto)",
+            "USD 950 / USD 95 with coupon (USD 19/account)"
+          ],
+          "variant": [
+            "50K Intraday Standard; vendor e applicabilità da verificare",
+            "50K Intraday Standard; vendor and eligibility require verification"
+          ],
+          "phase": "evaluation",
+          "status": "confirmed",
+          "source": {
+            "url": "https://apextraderfunding.com/?picker_balance=50k&picker_fee=standard&picker_type=trail-intraday",
+            "verifiedAt": "2026-11-14T17:18:14.636Z",
+            "hash": "24a5ca14046caec7d689a714dc0174e0cc4f0c02018958bf90a9e2688446fc23",
+            "excerpt": "$950.00",
+            "method": "browser-rendered"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "failed"
+        },
+        {
+          "key": "reset",
+          "label": [
+            "Reset evaluation",
+            "Evaluation reset"
+          ],
+          "value": [
+            "Non disponibile; accesso 30 giorni, poi scadenza",
+            "Unavailable; 30-day access then expiry"
+          ],
+          "variant": [
+            "Nuova evaluation Intraday; non Legacy",
+            "New Intraday evaluation; not Legacy"
+          ],
+          "phase": "evaluation",
+          "status": "confirmed",
+          "source": {
+            "url": "https://apextraderfunding.com/?picker_balance=50k&picker_fee=standard&picker_type=trail-intraday",
+            "verifiedAt": "2026-11-14T17:18:14.636Z",
+            "hash": "24a5ca14046caec7d689a714dc0174e0cc4f0c02018958bf90a9e2688446fc23",
+            "excerpt": "WILL EXPIRE AFTER 30 DAYS. NO RESETS.",
+            "method": "browser-rendered"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "failed"
+        },
+        {
+          "key": "fundedActivation",
+          "label": [
+            "Attivazione PA",
+            "PA activation"
+          ],
+          "value": [
+            "Standard: costo non trovato; No Activation Fee: 0 USD solo per quella variante",
+            "Standard: amount not found; No Activation Fee: USD 0 only for that variant"
+          ],
+          "variant": [
+            "Non attribuire 0 USD allo Standard",
+            "Do not assign USD 0 to Standard"
+          ],
+          "phase": "funded",
+          "status": "pending",
+          "source": {
+            "url": "https://apextraderfunding.com/help-center/uncategorized/no-activation-fee-evaluations/",
+            "verifiedAt": "2026-11-14T17:17:23.400Z",
+            "hash": "d7a1d1562bf6c7ecaaae1dac6230ebec0ad1df643a01d639a8695be23eec078f",
+            "excerpt": "",
+            "method": "official-http"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "failed"
+        },
+        {
+          "key": "fundedDeadline",
+          "label": [
+            "Termine attivazione",
+            "Activation deadline"
+          ],
+          "value": [
+            "7 giorni dalla marcatura Passed dopo la chiusura, non dal raggiungimento target",
+            "7 days from Passed after market close, not from hitting the target"
+          ],
+          "variant": [
+            "PA della stessa size e tipologia della evaluation",
+            "PA of matching evaluation size and type"
+          ],
+          "phase": "funded",
+          "status": "confirmed",
+          "source": {
+            "url": "https://apextraderfunding.com/help-center/billing/pa-activation-process-deadline-explained/",
+            "verifiedAt": "2026-11-14T17:17:23.533Z",
+            "hash": "255825ff1206eccf445f3c4a45b14858a76c4f2d87d80b11ec6f1fb6e6828da5",
+            "excerpt": "You have 7 days to complete the PA activation",
+            "method": "official-http"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "failed"
+        },
+        {
+          "key": "fundedPayout",
+          "label": [
+            "Condizioni PA Intraday",
+            "Intraday PA conditions"
+          ],
+          "value": [
+            "5 giorni ≥200 USD; consistency <50%; saldo minimo 52.600 USD; minimo payout 500 USD; split 100%; massimo 6 payout",
+            "5 days ≥USD 200; consistency <50%; minimum balance USD 52,600; USD 500 minimum payout; 100% split; maximum 6 payouts"
+          ],
+          "variant": [
+            "Nuovo PA 50K Intraday; non EOD o Legacy",
+            "New 50K Intraday PA; not EOD or Legacy"
+          ],
+          "phase": "funded",
+          "status": "confirmed",
+          "source": {
+            "url": "https://apextraderfunding.com/help-center/intraday-trailing-drawdown-accounts/intraday-trailing-drawdown-payouts/",
+            "verifiedAt": "2026-11-14T17:22:20.740Z",
+            "hash": "24bc9c0c47dd9adaaf602bc7f498ba79fb56058ed753750906fda9e3a94fd870",
+            "excerpt": "For example, on a 50K Intraday PA, you need to have a minimum of 5 trading days with a minimum of $200 profit",
+            "method": "official-http"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "failed"
+        }
+      ]
+    },
+    {
+      "id": "mff",
+      "firm": "MyFundedFutures",
+      "plan": "Rapid EOD",
+      "accountSize": 50000,
+      "phase": "evaluation",
+      "currency": "USD",
+      "target": 3000,
+      "drawdown": 2000,
+      "drawdownMode": "eod",
+      "fee": 275,
+      "billing": "Una tantum · listino senza coupon",
+      "activation": 0,
+      "dailyLoss": 0,
+      "minis": 3,
+      "micros": 30,
+      "minDays": 4,
+      "consistencyPercent": 30,
+      "consistencyBasis": "net",
+      "consistencyBoundary": "inclusive",
+      "platforms": [],
+      "fundedNotes": "Rapid EOD: attivazione gratuita; buffer 2.100 USD, minimo payout 500 USD, split 90%, senza consistency funded; variante DLL distinta.",
+      "notes": "Rapid EOD 50K: listino 275 USD, promo CLUB pubblicizzata 165 USD. Variante DLL e requisiti cliente da confermare al checkout.",
+      "verifiedAt": "2026-10-23T14:38:22Z",
+      "sources": [
+        {
+          "id": "mff-rules",
+          "url": "https://help.myfundedfutures.com/en/articles/16158363-rapid-eod-50k-a-comprehensive-look",
+          "scope": "Rapid EOD · 50K · evaluation",
+          "fields": [
+            "target",
+            "drawdown"
+          ],
+          "parser": "table",
+          "extract": {
+            "mode": "parameters",
+            "tableHint": "Evaluation Stage",
+            "fields": {
+              "target": "^Profit Target$",
+              "drawdown": "Maximum Loss Limit",
+              "dailyLoss": "^Daily Loss Limit$",
+              "minis": "^Max Contract$",
+              "consistencyPercent": "^Consistency$",
+              "minDays": "Minimum Trading Days"
+            }
+          }
+        },
+        {
+          "id": "mff-costs-mff-browser",
+          "url": "https://myfundedfutures.com/",
+          "scope": "Rapid EOD 50K advertised list; customer/DLL checkout pending",
+          "parser": "monitor",
+          "fields": [
+            "fee"
+          ]
+        },
+        {
+          "id": "mff-costs-mffFunded",
+          "url": "https://help.myfundedfutures.com/en/articles/18337038-rapid-eod-with-dll-a-detailed-look",
+          "scope": "Rapid EOD both DLL variants",
+          "parser": "monitor",
+          "fields": [
+            "activation"
+          ]
+        }
+      ],
+      "evidence": {
+        "target": {
+          "sourceId": "mff-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "Rapid EOD - $50,000 | Profit Target | $3,000"
+        },
+        "drawdown": {
+          "sourceId": "mff-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "Rapid EOD - $50,000 | Maximum Loss Limit (EOD) | $2,000"
+        },
+        "activation": {
+          "sourceId": "mff-costs-mffFunded",
+          "url": "https://help.myfundedfutures.com/en/articles/18337038-rapid-eod-with-dll-a-detailed-look",
+          "verifiedAt": "2026-11-14T17:17:21.686Z",
+          "method": "editorial-official-source",
+          "sourceHash": "34ca0cddbc8270a7003a76ed046af3043f117358c1c9fba0974ef5429b9de872",
+          "note": "Rapid EOD both DLL variants"
+        },
+        "dailyLoss": {
+          "sourceId": "mff-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "Rapid EOD - $50,000 | Daily Loss Limit | None"
+        },
+        "minis": {
+          "sourceId": "mff-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "Rapid EOD - $50,000 | Max Contract | 3 mini / 30 micro"
+        },
+        "micros": {
+          "sourceId": "mff-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "minDays": {
+          "sourceId": "mff-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "Rapid EOD - $50,000 | Minimum Trading Days | 4 Days"
+        },
+        "consistencyPercent": {
+          "sourceId": "mff-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "Rapid EOD - $50,000 | Consistency | 30% (Eval Only)"
+        },
+        "fee": {
+          "sourceId": "mff-costs-mff-browser",
+          "url": "https://myfundedfutures.com/",
+          "verifiedAt": "2026-11-14T17:18:30.709Z",
+          "method": "editorial-official-source",
+          "sourceHash": "a0d1833519bcbf860ef49d116b68788878148223c4a37ffa35246c8b3a319554",
+          "note": "Rapid EOD 50K advertised list; customer/DLL checkout pending"
+        }
+      },
+      "reviewRequired": true,
+      "status": "review",
+      "lastCheckedAt": "2026-12-02T10:09:21.465Z",
+      "confirmedFields": 6,
+      "reachableSources": 3,
+      "updateIssues": [
+        "Testo ufficiale modificato: mff-rules",
+        "Fonte modificata: mff-costs-mff-browser"
+      ],
+      "publicFacts": [
+        {
+          "key": "price",
+          "label": [
+            "Listino / promo pubblicizzata",
+            "List / advertised promotion"
+          ],
+          "value": [
+            "275 USD / 165 USD con CLUB; prima evaluation -50% separata",
+            "USD 275 / USD 165 with CLUB; separate first-evaluation -50% offer"
+          ],
+          "variant": [
+            "Rapid EOD 50K; DLL e condizioni cliente da confermare al checkout",
+            "Rapid EOD 50K; DLL and customer conditions require checkout verification"
+          ],
+          "phase": "evaluation",
+          "status": "incomplete",
+          "source": {
+            "url": "https://myfundedfutures.com/",
+            "verifiedAt": "2026-11-14T17:18:30.709Z",
+            "hash": "a0d1833519bcbf860ef49d116b68788878148223c4a37ffa35246c8b3a319554",
+            "excerpt": "Save 40% On Any Plan With Code CLUB",
+            "method": "browser-rendered"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "reachable",
+          "changeDetectedAt": "2026-11-15T09:54:47.184Z"
+        },
+        {
+          "key": "bundle",
+          "label": [
+            "Lotto, ripetibilità e reset",
+            "Bundle, repeat eligibility and reset"
+          ],
+          "value": [
+            "Prezzo del lotto e reset non verificati; non estendere lo sconto primo acquisto a cinque conti",
+            "Lot price and reset not verified; do not extend first-purchase discount to five accounts"
+          ],
+          "variant": [
+            "No DLL / DLL scelti al checkout",
+            "No DLL / DLL selected at checkout"
+          ],
+          "phase": "evaluation",
+          "status": "pending",
+          "source": {
+            "url": "https://myfundedfutures.com/",
+            "verifiedAt": "2026-11-14T17:18:30.709Z",
+            "hash": "a0d1833519bcbf860ef49d116b68788878148223c4a37ffa35246c8b3a319554",
+            "excerpt": "",
+            "method": "browser-rendered"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "reachable"
+        },
+        {
+          "key": "fundedActivation",
+          "label": [
+            "Attivazione funded",
+            "Funded activation"
+          ],
+          "value": [
+            "0 USD",
+            "USD 0"
+          ],
+          "variant": [
+            "Rapid EOD",
+            "Rapid EOD"
+          ],
+          "phase": "funded",
+          "status": "confirmed",
+          "source": {
+            "url": "https://help.myfundedfutures.com/en/articles/18337038-rapid-eod-with-dll-a-detailed-look",
+            "verifiedAt": "2026-11-14T17:17:21.686Z",
+            "hash": "34ca0cddbc8270a7003a76ed046af3043f117358c1c9fba0974ef5429b9de872",
+            "excerpt": "Rapid EOD account does not have an activation fee",
+            "method": "official-http"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "reachable"
+        },
+        {
+          "key": "fundedRisk",
+          "label": [
+            "Rischio funded",
+            "Funded risk"
+          ],
+          "value": [
+            "EOD 2.000 USD, lock +100 USD; DLL opzionale 1.000 USD soft pause; 3 mini/30 micro",
+            "USD 2,000 EOD, lock +USD 100; optional USD 1,000 soft-pause DLL; 3 mini/30 micro"
+          ],
+          "variant": [
+            "Rapid EOD 50K; vietate news T1",
+            "Rapid EOD 50K; T1 news prohibited"
+          ],
+          "phase": "funded",
+          "status": "confirmed",
+          "source": {
+            "url": "https://help.myfundedfutures.com/en/articles/18337038-rapid-eod-with-dll-a-detailed-look",
+            "verifiedAt": "2026-11-14T17:17:21.686Z",
+            "hash": "34ca0cddbc8270a7003a76ed046af3043f117358c1c9fba0974ef5429b9de872",
+            "excerpt": "T1 news trading is not allowed",
+            "method": "official-http"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "reachable"
+        },
+        {
+          "key": "fundedPayout",
+          "label": [
+            "Condizioni richieste",
+            "Payout requirements"
+          ],
+          "value": [
+            "Buffer 2.100 USD; profitto ciclo 500 USD; minimo 500 USD; giornaliero; split 90%; no consistency",
+            "USD 2,100 buffer; USD 500 cycle profit; USD 500 minimum; daily; 90% split; no consistency"
+          ],
+          "variant": [
+            "Rapid EOD 50K; No DLL e DLL",
+            "Rapid EOD 50K; No DLL and DLL"
+          ],
+          "phase": "funded",
+          "status": "confirmed",
+          "source": {
+            "url": "https://help.myfundedfutures.com/en/articles/18337038-rapid-eod-with-dll-a-detailed-look",
+            "verifiedAt": "2026-11-14T17:17:21.686Z",
+            "hash": "34ca0cddbc8270a7003a76ed046af3043f117358c1c9fba0974ef5429b9de872",
+            "excerpt": "Required Buffer: $1,100 (25K) / $2,100 (50K)",
+            "method": "official-http"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "reachable"
+        }
+      ]
+    },
+    {
+      "id": "tradeify",
+      "firm": "Tradeify",
+      "plan": "Select Evaluation",
+      "accountSize": 50000,
+      "phase": "evaluation",
+      "currency": "USD",
+      "target": 3000,
+      "drawdown": 2000,
+      "drawdownMode": "eod",
+      "fee": 165,
+      "billing": "Una tantum · listino senza coupon",
+      "activation": 0,
+      "dailyLoss": 0,
+      "minis": 4,
+      "micros": 40,
+      "minDays": 3,
+      "consistencyPercent": 40,
+      "consistencyBasis": "unknown",
+      "consistencyBoundary": "inclusive",
+      "platforms": [
+        "Tradovate",
+        "NinjaTrader",
+        "Rithmic",
+        "WealthCharts"
+      ],
+      "fundedNotes": "SELECT funded: attivazione gratuita; scelta permanente Flex o Daily. Parametri diversi, riportati separatamente nella tabella.",
+      "notes": "SELECT 50K base: listino 165 USD, reset 109 USD; add-on 50% separato. Coupon e prezzo finale da verificare.",
+      "verifiedAt": "2026-10-23T14:38:22Z",
+      "sources": [
+        {
+          "id": "tradeify-rules",
+          "url": "https://help.tradeify.co/en/articles/13252431-select-vs-growth-choosing-your-evaluation-type",
+          "scope": "Select Evaluation · 50K · evaluation",
+          "fields": [
+            "target",
+            "drawdown"
+          ],
+          "parser": "monitor"
+        },
+        {
+          "id": "tradeify-costs-tradeifyPrice",
+          "url": "https://help.tradeify.co/en/articles/14369021-tradeify-pricing-reference",
+          "scope": "SELECT 50K base40 list price, no coupon",
+          "parser": "monitor",
+          "fields": [
+            "fee"
+          ]
+        },
+        {
+          "id": "tradeify-facts-fundedFlex",
+          "url": "https://help.tradeify.co/en/articles/12853966-select-flex-and-select-daily-payout-policies",
+          "scope": "Select Evaluation 50K · costi/funded documentati",
+          "parser": "monitor",
+          "fields": []
+        }
+      ],
+      "evidence": {
+        "target": {
+          "sourceId": "tradeify-rules",
+          "url": "https://help.tradeify.co/en/articles/13252431-select-vs-growth-choosing-your-evaluation-type",
+          "verifiedAt": "2026-11-14T16:57:32.087Z",
+          "method": "editorial-official-source",
+          "sourceHash": "56ca965af51ecec823c99c2350dbe5aaba2499b1e128b4b639f33b2ce0ea75ea",
+          "note": "SELECT evaluation only; funded Flex/Daily and Growth not merged"
+        },
+        "drawdown": {
+          "sourceId": "tradeify-rules",
+          "url": "https://help.tradeify.co/en/articles/13252431-select-vs-growth-choosing-your-evaluation-type",
+          "verifiedAt": "2026-11-14T16:57:32.087Z",
+          "method": "editorial-official-source",
+          "sourceHash": "56ca965af51ecec823c99c2350dbe5aaba2499b1e128b4b639f33b2ce0ea75ea",
+          "note": "SELECT evaluation only; funded Flex/Daily and Growth not merged"
+        },
+        "dailyLoss": {
+          "sourceId": "tradeify-rules",
+          "url": "https://help.tradeify.co/en/articles/13252431-select-vs-growth-choosing-your-evaluation-type",
+          "verifiedAt": "2026-11-14T16:57:32.087Z",
+          "method": "editorial-official-source",
+          "sourceHash": "56ca965af51ecec823c99c2350dbe5aaba2499b1e128b4b639f33b2ce0ea75ea",
+          "note": "SELECT evaluation only; funded Flex/Daily and Growth not merged"
+        },
+        "minis": {
+          "sourceId": "tradeify-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "micros": {
+          "sourceId": "tradeify-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "minDays": {
+          "sourceId": "tradeify-rules",
+          "url": "https://help.tradeify.co/en/articles/13252431-select-vs-growth-choosing-your-evaluation-type",
+          "verifiedAt": "2026-11-14T16:57:32.087Z",
+          "method": "editorial-official-source",
+          "sourceHash": "56ca965af51ecec823c99c2350dbe5aaba2499b1e128b4b639f33b2ce0ea75ea",
+          "note": "SELECT evaluation only; funded Flex/Daily and Growth not merged"
+        },
+        "consistencyPercent": {
+          "sourceId": "tradeify-rules",
+          "url": "https://help.tradeify.co/en/articles/13252431-select-vs-growth-choosing-your-evaluation-type",
+          "verifiedAt": "2026-11-14T16:57:32.087Z",
+          "method": "editorial-official-source",
+          "sourceHash": "56ca965af51ecec823c99c2350dbe5aaba2499b1e128b4b639f33b2ce0ea75ea",
+          "note": "SELECT evaluation only; funded Flex/Daily and Growth not merged"
+        },
+        "fee": {
+          "sourceId": "tradeify-costs-tradeifyPrice",
+          "url": "https://help.tradeify.co/en/articles/14369021-tradeify-pricing-reference",
+          "verifiedAt": "2026-11-14T17:17:19.720Z",
+          "method": "editorial-official-source",
+          "sourceHash": "96c19d03ce2b14fc0bbe0e7034aa7e0ffb5fa6ed5ce7cfbea3aa89a092e9e4d8",
+          "note": "SELECT 50K base40 list price, no coupon"
+        },
+        "activation": {
+          "sourceId": "tradeify-costs-tradeifyPrice",
+          "url": "https://help.tradeify.co/en/articles/14369021-tradeify-pricing-reference",
+          "verifiedAt": "2026-11-14T17:17:19.720Z",
+          "method": "editorial-official-source",
+          "sourceHash": "96c19d03ce2b14fc0bbe0e7034aa7e0ffb5fa6ed5ce7cfbea3aa89a092e9e4d8",
+          "note": "Funded activation: all current Tradeify plans"
+        }
+      },
+      "reviewRequired": true,
+      "status": "review",
+      "lastCheckedAt": "2026-12-02T10:09:21.465Z",
+      "confirmedFields": 0,
+      "reachableSources": 0,
+      "updateIssues": [
+        "tradeify-rules: HTTP 403",
+        "tradeify-costs-tradeifyPrice: HTTP 403",
+        "tradeify-facts-fundedFlex: HTTP 403"
+      ],
+      "publicFacts": [
+        {
+          "key": "price",
+          "label": [
+            "Listino evaluation",
+            "Evaluation list price"
+          ],
+          "value": [
+            "165 USD · una tantum",
+            "USD 165 · one-time"
+          ],
+          "variant": [
+            "SELECT 50K · 40% base",
+            "SELECT 50K · base 40%"
+          ],
+          "phase": "evaluation",
+          "status": "confirmed",
+          "source": {
+            "url": "https://help.tradeify.co/en/articles/14369021-tradeify-pricing-reference",
+            "verifiedAt": "2026-11-14T17:17:19.720Z",
+            "hash": "96c19d03ce2b14fc0bbe0e7034aa7e0ffb5fa6ed5ce7cfbea3aa89a092e9e4d8",
+            "excerpt": "Select 50K costs $165, and a reset costs $109",
+            "method": "official-http"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "failed"
+        },
+        {
+          "key": "reset",
+          "label": [
+            "Reset evaluation",
+            "Evaluation reset"
+          ],
+          "value": [
+            "109 USD",
+            "USD 109"
+          ],
+          "variant": [
+            "SELECT 50K · 40% base",
+            "SELECT 50K · base 40%"
+          ],
+          "phase": "evaluation",
+          "status": "confirmed",
+          "source": {
+            "url": "https://help.tradeify.co/en/articles/14369021-tradeify-pricing-reference",
+            "verifiedAt": "2026-11-14T17:17:19.720Z",
+            "hash": "96c19d03ce2b14fc0bbe0e7034aa7e0ffb5fa6ed5ce7cfbea3aa89a092e9e4d8",
+            "excerpt": "Select 50K costs $165, and a reset costs $109",
+            "method": "official-http"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "failed"
+        },
+        {
+          "key": "addon",
+          "label": [
+            "Variante add-on 50%",
+            "50% add-on variant"
+          ],
+          "value": [
+            "205 USD · reset 145 USD",
+            "USD 205 · reset USD 145"
+          ],
+          "variant": [
+            "SELECT 50K · add-on 50%",
+            "SELECT 50K · 50% add-on"
+          ],
+          "phase": "evaluation",
+          "status": "confirmed",
+          "source": {
+            "url": "https://help.tradeify.co/en/articles/14369021-tradeify-pricing-reference",
+            "verifiedAt": "2026-11-14T17:17:19.720Z",
+            "hash": "96c19d03ce2b14fc0bbe0e7034aa7e0ffb5fa6ed5ce7cfbea3aa89a092e9e4d8",
+            "excerpt": "Select 50K costs $205, and a reset costs $145",
+            "method": "official-http"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "failed"
+        },
+        {
+          "key": "bundle",
+          "label": [
+            "Lotto di 5 · prezzo base calcolato",
+            "5-account lot · calculated base price"
+          ],
+          "value": [
+            "783,75 USD = 5 × 165 × 95% · senza coupon",
+            "USD 783.75 = 5 × 165 × 95% · no coupon"
+          ],
+          "variant": [
+            "5 SELECT 50K base nello stesso ordine; arrotondamento checkout da controllare",
+            "5 base SELECT 50K in one order; check checkout rounding"
+          ],
+          "phase": "evaluation",
+          "status": "confirmed",
+          "source": {
+            "url": "https://help.tradeify.co/en/articles/14369021-tradeify-pricing-reference",
+            "verifiedAt": "2026-11-14T17:17:19.720Z",
+            "hash": "96c19d03ce2b14fc0bbe0e7034aa7e0ffb5fa6ed5ce7cfbea3aa89a092e9e4d8",
+            "excerpt": "automatic 5% discount",
+            "method": "official-http"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "failed"
+        },
+        {
+          "key": "coupon",
+          "label": [
+            "Coupon aggiuntivo",
+            "Additional coupon"
+          ],
+          "value": [
+            "Cumulabile con bundle; codice attivo e applicabilità da verificare",
+            "Can stack with bundle; active code and eligibility require verification"
+          ],
+          "variant": [
+            "Costo promozionale completo non disponibile",
+            "Complete promotional cost unavailable"
+          ],
+          "phase": "evaluation",
+          "status": "pending",
+          "source": {
+            "url": "https://help.tradeify.co/en/articles/14369021-tradeify-pricing-reference",
+            "verifiedAt": "2026-11-14T17:17:19.720Z",
+            "hash": "96c19d03ce2b14fc0bbe0e7034aa7e0ffb5fa6ed5ce7cfbea3aa89a092e9e4d8",
+            "excerpt": "",
+            "method": "official-http"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "failed"
+        },
+        {
+          "key": "fundedActivation",
+          "label": [
+            "Attivazione funded",
+            "Funded activation"
+          ],
+          "value": [
+            "0 USD",
+            "USD 0"
+          ],
+          "variant": [
+            "Tutti i piani correnti",
+            "All current plans"
+          ],
+          "phase": "funded",
+          "status": "confirmed",
+          "source": {
+            "url": "https://help.tradeify.co/en/articles/14369021-tradeify-pricing-reference",
+            "verifiedAt": "2026-11-14T17:17:19.720Z",
+            "hash": "96c19d03ce2b14fc0bbe0e7034aa7e0ffb5fa6ed5ce7cfbea3aa89a092e9e4d8",
+            "excerpt": "There are no activation fees for any current Tradeify account type",
+            "method": "official-http"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "failed"
+        },
+        {
+          "key": "fundedFlex",
+          "label": [
+            "Regole funded · Flex",
+            "Funded rules · Flex"
+          ],
+          "value": [
+            "EOD 2.000 USD; niente DLL/consistency; 5 giorni ≥150 USD; cap 50% profitti / 2.500 USD",
+            "USD 2,000 EOD; no DLL/consistency; 5 days ≥USD 150; cap 50% profits / USD 2,500"
+          ],
+          "variant": [
+            "50K base acquistato dopo 01/09/2026",
+            "50K base purchased after 1 Sep 2026"
+          ],
+          "phase": "funded",
+          "status": "confirmed",
+          "source": {
+            "url": "https://help.tradeify.co/en/articles/12853966-select-flex-and-select-daily-payout-policies",
+            "verifiedAt": "2026-11-14T17:17:20.130Z",
+            "hash": "48baf2ec635aef367e0c3b3f7e3db07ea958d5eae34dd785b29a46cce62b6ce0",
+            "excerpt": "capped at $2,500 per payout",
+            "method": "official-http"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "failed"
+        },
+        {
+          "key": "fundedDaily",
+          "label": [
+            "Regole funded · Daily",
+            "Funded rules · Daily"
+          ],
+          "value": [
+            "EOD 2.000 USD; DLL 1.000 USD; buffer 2.100 USD; minimo 250 USD; cap 1.250 USD e formula 2×",
+            "USD 2,000 EOD; USD 1,000 DLL; USD 2,100 buffer; USD 250 minimum; USD 1,250 cap and 2× formula"
+          ],
+          "variant": [
+            "50K dopo 01/09/2026 · scelta permanente",
+            "50K after 1 Sep 2026 · permanent choice"
+          ],
+          "phase": "funded",
+          "status": "confirmed",
+          "source": {
+            "url": "https://help.tradeify.co/en/articles/12853966-select-flex-and-select-daily-payout-policies",
+            "verifiedAt": "2026-11-14T17:17:20.130Z",
+            "hash": "48baf2ec635aef367e0c3b3f7e3db07ea958d5eae34dd785b29a46cce62b6ce0",
+            "excerpt": "Minimum payout: $250",
+            "method": "official-http"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "failed"
+        },
+        {
+          "key": "fundedLimits",
+          "label": [
+            "Limite funded",
+            "Funded limit"
+          ],
+          "value": [
+            "5 Sim Funded per household; SELECT max 15 evaluation / 30 giorni",
+            "5 Sim Funded per household; SELECT max 15 evaluations / 30 days"
+          ],
+          "variant": [
+            "Limiti condivisi, non per singolo piano",
+            "Shared limits, not per plan"
+          ],
+          "phase": "funded",
+          "status": "confirmed",
+          "source": {
+            "url": "https://help.tradeify.co/en/articles/14369021-tradeify-pricing-reference",
+            "verifiedAt": "2026-11-14T17:17:19.720Z",
+            "hash": "96c19d03ce2b14fc0bbe0e7034aa7e0ffb5fa6ed5ce7cfbea3aa89a092e9e4d8",
+            "excerpt": "The 5-account cap applies to active Sim Funded accounts per household",
+            "method": "official-http"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "failed"
+        },
+        {
+          "key": "fundedReset",
+          "label": [
+            "Reset funded",
+            "Funded reset"
+          ],
+          "value": [
+            "Disponibilità e costo da verificare per il funded",
+            "Funded availability and cost require verification"
+          ],
+          "variant": [
+            "Non usare il reset evaluation per il funded",
+            "Do not apply evaluation reset terms to funded"
+          ],
+          "phase": "funded",
+          "status": "pending",
+          "source": {
+            "url": "https://help.tradeify.co/en/articles/12853966-select-flex-and-select-daily-payout-policies",
+            "verifiedAt": "2026-11-14T17:17:20.130Z",
+            "hash": "48baf2ec635aef367e0c3b3f7e3db07ea958d5eae34dd785b29a46cce62b6ce0",
+            "excerpt": "",
+            "method": "official-http"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "failed"
+        }
+      ]
+    },
+    {
+      "id": "tpt",
+      "firm": "Take Profit Trader",
+      "plan": "Test",
+      "accountSize": 50000,
+      "phase": "evaluation",
+      "currency": "USD",
+      "target": 3000,
+      "drawdown": 2000,
+      "drawdownMode": "eod",
+      "fee": 170,
+      "billing": "Mensile",
+      "activation": null,
+      "dailyLoss": 0,
+      "minis": 6,
+      "micros": 60,
+      "minDays": null,
+      "consistencyPercent": null,
+      "consistencyBasis": "unknown",
+      "consistencyBoundary": "inclusive",
+      "platforms": [
+        "NinjaTrader",
+        "Tradovate",
+        "Rithmic",
+        "Quantower"
+      ],
+      "fundedNotes": "PRO e PRO+ sono fasi distinte con regole proprie.",
+      "notes": "La pagina pubblica riporta il DLL come rimosso. Promo escluse.",
+      "verifiedAt": "2026-10-23T14:38:22Z",
+      "sources": [
+        {
+          "id": "tpt-rules",
+          "url": "https://takeprofittrader.com/control-center",
+          "scope": "Test · 50K · evaluation",
+          "fields": [
+            "target",
+            "drawdown"
+          ],
+          "parser": "monitor"
+        }
+      ],
+      "evidence": {
+        "target": {
+          "sourceId": "tpt-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "drawdown": {
+          "sourceId": "tpt-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "fee": {
+          "sourceId": "tpt-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "dailyLoss": {
+          "sourceId": "tpt-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "minis": {
+          "sourceId": "tpt-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "micros": {
+          "sourceId": "tpt-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        }
+      },
+      "reviewRequired": false,
+      "status": "source-error",
+      "lastCheckedAt": "2026-12-02T10:09:21.465Z",
+      "confirmedFields": 0,
+      "reachableSources": 0,
+      "updateIssues": [
+        "tpt-rules: HTTP 403"
+      ]
+    },
+    {
+      "id": "earn2trade",
+      "firm": "Earn2Trade",
+      "plan": "Gauntlet Mini GAU50",
+      "accountSize": 50000,
+      "phase": "evaluation",
+      "currency": "USD",
+      "target": 3000,
+      "drawdown": 2000,
+      "drawdownMode": "eod",
+      "fee": 170,
+      "billing": "Mensile · prezzo base pubblicizzato",
+      "activation": 139,
+      "dailyLoss": 1100,
+      "minis": 4,
+      "micros": null,
+      "minDays": 0,
+      "consistencyPercent": 30,
+      "consistencyBasis": "unknown",
+      "consistencyBoundary": "inclusive",
+      "platforms": [],
+      "fundedNotes": "LiveSim non professionista: attivazione 139 USD dal primo prelievo. Live e professionisti hanno costi dati distinti; reset GAU50 dinamico.",
+      "notes": "GAU50: quattro contratti per le nuove evaluation; nessun minimo fisso, almeno quattro giorni profittevoli per consistency al 30%. Prezzo mensile base pubblicizzato: 170 USD.",
+      "verifiedAt": "2026-10-23T14:38:22Z",
+      "sources": [
+        {
+          "id": "earn2trade-rules",
+          "url": "https://www.earn2trade.com/gauntlet-mini",
+          "scope": "Gauntlet Mini GAU50 · 50K · evaluation",
+          "fields": [
+            "target",
+            "drawdown"
+          ],
+          "parser": "table",
+          "extract": {
+            "mode": "block",
+            "region": "Virtual Starting Balance \\$50,000[\\s\\S]*?(?=Funded LiveSim)",
+            "fields": {
+              "target": "Profit Goal (\\$[\\d,]+)",
+              "drawdown": "EOD Drawdown (\\$[\\d,]+)",
+              "dailyLoss": "Daily Loss Limit (\\$[\\d,]+)",
+              "minis": "Contract Limit (\\d+)",
+              "consistencyPercent": "Maintain Consistency (\\d+)%"
+            }
+          }
+        },
+        {
+          "id": "earn2trade-days",
+          "url": "https://help.earn2trade.com/en/articles/5941958-what-are-the-evaluation-rules",
+          "scope": "No fixed minimum; consistency consequence separate",
+          "parser": "monitor",
+          "fields": [
+            "minDays",
+            "effectiveProfitableDays"
+          ]
+        },
+        {
+          "id": "earn2trade-costs-earnFees",
+          "url": "https://help.earn2trade.com/en/articles/2280137-what-is-the-fee-structure-on-the-live-or-livesim-accounts",
+          "scope": "Non-professional LiveSim; deferred from first withdrawal, not upfront",
+          "parser": "monitor",
+          "fields": [
+            "activation"
+          ]
+        },
+        {
+          "id": "earn2trade-facts-reset",
+          "url": "https://help.earn2trade.com/en/articles/11183609-reset-pricing-for-earn2trade-accounts",
+          "scope": "Gauntlet Mini GAU50 50K · costi/funded documentati",
+          "parser": "monitor",
+          "fields": []
+        }
+      ],
+      "evidence": {
+        "target": {
+          "sourceId": "earn2trade-rules",
+          "verifiedAt": "2026-12-01T08:46:13.008Z",
+          "method": "scoped-50k-table",
+          "excerpt": "Profit Goal $3,000"
+        },
+        "drawdown": {
+          "sourceId": "earn2trade-rules",
+          "verifiedAt": "2026-12-01T08:46:13.008Z",
+          "method": "scoped-50k-table",
+          "excerpt": "EOD Drawdown $2,000"
+        },
+        "fee": {
+          "sourceId": "earn2trade-rules",
+          "url": "https://www.earn2trade.com/gauntlet-mini",
+          "verifiedAt": "2026-11-14T16:57:29.638Z",
+          "method": "editorial-official-source",
+          "sourceHash": "b7edabd79d8f092e2862c46ea0301d53b8fe5636354202cd23eb21e79c86bb42",
+          "note": "GAU50 advertised monthly starting price; checkout/coupon not confirmed"
+        },
+        "dailyLoss": {
+          "sourceId": "earn2trade-rules",
+          "verifiedAt": "2026-12-01T08:46:13.008Z",
+          "method": "scoped-50k-table",
+          "excerpt": "Daily Loss Limit $1,100"
+        },
+        "minis": {
+          "sourceId": "earn2trade-rules",
+          "verifiedAt": "2026-12-01T08:46:13.008Z",
+          "method": "scoped-50k-table",
+          "excerpt": "Contract Limit 4"
+        },
+        "minDays": {
+          "sourceId": "earn2trade-days",
+          "url": "https://help.earn2trade.com/en/articles/5941958-what-are-the-evaluation-rules",
+          "verifiedAt": "2026-11-14T16:57:30.646Z",
+          "method": "editorial-official-source",
+          "sourceHash": "b5d6c07c33638961770dbf9d0df19c4c2ad94770ac983892467081a3971b7539",
+          "note": "No fixed minimum; consistency consequence separate"
+        },
+        "consistencyPercent": {
+          "sourceId": "earn2trade-rules",
+          "verifiedAt": "2026-12-01T08:46:13.008Z",
+          "method": "scoped-50k-table",
+          "excerpt": "Maintain Consistency 30%"
+        },
+        "effectiveProfitableDays": {
+          "sourceId": "earn2trade-days",
+          "url": "https://help.earn2trade.com/en/articles/5941958-what-are-the-evaluation-rules",
+          "verifiedAt": "2026-11-14T16:57:30.646Z",
+          "method": "editorial-official-source",
+          "sourceHash": "b5d6c07c33638961770dbf9d0df19c4c2ad94770ac983892467081a3971b7539",
+          "note": "No fixed minimum; consistency consequence separate"
+        },
+        "activation": {
+          "sourceId": "earn2trade-costs-earnFees",
+          "url": "https://help.earn2trade.com/en/articles/2280137-what-is-the-fee-structure-on-the-live-or-livesim-accounts",
+          "verifiedAt": "2026-11-14T17:17:22.555Z",
+          "method": "editorial-official-source",
+          "sourceHash": "6c0e4eaaad72e02ac30bd4f6d096ba68518177927ed5898bb7a36566801025e2",
+          "note": "Non-professional LiveSim; deferred from first withdrawal, not upfront"
+        }
+      },
+      "reviewRequired": true,
+      "status": "review",
+      "lastCheckedAt": "2026-12-02T10:09:21.465Z",
+      "confirmedFields": 0,
+      "reachableSources": 4,
+      "updateIssues": [
+        "earn2trade-rules: Blocco 50K non identificato",
+        "Fonte modificata: earn2trade-days",
+        "Fonte modificata: earn2trade-costs-earnFees",
+        "Fonte modificata: earn2trade-facts-reset"
+      ],
+      "effectiveProfitableDays": 4,
+      "publicFacts": [
+        {
+          "key": "fundedActivation",
+          "label": [
+            "Attivazione LiveSim",
+            "LiveSim activation"
+          ],
+          "value": [
+            "139 USD una tantum, trattenuti dal primo prelievo; nessun anticipo",
+            "USD 139 one-time, deducted from first withdrawal; no upfront payment"
+          ],
+          "variant": [
+            "LiveSim non professionista; non Live",
+            "Non-professional LiveSim; not Live"
+          ],
+          "phase": "funded",
+          "status": "changed",
+          "source": {
+            "url": "https://help.earn2trade.com/en/articles/2280137-what-is-the-fee-structure-on-the-live-or-livesim-accounts",
+            "verifiedAt": "2026-11-14T17:17:22.555Z",
+            "hash": "6c0e4eaaad72e02ac30bd4f6d096ba68518177927ed5898bb7a36566801025e2",
+            "excerpt": "one-time activation fee of $139",
+            "method": "official-http"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "reachable",
+          "changeDetectedAt": "2026-12-02T10:09:21.465Z"
+        },
+        {
+          "key": "reset",
+          "label": [
+            "Reset evaluation",
+            "Evaluation reset"
+          ],
+          "value": [
+            "Prezzo dinamico GAU50: importo non pubblicato, da verificare nel dashboard",
+            "Dynamic GAU50 price: amount unpublished, verify in dashboard"
+          ],
+          "variant": [
+            "Non usare il vecchio importo fisso di 100 USD",
+            "Do not use the former fixed USD 100 price"
+          ],
+          "phase": "evaluation",
+          "status": "changed",
+          "source": {
+            "url": "https://help.earn2trade.com/en/articles/11183609-reset-pricing-for-earn2trade-accounts",
+            "verifiedAt": "2026-11-14T17:17:22.939Z",
+            "hash": "fcb73cd86e297659f451b96fb29eea15ae4550fd2f1674b94754a48ba140c035",
+            "excerpt": "GAU50 (Gauntlet Mini",
+            "method": "official-http"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "reachable",
+          "changeDetectedAt": "2026-12-02T10:09:21.465Z"
+        },
+        {
+          "key": "fundedLive",
+          "label": [
+            "Dati Live / professionista",
+            "Live / professional data fees"
+          ],
+          "value": [
+            "Live: 140 USD/mese/exchange Rithmic o 156 NinjaTrader; LiveSim pro: 140",
+            "Live: USD 140/month/exchange Rithmic or USD 156 NinjaTrader; pro LiveSim: USD 140"
+          ],
+          "variant": [
+            "Commissioni di negoziazione aggiuntive; mese non frazionabile",
+            "Trading commissions additional; calendar month not prorated"
+          ],
+          "phase": "funded",
+          "status": "changed",
+          "source": {
+            "url": "https://help.earn2trade.com/en/articles/2280137-what-is-the-fee-structure-on-the-live-or-livesim-accounts",
+            "verifiedAt": "2026-11-14T17:17:22.555Z",
+            "hash": "6c0e4eaaad72e02ac30bd4f6d096ba68518177927ed5898bb7a36566801025e2",
+            "excerpt": "Data fees are $140 per month per exchange for Rithmic users",
+            "method": "official-http"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "reachable",
+          "changeDetectedAt": "2026-12-02T10:09:21.465Z"
+        }
+      ]
+    },
+    {
+      "id": "tradeday",
+      "firm": "TradeDay",
+      "plan": "Intraday Evaluation",
+      "accountSize": 50000,
+      "phase": "evaluation",
+      "currency": "USD",
+      "target": 3000,
+      "drawdown": 2000,
+      "drawdownMode": "intraday",
+      "fee": 131,
+      "billing": "Mensile · listino",
+      "activation": 0,
+      "dailyLoss": null,
+      "minis": 5,
+      "micros": 50,
+      "minDays": 5,
+      "consistencyPercent": 30,
+      "consistencyBasis": "net",
+      "consistencyBoundary": "inclusive",
+      "platforms": [],
+      "fundedNotes": "Drawdown intraday anche in Funded Sim; condizioni payout da verificare prima dell’acquisto.",
+      "notes": "La fonte mostra $59 promozionali accanto a $131. Tabella usa il listino, non il coupon.",
+      "verifiedAt": "2026-10-23T14:38:22Z",
+      "sources": [
+        {
+          "id": "tradeday-rules",
+          "url": "https://www.tradeday.com/cheapest-route-to-funding",
+          "scope": "Intraday Evaluation · 50K · evaluation",
+          "fields": [
+            "target",
+            "drawdown"
+          ],
+          "parser": "table",
+          "extract": {
+            "mode": "block",
+            "region": "Intraday 50k[\\s\\S]*?(?=Get Funded)",
+            "fields": {
+              "target": "Profit Target (\\$[\\d,]+)",
+              "drawdown": "Trailing Max Drawdown (\\$[\\d,]+)",
+              "minis": "Position Limits - (\\d+) Contracts",
+              "consistencyPercent": "Consistency (\\d+)%",
+              "minDays": "Min trading days (\\d+)"
+            }
+          }
+        }
+      ],
+      "evidence": {
+        "target": {
+          "sourceId": "tradeday-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "Profit Target $3,000"
+        },
+        "drawdown": {
+          "sourceId": "tradeday-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "Trailing Max Drawdown $2,000"
+        },
+        "fee": {
+          "sourceId": "tradeday-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "activation": {
+          "sourceId": "tradeday-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "minis": {
+          "sourceId": "tradeday-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "Position Limits - 5 Contracts"
+        },
+        "micros": {
+          "sourceId": "tradeday-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "minDays": {
+          "sourceId": "tradeday-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "Min Trading Days 5"
+        },
+        "consistencyPercent": {
+          "sourceId": "tradeday-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "Consistency 30%"
+        }
+      },
+      "reviewRequired": true,
+      "status": "review",
+      "lastCheckedAt": "2026-12-02T10:09:21.465Z",
+      "confirmedFields": 5,
+      "reachableSources": 1,
+      "updateIssues": [
+        "Testo ufficiale modificato: tradeday-rules"
+      ]
+    },
+    {
+      "id": "bulenox",
+      "firm": "Bulenox",
+      "plan": "Momentum Option 2 EOD",
+      "accountSize": 50000,
+      "phase": "evaluation",
+      "currency": "USD",
+      "target": 3000,
+      "drawdown": 2000,
+      "drawdownMode": "eod",
+      "fee": 143,
+      "billing": "Una tantum",
+      "activation": 0,
+      "dailyLoss": 1200,
+      "minis": 4,
+      "micros": 40,
+      "minDays": null,
+      "consistencyPercent": null,
+      "consistencyBasis": "unknown",
+      "consistencyBoundary": "inclusive",
+      "platforms": [],
+      "fundedNotes": "Momentum Master ha consistency e criteri di payout distinti.",
+      "notes": "Momentum, non Qualification standard. Condizioni commerciali in conflitto con signup: richiede riconciliazione.",
+      "verifiedAt": "2026-10-23T14:38:22Z",
+      "sources": [
+        {
+          "id": "bulenox-rules",
+          "url": "https://bulenox.com/en/help-center/momentum",
+          "scope": "Momentum Option 2 EOD · 50K · evaluation",
+          "fields": [
+            "target",
+            "drawdown"
+          ],
+          "parser": "table",
+          "extract": {
+            "mode": "accounts",
+            "tableHint": "Option 2",
+            "fields": {
+              "target": "^Profit Target$",
+              "drawdown": "^EOD Drawdown$",
+              "fee": "^One-Time Fee$",
+              "dailyLoss": "^Daily Loss Limit$",
+              "minis": "^Contract Limit$"
+            }
+          }
+        }
+      ],
+      "evidence": {
+        "target": {
+          "sourceId": "bulenox-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "$50,000 | Profit Target | $3,000"
+        },
+        "drawdown": {
+          "sourceId": "bulenox-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "$50,000 | EOD Drawdown | $2,000"
+        },
+        "fee": {
+          "sourceId": "bulenox-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "$50,000 | One-Time Fee | $143"
+        },
+        "activation": {
+          "sourceId": "bulenox-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "dailyLoss": {
+          "sourceId": "bulenox-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "$50,000 | Daily Loss Limit | $1,200"
+        },
+        "minis": {
+          "sourceId": "bulenox-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "$50,000 | Contract Limit | 4 minis (40 micros)"
+        },
+        "micros": {
+          "sourceId": "bulenox-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        }
+      },
+      "reviewRequired": true,
+      "status": "review",
+      "lastCheckedAt": "2026-12-02T10:09:21.465Z",
+      "confirmedFields": 5,
+      "reachableSources": 1,
+      "updateIssues": [
+        "Testo ufficiale modificato: bulenox-rules"
+      ]
+    },
+    {
+      "id": "etf",
+      "firm": "Elite Trader Funding",
+      "plan": "1 Step Live Trailing Evaluation",
+      "accountSize": 50000,
+      "phase": "evaluation",
+      "currency": "USD",
+      "target": 3000,
+      "drawdown": 2000,
+      "drawdownMode": "intraday",
+      "fee": 165,
+      "billing": "Ogni 30 giorni",
+      "activation": null,
+      "dailyLoss": null,
+      "minis": 8,
+      "micros": 80,
+      "minDays": null,
+      "consistencyPercent": null,
+      "consistencyBasis": "unknown",
+      "consistencyBoundary": "inclusive",
+      "platforms": [
+        "Rithmic"
+      ],
+      "fundedNotes": "Regole funded da verificare sul programma specifico.",
+      "notes": "Prezzo di listino; pagina storica, accessibilità e disponibilità da riconfermare.",
+      "verifiedAt": "2026-10-23T14:38:22Z",
+      "sources": [
+        {
+          "id": "etf-rules",
+          "url": "https://elitetraderfunding.com/",
+          "scope": "Sito ufficiale · piano 50K da identificare; nessuna prova numerica",
+          "fields": [],
+          "parser": "monitor"
+        }
+      ],
+      "evidence": {
+        "target": {
+          "sourceId": "etf-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "drawdown": {
+          "sourceId": "etf-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "fee": {
+          "sourceId": "etf-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "minis": {
+          "sourceId": "etf-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "micros": {
+          "sourceId": "etf-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        }
+      },
+      "reviewRequired": true,
+      "status": "review",
+      "lastCheckedAt": "2026-12-02T10:09:21.465Z",
+      "confirmedFields": 0,
+      "reachableSources": 1,
+      "updateIssues": [
+        "Fonte modificata: etf-rules"
+      ]
+    },
+    {
+      "id": "leeloo",
+      "firm": "Leeloo Trading",
+      "plan": "Turbo Pace",
+      "accountSize": 50000,
+      "phase": "evaluation",
+      "currency": "USD",
+      "target": 3000,
+      "drawdown": 2500,
+      "drawdownMode": "intraday",
+      "fee": 127,
+      "billing": "Mensile",
+      "activation": 0,
+      "dailyLoss": 0,
+      "minis": 8,
+      "micros": 80,
+      "minDays": null,
+      "consistencyPercent": 0,
+      "consistencyBasis": "none",
+      "consistencyBoundary": "inclusive",
+      "platforms": [],
+      "fundedNotes": "Performance Account a durata limitata; payout e cap specifici del Turbo Pace.",
+      "notes": "",
+      "verifiedAt": "2026-10-23T14:38:22Z",
+      "sources": [
+        {
+          "id": "leeloo-rules",
+          "url": "https://support.leelootrading.com/kb/a200/leeloo-turbo-accounts-no-activation-fee.aspx",
+          "scope": "Turbo Pace · 50K · evaluation",
+          "fields": [
+            "target",
+            "drawdown"
+          ],
+          "parser": "monitor"
+        }
+      ],
+      "evidence": {
+        "target": {
+          "sourceId": "leeloo-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "drawdown": {
+          "sourceId": "leeloo-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "fee": {
+          "sourceId": "leeloo-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "activation": {
+          "sourceId": "leeloo-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "dailyLoss": {
+          "sourceId": "leeloo-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "minis": {
+          "sourceId": "leeloo-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "micros": {
+          "sourceId": "leeloo-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "consistencyPercent": {
+          "sourceId": "leeloo-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        }
+      },
+      "reviewRequired": false,
+      "status": "source-checked",
+      "lastCheckedAt": "2026-12-02T10:09:21.465Z",
+      "confirmedFields": 0,
+      "reachableSources": 1,
+      "updateIssues": []
+    },
+    {
+      "id": "uprofit",
+      "firm": "UProfit",
+      "plan": "DAY Soft 2.0",
+      "accountSize": 50000,
+      "phase": "evaluation",
+      "currency": "USD",
+      "target": 3000,
+      "drawdown": 2000,
+      "drawdownMode": "eod",
+      "fee": 130,
+      "billing": "Mensile · listino",
+      "activation": null,
+      "dailyLoss": 1100,
+      "minis": 3,
+      "micros": null,
+      "minDays": null,
+      "consistencyPercent": 50,
+      "consistencyBasis": "unknown",
+      "consistencyBoundary": "inclusive",
+      "platforms": [
+        "Tradovate",
+        "TradingView"
+      ],
+      "fundedNotes": "Regole funded da verificare sul programma specifico.",
+      "notes": "La home mostra anche DAY Flex: non mescolare le due varianti.",
+      "verifiedAt": "2026-10-23T14:38:22Z",
+      "sources": [
+        {
+          "id": "uprofit-rules",
+          "url": "https://uprofit.com/",
+          "scope": "DAY Soft 2.0 · 50K · evaluation",
+          "fields": [
+            "target",
+            "drawdown"
+          ],
+          "parser": "table",
+          "extract": {
+            "mode": "block",
+            "region": "Day Soft Day Soft Day Flex 50 K[\\s\\S]*?(?=100 K)",
+            "fields": {
+              "target": "(\\$[\\d,]+) Profit target",
+              "drawdown": "(\\$[\\d,]+) Drawdown",
+              "dailyLoss": "(\\$[\\d,]+) Daily loss limit",
+              "minis": "(\\d+) Contracts",
+              "consistencyPercent": "(\\d+) % Consistency"
+            }
+          }
+        }
+      ],
+      "evidence": {
+        "target": {
+          "sourceId": "uprofit-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "$3,000 Profit target"
+        },
+        "drawdown": {
+          "sourceId": "uprofit-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "$2,000 Drawdown"
+        },
+        "fee": {
+          "sourceId": "uprofit-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "dailyLoss": {
+          "sourceId": "uprofit-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "$1,100 Daily loss limit"
+        },
+        "minis": {
+          "sourceId": "uprofit-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "3 Contracts"
+        },
+        "consistencyPercent": {
+          "sourceId": "uprofit-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "50 % Consistency"
+        }
+      },
+      "reviewRequired": true,
+      "status": "review",
+      "lastCheckedAt": "2026-12-02T10:09:21.465Z",
+      "confirmedFields": 5,
+      "reachableSources": 1,
+      "updateIssues": [
+        "Testo ufficiale modificato: uprofit-rules"
+      ]
+    },
+    {
+      "id": "ticktick",
+      "firm": "TickTickTrader",
+      "plan": "Advanced Evaluation",
+      "accountSize": 50000,
+      "phase": "evaluation",
+      "currency": "USD",
+      "target": 3000,
+      "drawdown": 2500,
+      "drawdownMode": "intraday",
+      "fee": 160,
+      "billing": "Mensile",
+      "activation": null,
+      "dailyLoss": 1250,
+      "minis": 10,
+      "micros": null,
+      "minDays": null,
+      "consistencyPercent": null,
+      "consistencyBasis": "unknown",
+      "consistencyBoundary": "inclusive",
+      "platforms": [],
+      "fundedNotes": "Regole funded da verificare sul programma specifico.",
+      "notes": "Fonte storica del piano Advanced; disponibilità corrente da confermare, non confondere con S2F.",
+      "verifiedAt": "2026-10-23T14:38:22Z",
+      "sources": [
+        {
+          "id": "ticktick-rules",
+          "url": "https://tickticktrader.com/amember/signup?provider=Projectx&type=evaluation",
+          "scope": "Advanced Evaluation · 50K · evaluation",
+          "fields": [
+            "target",
+            "drawdown"
+          ],
+          "parser": "monitor"
+        }
+      ],
+      "evidence": {
+        "target": {
+          "sourceId": "ticktick-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "drawdown": {
+          "sourceId": "ticktick-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "fee": {
+          "sourceId": "ticktick-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "dailyLoss": {
+          "sourceId": "ticktick-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "minis": {
+          "sourceId": "ticktick-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        }
+      },
+      "reviewRequired": true,
+      "status": "review",
+      "lastCheckedAt": "2026-12-02T10:09:21.465Z",
+      "confirmedFields": 0,
+      "reachableSources": 0,
+      "updateIssues": [
+        "ticktick-rules: HTTP 403"
+      ]
+    },
+    {
+      "id": "oneup",
+      "firm": "OneUp Trader",
+      "plan": "Evaluation",
+      "accountSize": 50000,
+      "phase": "evaluation",
+      "currency": "USD",
+      "target": 3000,
+      "drawdown": 2500,
+      "drawdownMode": "intraday",
+      "fee": 75,
+      "billing": "Mensile",
+      "activation": null,
+      "dailyLoss": 0,
+      "minis": 6,
+      "micros": null,
+      "minDays": 10,
+      "consistencyPercent": null,
+      "consistencyBasis": "unknown",
+      "consistencyBoundary": "inclusive",
+      "platforms": [
+        "NinjaTrader"
+      ],
+      "fundedNotes": "Split e soglie di prelievo da verificare nel contratto funded.",
+      "notes": "Evaluation standard, distinta dalla Pro Evaluation.",
+      "verifiedAt": "2026-10-23T14:38:22Z",
+      "sources": [
+        {
+          "id": "oneup-rules",
+          "url": "https://www.oneuptrader.com/",
+          "scope": "Evaluation · 50K · evaluation",
+          "fields": [
+            "target",
+            "drawdown"
+          ],
+          "parser": "table",
+          "extract": {
+            "mode": "block",
+            "region": "Evaluation Pro Evaluation \\$50,000 \\$50,000[\\s\\S]*?(?=Evaluation Pro Evaluation \\$100,000)",
+            "fields": {
+              "target": "(\\$[\\d,]+) Profit Target",
+              "drawdown": "(\\$[\\d,]+) Trailing Drawdown",
+              "minis": "Max (\\d+) Contracts",
+              "minDays": "Min\\. (\\d+) Trading Days",
+              "fee": "Get For (\\$[\\d,]+)/mo"
+            }
+          }
+        }
+      ],
+      "evidence": {
+        "target": {
+          "sourceId": "oneup-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "drawdown": {
+          "sourceId": "oneup-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "fee": {
+          "sourceId": "oneup-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "dailyLoss": {
+          "sourceId": "oneup-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "minis": {
+          "sourceId": "oneup-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "minDays": {
+          "sourceId": "oneup-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        }
+      },
+      "reviewRequired": false,
+      "status": "source-error",
+      "lastCheckedAt": "2026-12-02T10:09:21.465Z",
+      "confirmedFields": 0,
+      "reachableSources": 1,
+      "updateIssues": [
+        "oneup-rules: Varianti 50K discordanti"
+      ]
+    },
+    {
+      "id": "alpha",
+      "firm": "Alpha Futures",
+      "plan": "Standard",
+      "accountSize": 50000,
+      "phase": "evaluation",
+      "currency": "USD",
+      "target": 3000,
+      "drawdown": 2000,
+      "drawdownMode": "eod",
+      "fee": 129,
+      "billing": "Mensile",
+      "activation": 0,
+      "dailyLoss": 0,
+      "minis": 5,
+      "micros": 50,
+      "minDays": 2,
+      "consistencyPercent": 50,
+      "consistencyBasis": "net",
+      "consistencyBoundary": "inclusive",
+      "platforms": [],
+      "fundedNotes": "Standard Qualified: consistency 40%, winning days e limiti di prelievo specifici.",
+      "notes": "Daily Loss Guard assente in evaluation; presente nel Qualified.",
+      "verifiedAt": "2026-10-23T14:38:22Z",
+      "sources": [
+        {
+          "id": "alpha-rules",
+          "url": "https://help.alpha-futures.com/en/articles/11632512-standard-account-overview",
+          "scope": "Standard · 50K · evaluation",
+          "fields": [
+            "target",
+            "drawdown"
+          ],
+          "parser": "table",
+          "extract": {
+            "mode": "parameters",
+            "fields": {
+              "target": "^Profit Target$",
+              "drawdown": "Maximum Loss Limit",
+              "fee": "^Price$",
+              "minis": "^Max Position$",
+              "consistencyPercent": {
+                "label": "^Consistency$",
+                "pattern": "(\\d+)% on Evaluation"
+              },
+              "micros": {
+                "label": "^Max Position$",
+                "pattern": ",\\s*(\\d+) micro"
+              }
+            }
+          }
+        }
+      ],
+      "evidence": {
+        "target": {
+          "sourceId": "alpha-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "Standard 50K | Profit Target | $3,000"
+        },
+        "drawdown": {
+          "sourceId": "alpha-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "Standard 50K | Maximum Loss Limit | $2,000"
+        },
+        "fee": {
+          "sourceId": "alpha-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "Standard 50K | Price | $129/month"
+        },
+        "activation": {
+          "sourceId": "alpha-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "dailyLoss": {
+          "sourceId": "alpha-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "minis": {
+          "sourceId": "alpha-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "Standard 50K | Max Position | 5 minis, 50 micros"
+        },
+        "micros": {
+          "sourceId": "alpha-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "Standard 50K | Max Position | 5 minis, 50 micros"
+        },
+        "minDays": {
+          "sourceId": "alpha-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "consistencyPercent": {
+          "sourceId": "alpha-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "Standard 50K | Consistency | 50% on Evaluation 40% on Qualified"
+        }
+      },
+      "reviewRequired": false,
+      "status": "verified-fields",
+      "lastCheckedAt": "2026-12-02T10:09:21.465Z",
+      "confirmedFields": 6,
+      "reachableSources": 1,
+      "updateIssues": []
+    },
+    {
+      "id": "lucid",
+      "firm": "Lucid Trading",
+      "plan": "LucidFlex Evaluation",
+      "accountSize": 50000,
+      "phase": "evaluation",
+      "currency": "USD",
+      "target": 3000,
+      "drawdown": 2000,
+      "drawdownMode": "eod",
+      "fee": null,
+      "billing": "Una tantum",
+      "activation": 0,
+      "dailyLoss": null,
+      "minis": 4,
+      "micros": 40,
+      "minDays": 3,
+      "consistencyPercent": 40,
+      "consistencyBasis": "unknown",
+      "consistencyBoundary": "inclusive",
+      "platforms": [],
+      "fundedNotes": "LucidFlex 50K: cinque giorni profittevoli da 150 USD, ciclo netto positivo; minimo 500 USD, massimo 50% dei profitti fino a 2.000 USD.",
+      "notes": "LucidFlex 50K: prezzo non trovato; discordanza tra homepage 50% e guida 40% base/50% add-on. Non usare i prezzi LucidPro.",
+      "verifiedAt": "2026-10-23T14:38:22Z",
+      "sources": [
+        {
+          "id": "lucid-rules",
+          "url": "https://support.lucidtrading.com/en/articles/12945790-lucidflex-evaluation-account",
+          "scope": "LucidFlex Evaluation · 50K · evaluation",
+          "fields": [
+            "target",
+            "drawdown"
+          ],
+          "parser": "table",
+          "extract": {
+            "mode": "accounts",
+            "fields": {
+              "target": "Profit Target",
+              "drawdown": "Max Loss Limit",
+              "minis": "Max Size"
+            }
+          }
+        },
+        {
+          "id": "lucid-consistency",
+          "url": "https://support.lucidtrading.com/en/articles/12945805-lucidflex-consistency-percentage",
+          "scope": "LucidFlex Evaluation consistency",
+          "fields": [
+            "consistencyPercent"
+          ],
+          "parser": "monitor"
+        },
+        {
+          "id": "lucid-facts-price",
+          "url": "https://lucidtrading.com/",
+          "scope": "LucidFlex Evaluation 50K · costi/funded documentati",
+          "parser": "monitor",
+          "fields": []
+        },
+        {
+          "id": "lucid-facts-fundedPayout",
+          "url": "https://support.lucidtrading.com/en/articles/12945796-lucidflex-payouts",
+          "scope": "LucidFlex Evaluation 50K · costi/funded documentati",
+          "parser": "monitor",
+          "fields": []
+        }
+      ],
+      "evidence": {
+        "target": {
+          "sourceId": "lucid-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "$50,000 | Profit Target | $3,000"
+        },
+        "drawdown": {
+          "sourceId": "lucid-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "$50,000 | Max Loss Limit | $2,000"
+        },
+        "activation": {
+          "sourceId": "lucid-rules",
+          "url": "https://support.lucidtrading.com/en/articles/12945790-lucidflex-evaluation-account",
+          "verifiedAt": "2026-11-14T16:57:32.895Z",
+          "method": "editorial-official-source",
+          "sourceHash": "1a2999ba83f871c1d9df2f36ab72dfc47f20aa6f9fa5db75c81fe80a54d301ec",
+          "note": "LucidFlex 50K base 40%; add-on 50% excluded"
+        },
+        "minis": {
+          "sourceId": "lucid-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "$50,000 | Max Size | 4 mini or 40 micros"
+        },
+        "micros": {
+          "sourceId": "lucid-rules",
+          "url": "https://support.lucidtrading.com/en/articles/12945790-lucidflex-evaluation-account",
+          "verifiedAt": "2026-11-14T16:57:32.895Z",
+          "method": "editorial-official-source",
+          "sourceHash": "1a2999ba83f871c1d9df2f36ab72dfc47f20aa6f9fa5db75c81fe80a54d301ec",
+          "note": "LucidFlex 50K base 40%; add-on 50% excluded"
+        },
+        "consistencyPercent": {
+          "sourceId": "lucid-rules",
+          "url": "https://support.lucidtrading.com/en/articles/12945790-lucidflex-evaluation-account",
+          "verifiedAt": "2026-11-14T16:57:32.895Z",
+          "method": "editorial-official-source",
+          "sourceHash": "1a2999ba83f871c1d9df2f36ab72dfc47f20aa6f9fa5db75c81fe80a54d301ec",
+          "note": "LucidFlex 50K base 40%; add-on 50% excluded"
+        },
+        "minDays": {
+          "sourceId": "lucid-rules",
+          "url": "https://support.lucidtrading.com/en/articles/12945790-lucidflex-evaluation-account",
+          "verifiedAt": "2026-11-14T16:57:32.895Z",
+          "method": "editorial-official-source",
+          "sourceHash": "1a2999ba83f871c1d9df2f36ab72dfc47f20aa6f9fa5db75c81fe80a54d301ec",
+          "note": "LucidFlex 50K base 40%; add-on 50% excluded"
+        }
+      },
+      "reviewRequired": true,
+      "status": "review",
+      "lastCheckedAt": "2026-12-02T10:09:21.465Z",
+      "confirmedFields": 3,
+      "reachableSources": 3,
+      "updateIssues": [
+        "Testo ufficiale modificato: lucid-rules",
+        "lucid-facts-price: Pagina vuota o protetta"
+      ],
+      "publicFacts": [
+        {
+          "key": "price",
+          "label": [
+            "Prezzo applicabile",
+            "Applicable price"
+          ],
+          "value": [
+            "Non trovato per LucidFlex: prezzo finale al checkout",
+            "Not found for LucidFlex: final price at checkout"
+          ],
+          "variant": [
+            "LucidFlex 50K; non LucidPro",
+            "LucidFlex 50K; not LucidPro"
+          ],
+          "phase": "evaluation",
+          "status": "pending",
+          "source": {
+            "url": "https://lucidtrading.com/",
+            "verifiedAt": "2026-11-14T17:17:51.552Z",
+            "hash": "a3d3a5b550e462e29ed9d93a5cb17b33aca38d13dc92af165e2d0183f808b5ea",
+            "excerpt": "",
+            "method": "browser-rendered"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "failed"
+        },
+        {
+          "key": "reset",
+          "label": [
+            "Reset evaluation",
+            "Evaluation reset"
+          ],
+          "value": [
+            "Non trovato per questa variante",
+            "Not found for this variant"
+          ],
+          "variant": [
+            "LucidFlex 50K",
+            "LucidFlex 50K"
+          ],
+          "phase": "evaluation",
+          "status": "pending",
+          "source": {
+            "url": "https://lucidtrading.com/",
+            "verifiedAt": "2026-11-14T17:17:51.552Z",
+            "hash": "a3d3a5b550e462e29ed9d93a5cb17b33aca38d13dc92af165e2d0183f808b5ea",
+            "excerpt": "",
+            "method": "browser-rendered"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "failed"
+        },
+        {
+          "key": "consistency",
+          "label": [
+            "Consistency evaluation",
+            "Evaluation consistency"
+          ],
+          "value": [
+            "Conflitto: homepage 50%; guida 40% base / 50% add-on",
+            "Conflict: homepage 50%; guide base 40% / 50% add-on"
+          ],
+          "variant": [
+            "Configurazione da riconciliare",
+            "Configuration requires reconciliation"
+          ],
+          "phase": "evaluation",
+          "status": "conflict",
+          "source": {
+            "url": "https://lucidtrading.com/",
+            "verifiedAt": "2026-11-14T17:17:51.552Z",
+            "hash": "a3d3a5b550e462e29ed9d93a5cb17b33aca38d13dc92af165e2d0183f808b5ea",
+            "excerpt": "",
+            "method": "browser-rendered"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "failed"
+        },
+        {
+          "key": "fundedPayout",
+          "label": [
+            "Condizioni richieste",
+            "Payout requirements"
+          ],
+          "value": [
+            "5 giorni ≥150 USD; ciclo netto positivo; minimo 500 USD; 50% profitti fino a 2.000 USD; split 90%",
+            "5 days ≥USD 150; positive cycle net profit; USD 500 minimum; 50% profits up to USD 2,000; 90% split"
+          ],
+          "variant": [
+            "LucidFlex funded 50K; fino a 5 payout, poi live",
+            "LucidFlex funded 50K; up to 5 payouts, then live"
+          ],
+          "phase": "funded",
+          "status": "confirmed",
+          "source": {
+            "url": "https://support.lucidtrading.com/en/articles/12945796-lucidflex-payouts",
+            "verifiedAt": "2026-11-14T17:17:20.871Z",
+            "hash": "6763c46919b87f99bd5f53b05483e264e56d52df40e52b72e878a31eac96f81b",
+            "excerpt": "Minimum payout request: $500",
+            "method": "official-http"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "reachable"
+        },
+        {
+          "key": "fundedWindow",
+          "label": [
+            "Finestra e buffer",
+            "Window and buffer"
+          ],
+          "value": [
+            "Nessuna finestra fissa o buffer richiesto; restano i requisiti del ciclo",
+            "No fixed window or buffer requirement; cycle requirements still apply"
+          ],
+          "variant": [
+            "LucidFlex funded",
+            "LucidFlex funded"
+          ],
+          "phase": "funded",
+          "status": "confirmed",
+          "source": {
+            "url": "https://support.lucidtrading.com/en/articles/12945796-lucidflex-payouts",
+            "verifiedAt": "2026-11-14T17:17:20.871Z",
+            "hash": "6763c46919b87f99bd5f53b05483e264e56d52df40e52b72e878a31eac96f81b",
+            "excerpt": "There is no fixed payout window",
+            "method": "official-http"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "reachable"
+        }
+      ]
+    },
+    {
+      "id": "fundingticks",
+      "firm": "FundingTicks",
+      "plan": "EOD Student",
+      "accountSize": 50000,
+      "phase": "evaluation",
+      "currency": "USD",
+      "target": 3000,
+      "drawdown": 2000,
+      "drawdownMode": "eod",
+      "fee": null,
+      "billing": "Da verificare",
+      "activation": null,
+      "dailyLoss": null,
+      "minis": null,
+      "micros": null,
+      "minDays": 2,
+      "consistencyPercent": 50,
+      "consistencyBasis": "unknown",
+      "consistencyBoundary": "inclusive",
+      "platforms": [],
+      "fundedNotes": "Regole funded da verificare sul programma specifico.",
+      "notes": "Homepage non leggibile durante la ricerca. Parametri da termini pubblici; disponibilità corrente da verificare.",
+      "verifiedAt": "2026-10-23T14:38:22Z",
+      "sources": [
+        {
+          "id": "fundingticks-rules",
+          "url": "https://www.fundingticks.com/terms-and-conditions",
+          "scope": "EOD Student · 50K · evaluation",
+          "fields": [
+            "target",
+            "drawdown"
+          ],
+          "parser": "monitor"
+        }
+      ],
+      "evidence": {
+        "target": {
+          "sourceId": "fundingticks-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "drawdown": {
+          "sourceId": "fundingticks-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "minDays": {
+          "sourceId": "fundingticks-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "consistencyPercent": {
+          "sourceId": "fundingticks-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        }
+      },
+      "reviewRequired": true,
+      "status": "review",
+      "lastCheckedAt": "2026-12-02T10:09:21.465Z",
+      "confirmedFields": 0,
+      "reachableSources": 0,
+      "updateIssues": [
+        "fundingticks-rules: Pagina vuota o protetta"
+      ]
+    },
+    {
+      "id": "fundednext",
+      "firm": "FundedNext Futures",
+      "plan": "Legacy Challenge",
+      "accountSize": 50000,
+      "phase": "evaluation",
+      "currency": "USD",
+      "target": 3000,
+      "drawdown": 2000,
+      "drawdownMode": "eod",
+      "fee": 199.99,
+      "billing": "Una tantum",
+      "activation": null,
+      "dailyLoss": 0,
+      "minis": 3,
+      "micros": 30,
+      "minDays": null,
+      "consistencyPercent": 40,
+      "consistencyBasis": "target",
+      "consistencyBoundary": "inclusive",
+      "platforms": [],
+      "fundedNotes": "Nella fase funded la fonte descrive criteri di reward e benchmark days separati.",
+      "notes": "Legacy è il nome commerciale di questo piano, non un riferimento generico a regole dismesse.",
+      "verifiedAt": "2026-10-23T14:38:22Z",
+      "sources": [
+        {
+          "id": "fundednext-rules",
+          "url": "https://helpfutures.fundednext.com/en/articles/17229536-fundednext-futures-legacy-challenge-all-rules",
+          "scope": "Legacy Challenge · 50K · evaluation",
+          "fields": [
+            "target",
+            "drawdown"
+          ],
+          "parser": "table",
+          "extract": {
+            "mode": "accounts",
+            "fields": {
+              "target": "Profit Target",
+              "drawdown": "Maximum Loss Limit"
+            }
+          }
+        }
+      ],
+      "evidence": {
+        "target": {
+          "sourceId": "fundednext-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "$50,000 | Profit Target | $3,000"
+        },
+        "drawdown": {
+          "sourceId": "fundednext-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "$50,000 | Maximum Loss Limit | $2,000"
+        },
+        "fee": {
+          "sourceId": "fundednext-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "dailyLoss": {
+          "sourceId": "fundednext-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "minis": {
+          "sourceId": "fundednext-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "micros": {
+          "sourceId": "fundednext-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "consistencyPercent": {
+          "sourceId": "fundednext-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        }
+      },
+      "reviewRequired": true,
+      "status": "review",
+      "lastCheckedAt": "2026-12-02T10:09:21.465Z",
+      "confirmedFields": 2,
+      "reachableSources": 1,
+      "updateIssues": [
+        "Testo ufficiale modificato: fundednext-rules"
+      ]
+    },
+    {
+      "id": "topone",
+      "firm": "Top One Futures",
+      "plan": "Elite ACCESS Evaluation",
+      "accountSize": 50000,
+      "phase": "evaluation",
+      "currency": "USD",
+      "target": null,
+      "drawdown": 2000,
+      "drawdownMode": "eod",
+      "fee": null,
+      "billing": "Da verificare",
+      "activation": null,
+      "dailyLoss": 0,
+      "minis": null,
+      "micros": null,
+      "minDays": null,
+      "consistencyPercent": null,
+      "consistencyBasis": "unknown",
+      "consistencyBoundary": "inclusive",
+      "platforms": [],
+      "fundedNotes": "Regole funded da verificare sul programma specifico.",
+      "notes": "Specifiche target e prezzo non consolidate per ACCESS; non usare i valori Elite Daily. Fonte descrive breach a chiusura: enforcement da verificare.",
+      "verifiedAt": "2026-10-23T14:38:22Z",
+      "sources": [
+        {
+          "id": "topone-rules",
+          "url": "https://help.toponefutures.com/en/articles/14595145-elite-access-maximum-loss-limit-mll-eod",
+          "scope": "Elite ACCESS Evaluation · 50K · evaluation",
+          "fields": [
+            "target",
+            "drawdown"
+          ],
+          "parser": "table",
+          "extract": {
+            "mode": "accounts",
+            "fields": {
+              "drawdown": "^Evaluation drawdown$"
+            }
+          }
+        }
+      ],
+      "evidence": {
+        "drawdown": {
+          "sourceId": "topone-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "$50,000 | Evaluation drawdown | $2,000 (4.00%)"
+        },
+        "dailyLoss": {
+          "sourceId": "topone-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        }
+      },
+      "reviewRequired": true,
+      "status": "review",
+      "lastCheckedAt": "2026-12-02T10:09:21.465Z",
+      "confirmedFields": 1,
+      "reachableSources": 1,
+      "updateIssues": [
+        "Testo ufficiale modificato: topone-rules"
+      ]
+    },
+    {
+      "id": "phidias",
+      "firm": "Phidias Prop Firm",
+      "plan": "Fundamental",
+      "accountSize": 50000,
+      "phase": "evaluation",
+      "currency": "USD",
+      "target": 4000,
+      "drawdown": 2500,
+      "drawdownMode": "eod",
+      "fee": 164,
+      "billing": "Mensile USD",
+      "activation": 149,
+      "dailyLoss": null,
+      "minis": 10,
+      "micros": 100,
+      "minDays": 3,
+      "consistencyPercent": null,
+      "consistencyBasis": "unknown",
+      "consistencyBoundary": "inclusive",
+      "platforms": [
+        "Rithmic",
+        "DeepChart"
+      ],
+      "fundedNotes": "Soglia di prelievo $52.600 e cap di ciclo $2.000 riportati nel regolamento Fundamental 50K.",
+      "notes": "Prezzo USD distinto dall’offerta EUR. Nessuna conversione implicita.",
+      "verifiedAt": "2026-10-23T14:38:22Z",
+      "sources": [
+        {
+          "id": "phidias-rules",
+          "url": "https://helpcenter.phidiaspropfirm.com/help/regles?locale=en",
+          "scope": "Fundamental · 50K · evaluation",
+          "fields": [
+            "target",
+            "drawdown"
+          ],
+          "parser": "monitor"
+        }
+      ],
+      "evidence": {
+        "target": {
+          "sourceId": "phidias-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "drawdown": {
+          "sourceId": "phidias-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "fee": {
+          "sourceId": "phidias-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "activation": {
+          "sourceId": "phidias-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "minis": {
+          "sourceId": "phidias-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "micros": {
+          "sourceId": "phidias-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "minDays": {
+          "sourceId": "phidias-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        }
+      },
+      "reviewRequired": false,
+      "status": "source-error",
+      "lastCheckedAt": "2026-12-02T10:09:21.465Z",
+      "confirmedFields": 0,
+      "reachableSources": 0,
+      "updateIssues": [
+        "phidias-rules: Pagina vuota o protetta"
+      ]
+    },
+    {
+      "id": "blusky",
+      "firm": "BluSky Trading",
+      "plan": "Launch",
+      "accountSize": 50000,
+      "phase": "evaluation",
+      "currency": "USD",
+      "target": 3000,
+      "drawdown": 2000,
+      "drawdownMode": "eod",
+      "fee": null,
+      "billing": "Abbonamento + launch fee",
+      "activation": 99,
+      "dailyLoss": null,
+      "minis": 5,
+      "micros": 50,
+      "minDays": null,
+      "consistencyPercent": 50,
+      "consistencyBasis": "gross",
+      "consistencyBoundary": "inclusive",
+      "platforms": [],
+      "fundedNotes": "Percorso Launch: evaluation → buffer → funded. Non trattare il superamento eval come payout già disponibile.",
+      "notes": "Consistency sulle sole giornate positive, non sul totale netto. Buffer Zone è una fase separata al 34%.",
+      "verifiedAt": "2026-10-23T14:38:22Z",
+      "sources": [
+        {
+          "id": "blusky-rules",
+          "url": "https://help.blusky.pro/en/articles/16300846-launch-plans-phases-rules-and-costs",
+          "scope": "Launch · 50K · evaluation",
+          "fields": [
+            "target",
+            "drawdown"
+          ],
+          "parser": "table",
+          "extract": {
+            "mode": "accounts",
+            "fields": {
+              "target": "Profit target",
+              "drawdown": "Drawdown",
+              "activation": "Launch fee",
+              "minis": "Contracts"
+            }
+          }
+        }
+      ],
+      "evidence": {
+        "target": {
+          "sourceId": "blusky-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "50K | Profit target | $3,000"
+        },
+        "drawdown": {
+          "sourceId": "blusky-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "50K | Drawdown | $-2,000 Trailing (EOD)"
+        },
+        "activation": {
+          "sourceId": "blusky-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "50K | Launch fee | $99"
+        },
+        "minis": {
+          "sourceId": "blusky-rules",
+          "verifiedAt": "2026-12-02T10:09:21.465Z",
+          "method": "scoped-50k-table",
+          "excerpt": "50K | Contracts | 5 Mini / 50 Micros"
+        },
+        "micros": {
+          "sourceId": "blusky-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        },
+        "consistencyPercent": {
+          "sourceId": "blusky-rules",
+          "verifiedAt": "2026-10-23T14:38:22Z",
+          "method": "manual-official-source"
+        }
+      },
+      "reviewRequired": true,
+      "status": "review",
+      "lastCheckedAt": "2026-12-02T10:09:21.465Z",
+      "confirmedFields": 4,
+      "reachableSources": 1,
+      "updateIssues": [
+        "Testo ufficiale modificato: blusky-rules"
+      ]
+    },
+    {
+      "id": "iqcapital",
+      "firm": "IQ Capital",
+      "plan": "Flex Futures",
+      "accountSize": 50000,
+      "phase": "evaluation",
+      "currency": "USD",
+      "fee": 927,
+      "billing": "Una tantum · listino; promo 139 USD da verificare",
+      "activation": 0,
+      "target": 3000,
+      "drawdown": 2000,
+      "drawdownMode": "eod",
+      "dailyLoss": 1300,
+      "minis": null,
+      "micros": null,
+      "minDays": null,
+      "consistencyPercent": 0,
+      "consistencyBasis": "none",
+      "consistencyBoundary": "inclusive",
+      "platforms": [
+        "Tradovate",
+        "NinjaTrader",
+        "TradingView",
+        "Quantower",
+        "ATAS",
+        "Deepchart"
+      ],
+      "notes": "Flex Futures 50K: listino 927 USD, promo pubblicizzata 139 USD. DLL 1300 USD; rimozione DLL +30 USD. Applicabilità cliente, checkout e contratti massimi da verificare. Non applicare i prezzi Core, Rapid, CFD o welcome offer.",
+      "fundedNotes": "Flex Futures 50K: split 90%, payout ogni 5 giorni, giorno utile 200 USD, cap primo payout 1500 USD e quinto+ 2500 USD; consistency assente. Verificare contratto e varianti piattaforma/DLL.",
+      "verifiedAt": "2026-11-28T16:13:21.332062Z",
+      "lastCheckedAt": "2026-12-02T10:09:21.465Z",
+      "reviewRequired": true,
+      "status": "review",
+      "confirmedFields": 0,
+      "reachableSources": 1,
+      "sources": [
+        {
+          "id": "iqcapital-flex",
+          "url": "https://www.iqcapital.io/",
+          "scope": "Flex Futures 50K · evaluation · DLL 1300 USD; opzione Off separata",
+          "fields": [],
+          "parser": "monitor"
+        }
+      ],
+      "evidence": {
+        "fee": {
+          "sourceId": "iqcapital-flex",
+          "verifiedAt": "2026-11-28T16:13:21.332062Z",
+          "method": "browser-rendered",
+          "excerpt": "Flex Futures 50K: list 927 USD; advertised 139 USD limited offer. Checkout applicability not verified."
+        },
+        "target": {
+          "sourceId": "iqcapital-flex",
+          "verifiedAt": "2026-11-28T16:13:21.332062Z",
+          "method": "browser-rendered",
+          "excerpt": "Flex Futures 50K Profit Target 3000 USD"
+        },
+        "drawdown": {
+          "sourceId": "iqcapital-flex",
+          "verifiedAt": "2026-11-28T16:13:21.332062Z",
+          "method": "browser-rendered",
+          "excerpt": "Flex Futures 50K Max Drawdown 2000 USD; EOD Trailing"
+        },
+        "activation": {
+          "sourceId": "iqcapital-flex",
+          "verifiedAt": "2026-11-28T16:13:21.332062Z",
+          "method": "browser-rendered",
+          "excerpt": "Flex Futures 50K Activation fee None"
+        },
+        "dailyLoss": {
+          "sourceId": "iqcapital-flex",
+          "verifiedAt": "2026-11-28T16:13:21.332062Z",
+          "method": "browser-rendered",
+          "excerpt": "Flex Futures 50K DLL 1300 USD selected; Off +30 USD optional"
+        },
+        "consistencyPercent": {
+          "sourceId": "iqcapital-flex",
+          "verifiedAt": "2026-11-28T16:13:21.332062Z",
+          "method": "browser-rendered",
+          "excerpt": "Flex Futures 50K evaluation Consistency None"
+        }
+      },
+      "updateIssues": [
+        "Fonte modificata: iqcapital-flex"
+      ],
+      "publicFacts": [
+        {
+          "key": "advertised-price",
+          "label": [
+            "Listino / promo pubblicizzata",
+            "List / advertised promotion"
+          ],
+          "value": [
+            "927 USD / 139 USD; offerta limitata, checkout da verificare",
+            "927 USD / 139 USD; limited offer, checkout to verify"
+          ],
+          "phase": "evaluation",
+          "variant": [
+            "Flex Futures 50K · DLL attivo",
+            "Flex Futures 50K · DLL enabled"
+          ],
+          "status": "pending",
+          "source": {
+            "url": "https://www.iqcapital.io/",
+            "verifiedAt": "2026-11-28T16:13:21.332062Z",
+            "method": "browser-rendered",
+            "hash": "247ecf843959012649f13e111cbfaf8681c5eae65e187834d2d1cec4bc567281"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "reachable"
+        },
+        {
+          "key": "dll",
+          "label": [
+            "Daily loss limit / opzione",
+            "Daily loss limit / option"
+          ],
+          "value": [
+            "1300 USD; Off opzionale +30 USD",
+            "1300 USD; optional Off +30 USD"
+          ],
+          "phase": "evaluation",
+          "variant": [
+            "Flex Futures 50K · DLL attivo",
+            "Flex Futures 50K · DLL enabled"
+          ],
+          "status": "incomplete",
+          "source": {
+            "url": "https://www.iqcapital.io/",
+            "verifiedAt": "2026-11-28T16:13:21.332062Z",
+            "method": "browser-rendered",
+            "hash": "247ecf843959012649f13e111cbfaf8681c5eae65e187834d2d1cec4bc567281"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "reachable",
+          "changeDetectedAt": "2026-11-29T05:22:31.541Z"
+        },
+        {
+          "key": "one-day",
+          "label": [
+            "Passaggio evaluation",
+            "Evaluation pass"
+          ],
+          "value": [
+            "One-Day-Pass pubblicizzato; regole complete da verificare",
+            "One-Day-Pass advertised; full rules to verify"
+          ],
+          "phase": "evaluation",
+          "variant": [
+            "Flex Futures 50K · DLL attivo",
+            "Flex Futures 50K · DLL enabled"
+          ],
+          "status": "incomplete",
+          "source": {
+            "url": "https://www.iqcapital.io/",
+            "verifiedAt": "2026-11-28T16:13:21.332062Z",
+            "method": "browser-rendered",
+            "hash": "247ecf843959012649f13e111cbfaf8681c5eae65e187834d2d1cec4bc567281"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "reachable",
+          "changeDetectedAt": "2026-11-29T05:22:31.541Z"
+        },
+        {
+          "key": "funded",
+          "label": [
+            "Payout e consistency",
+            "Payout and consistency"
+          ],
+          "value": [
+            "Ogni 5 giorni; giorno utile 200 USD; split 90%; consistency assente",
+            "Every 5 days; qualifying day 200 USD; split 90%; no consistency"
+          ],
+          "phase": "funded",
+          "variant": [
+            "Flex Futures 50K · DLL attivo",
+            "Flex Futures 50K · DLL enabled"
+          ],
+          "status": "incomplete",
+          "source": {
+            "url": "https://www.iqcapital.io/",
+            "verifiedAt": "2026-11-28T16:13:21.332062Z",
+            "method": "browser-rendered",
+            "hash": "247ecf843959012649f13e111cbfaf8681c5eae65e187834d2d1cec4bc567281"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "reachable",
+          "changeDetectedAt": "2026-11-29T05:22:31.541Z"
+        },
+        {
+          "key": "payout-cap",
+          "label": [
+            "Cap payout",
+            "Payout cap"
+          ],
+          "value": [
+            "Primo 1500 USD; quinto e successivi 2500 USD; limiti intermedi da verificare",
+            "First 1500 USD; fifth and later 2500 USD; intermediate caps to verify"
+          ],
+          "phase": "funded",
+          "variant": [
+            "Flex Futures 50K · DLL attivo",
+            "Flex Futures 50K · DLL enabled"
+          ],
+          "status": "pending",
+          "source": {
+            "url": "https://www.iqcapital.io/",
+            "verifiedAt": "2026-11-28T16:13:21.332062Z",
+            "method": "browser-rendered",
+            "hash": "247ecf843959012649f13e111cbfaf8681c5eae65e187834d2d1cec4bc567281"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "reachable"
+        },
+        {
+          "key": "activation",
+          "label": [
+            "Attivazione / rinnovi",
+            "Activation / renewals"
+          ],
+          "value": [
+            "Attivazione e canone mensile assenti nella variante mostrata",
+            "No activation or monthly fee in the displayed variant"
+          ],
+          "phase": "evaluation",
+          "variant": [
+            "Flex Futures 50K · DLL attivo",
+            "Flex Futures 50K · DLL enabled"
+          ],
+          "status": "incomplete",
+          "source": {
+            "url": "https://www.iqcapital.io/",
+            "verifiedAt": "2026-11-28T16:13:21.332062Z",
+            "method": "browser-rendered",
+            "hash": "247ecf843959012649f13e111cbfaf8681c5eae65e187834d2d1cec4bc567281"
+          },
+          "lastAttemptAt": "2026-12-02T10:09:21.465Z",
+          "retrievalStatus": "reachable",
+          "changeDetectedAt": "2026-11-29T05:22:31.541Z"
+        }
+      ]
+    }
+  ],
+  "engine": {
+    "lastRun": "2026-12-02T10:09:21.465Z",
+    "nextDueAt": "2026-12-02T23:00:00.000Z",
+    "history": [
+      {
+        "at": "2026-12-02T10:09:21.465Z",
+        "plans": 21,
+        "changes": 0,
+        "errors": 15
+      },
+      {
+        "at": "2026-12-01T08:46:13.008Z",
+        "plans": 21,
+        "changes": 0,
+        "errors": 14
+      },
+      {
+        "at": "2026-11-30T12:18:09.008Z",
+        "plans": 21,
+        "changes": 0,
+        "errors": 37
+      },
+      {
+        "at": "2026-11-29T05:22:31.541Z",
+        "plans": 21,
+        "changes": 0,
+        "errors": 15
+      },
+      {
+        "at": "2026-11-28T15:25:43.117Z",
+        "plans": 20,
+        "changes": 0,
+        "errors": 15
+      },
+      {
+        "at": "2026-11-25T08:46:56.047Z",
+        "plans": 20,
+        "changes": 0,
+        "errors": 15
+      },
+      {
+        "at": "2026-11-25T07:53:46.742Z",
+        "plans": 20,
+        "changes": 0,
+        "errors": 15
+      },
+      {
+        "at": "2026-11-18T08:17:34.235Z",
+        "plans": 20,
+        "changes": 0,
+        "errors": 14
+      },
+      {
+        "at": "2026-11-17T13:27:50.106Z",
+        "plans": 20,
+        "changes": 0,
+        "errors": 14
+      },
+      {
+        "at": "2026-11-17T08:08:20.967Z",
+        "plans": 20,
+        "changes": 0,
+        "errors": 14
+      },
+      {
+        "at": "2026-11-16T20:30:01.255Z",
+        "plans": 20,
+        "changes": 0,
+        "errors": 14
+      },
+      {
+        "at": "2026-11-15T10:04:39.005Z",
+        "plans": 20,
+        "changes": 0,
+        "errors": 14
+      },
+      {
+        "at": "2026-11-15T09:56:57.636Z",
+        "plans": 20,
+        "changes": 0,
+        "errors": 14
+      },
+      {
+        "at": "2026-11-15T09:54:47.184Z",
+        "plans": 20,
+        "changes": 0,
+        "errors": 14
+      }
+    ],
+    "sources": {
+      "topstep-rules": {
+        "url": "https://help.topstep.com/en/articles/8284197-trading-combine-parameters",
+        "scope": "Trading Combine Standard · 50K · evaluation",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "retrievalStatus": "ok",
+        "hash": "ef73a0f3e95343339fc685c745a4d479d57c38bbea620eb49e2b699aa8fc9c51",
+        "status": "changed",
+        "acceptedHash": "76095b24a0d610ec47bd85e98dc32823e16c46426042f540d456f22e336b6228",
+        "changed": true,
+        "requiresReview": true,
+        "excerpt": "Overview The Trading Combine® is a simulated account where you prove your trading ability without risking your own capital. Follow 1 rule, hit 2 objectives, and you earn an Express Funded Account® (XFA) . Rule Do not let your account balance hit or go below the Maximum Loss Limit (MLL) Objectives Reach and maintain your Profit Target Meet the Consistency Target Parameters at a glance Parameter $50K $100K $150K Starting Balance $50,000 $100,000 $150,000 Profit Target $3,000 $6,000 $9,000 Maximum ",
+        "values": {
+          "target": 3000,
+          "drawdown": 2000,
+          "minDays": 2,
+          "minis": 5,
+          "micros": 50,
+          "consistencyPercent": 55
+        },
+        "fieldEvidence": {
+          "target": "$50K | Profit Target | $3,000",
+          "drawdown": "$50K | Maximum Loss Limit | $2,000",
+          "minDays": "$50K | Minimum trading days | 2",
+          "minis": "$50K | Maximum Position Size | 5 mini / 50 micro",
+          "micros": "$50K | Maximum Position Size | 5 mini / 50 micro",
+          "consistencyPercent": "$50K | Consistency Target | 55% of Profit Target"
+        }
+      },
+      "mff-rules": {
+        "url": "https://help.myfundedfutures.com/en/articles/16158363-rapid-eod-50k-a-comprehensive-look",
+        "scope": "Rapid EOD · 50K · evaluation",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "retrievalStatus": "ok",
+        "hash": "7c280c14c341541a046f60658c81c3a1f345469e52aa1b2b5aa8f1511aade547",
+        "status": "changed",
+        "acceptedHash": "0dd569750f70fad0124ed9eed5e09b507522a35a0118c3145bc160e71c2593ca",
+        "changed": true,
+        "requiresReview": true,
+        "excerpt": "My Funded Futures has adopted a streamlined approach to evaluations. Traders can now follow a standardized evaluation process on their path to simulated funding and live account trading. The evaluation rules remain consistent, regardless of the account type you choose. Rapid EOD Plan Evaluation Stage Account Parameters Parameters Rapid EOD - $50,000 Profit Target $3,000 Maximum Loss Limit (EOD) $2,000 Daily Loss Limit None Max Contract 3 mini / 30 micro Consistency 30% (Eval Only) Minimum Tradin",
+        "values": {
+          "target": 3000,
+          "drawdown": 2000,
+          "dailyLoss": 0,
+          "minis": 3,
+          "consistencyPercent": 30,
+          "minDays": 4
+        },
+        "fieldEvidence": {
+          "target": "Rapid EOD - $50,000 | Profit Target | $3,000",
+          "drawdown": "Rapid EOD - $50,000 | Maximum Loss Limit (EOD) | $2,000",
+          "dailyLoss": "Rapid EOD - $50,000 | Daily Loss Limit | None",
+          "minis": "Rapid EOD - $50,000 | Max Contract | 3 mini / 30 micro",
+          "consistencyPercent": "Rapid EOD - $50,000 | Consistency | 30% (Eval Only)",
+          "minDays": "Rapid EOD - $50,000 | Minimum Trading Days | 4 Days"
+        }
+      },
+      "topstep-price": {
+        "url": "https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions",
+        "scope": "Trading Combine Standard 50K",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "retrievalStatus": "ok",
+        "hash": "78ff9a4bbfe090b621f6149e032dd26a3987a62b55ccfa40bef611e019290f45",
+        "status": "changed",
+        "acceptedHash": "9fa96c761faabbaf9c2bb95718e02cf2b05806e57af7974d682f0a2fbf2fd57c",
+        "changed": true,
+        "requiresReview": true,
+        "excerpt": "Topstep accepts Visa, Mastercard, American Express, and Discover. You may also choose to pay via Google Wallet or Apple Pay. PayPal is not supported. Sales tax may be added at checkout where applicable. Trading Combine Account Size Standard Path No Activation Fee Path 50K $49/month $95/month 100K $99/month $149/month 150K $199/month $229/month ⚠️ Important: Paths cannot be changed after purchase. The Details: Standard Path: Lower monthly cost. $149 Activation Fee charged once per Express Funded ",
+        "values": {
+          "fee": 49
+        },
+        "fieldEvidence": {
+          "fee": "50K | Standard Path | $49/month"
+        }
+      },
+      "apex-rules": {
+        "url": "https://apextraderfunding.com/help-center/evaluation-accounts-ea/intraday-trailing-drawdown-evaluations/",
+        "scope": "Intraday Evaluation · 50K · evaluation",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "requiresReview": true,
+        "acceptedHash": "e7d6de73304c075216342c054b53a6e09e6fa48f239824c210ef332fe05f5a56",
+        "retrievalStatus": "failed",
+        "status": "error",
+        "error": "HTTP 403"
+      },
+      "topstep-dd": {
+        "url": "https://help.topstep.com/en/articles/8284204-what-is-the-maximum-loss-limit",
+        "scope": "Trading Combine",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "retrievalStatus": "ok",
+        "hash": "1d65885d6b3e9f796b467131b45f818a5ebbf704b0399137119b7ba7079b4513",
+        "status": "changed",
+        "acceptedHash": "7aa8210c26c8720e14584b4b4b5a2a8fdf425b12e0fdfb700ddb1bf6c032db2f",
+        "changed": true,
+        "requiresReview": true,
+        "excerpt": "The Maximum Loss Limit (MLL) is the lowest point your account balance is allowed to reach. If your balance hits it at any point during the trading day, including on unrealized P&L, your account is liquidated immediately. Account Size Maximum Loss Limit $50K $2,000 $100K $3,000 $150K $4,500 ⚠️ The MLL cannot be adjusted or changed. Topstep makes no exceptions. Trailing vs. static MLL Type How it works Trailing Rises as your end-of-day balance grows. Never moves down. Locks permanently once it rea",
+        "values": {
+          "drawdown": 2000
+        },
+        "fieldEvidence": {
+          "drawdown": "$50K | Maximum Loss Limit | $2,000"
+        }
+      },
+      "tradeify-rules": {
+        "url": "https://help.tradeify.co/en/articles/13252431-select-vs-growth-choosing-your-evaluation-type",
+        "scope": "Select Evaluation · 50K · evaluation",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "requiresReview": true,
+        "acceptedHash": "016a02265a851abc95e7c60b629e249da7c49108b338da1016693cc2170048a2",
+        "retrievalStatus": "failed",
+        "status": "error",
+        "error": "HTTP 403"
+      },
+      "tpt-rules": {
+        "url": "https://takeprofittrader.com/control-center",
+        "scope": "Test · 50K · evaluation",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "requiresReview": false,
+        "acceptedHash": "095942cfc7fc417d1c08fdf167919ae6aeeee8c99256a29ff76991df13931351",
+        "retrievalStatus": "failed",
+        "status": "error",
+        "error": "HTTP 403"
+      },
+      "earn2trade-rules": {
+        "url": "https://www.earn2trade.com/gauntlet-mini",
+        "scope": "Gauntlet Mini GAU50 · 50K · evaluation",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "retrievalStatus": "ok",
+        "hash": "e8f555014d02402bb7a15d94aad6dc875302d093526a15a717c98f47072f93c8",
+        "status": "error",
+        "acceptedHash": "1b9dfe3d5879f5b065b5bc7c0f731082e18e63ff849c73c8e97c4d65480cee83",
+        "changed": true,
+        "requiresReview": true,
+        "excerpt": "Access 40% OFF Access 40% OFF + TCP and GAU 50% OFF Introducing Access: Simpler Rules. One-Time Payment. $0 Activation Fee. Use code GETACCESS at checkout. Choose Access Products Trader Career Path® Access The Gauntlet Mini™ Beginner Crash Course Resources About Us Partners Pledge Blog Help Login English | US Non-US Login The Gauntlet Mini™ One evaluation. Funded at your size. Pick your preferred account size, from $50K to $200K, pass the evaluation, and go straight to a funded account of the sa",
+        "error": "Blocco 50K non identificato"
+      },
+      "tradeday-rules": {
+        "url": "https://www.tradeday.com/cheapest-route-to-funding",
+        "scope": "Intraday Evaluation · 50K · evaluation",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "retrievalStatus": "ok",
+        "hash": "b67961702d3c265bb96b7553bbd460f2ef2c8941af95157a042193346ebac266",
+        "status": "changed",
+        "acceptedHash": "7f2963a499e1602297121f7b7864d34c8041214982b9ae4398ff129095c67969",
+        "changed": true,
+        "requiresReview": true,
+        "excerpt": "The Cheapest $50k Account in Prop Trading! NEW No subscription required - one-time fee only Sale Extended 60% off + no activation fee 00d 00h 00m 00s Use code SALE60 2027-01-01 6:00 About Us How It Works Pricing Blog FAQs Contact Log In Get Funded English Português (Brasil) THE CHEAPEST ACCOUNT IN PROP TRADING Funding from $45! No activation fee. Established 2020. Trusted by traders worldwide. Get Funded Now $10M+ Verified Payouts 1000s of Funded Traders 6+ Years in Operation 15,000+ Trader Comm",
+        "values": {
+          "target": 3000,
+          "drawdown": 2000,
+          "minis": 5,
+          "consistencyPercent": 30,
+          "minDays": 5
+        },
+        "fieldEvidence": {
+          "target": "Profit Target $3,000",
+          "drawdown": "Trailing Max Drawdown $2,000",
+          "minis": "Position Limits - 5 Contracts",
+          "consistencyPercent": "Consistency 30%",
+          "minDays": "Min Trading Days 5"
+        }
+      },
+      "bulenox-rules": {
+        "url": "https://bulenox.com/en/help-center/momentum",
+        "scope": "Momentum Option 2 EOD · 50K · evaluation",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "retrievalStatus": "ok",
+        "hash": "00e2348c0e977cc60fa510ee9dd46259ef52745a1e79cc0857579d46c0d0489a",
+        "status": "changed",
+        "acceptedHash": "9e383429fa7af3d4a4c2d302d6b196d40074ebe6dec4034007255ec804310bd6",
+        "changed": true,
+        "requiresReview": true,
+        "excerpt": "Help Center How can we help? General Information Qualification Account Fast Track Account Momentum Account Master Account Funded Account Connection Payment Warning General Information Qualification Account Fast Track Account Momentum Account Master Account Funded Account Connection Payment Warning Momentum Account One payment covers both stages. Pass Momentum once and your Momentum Master is activated free of charge — there is no activation fee. Momentum qualification is valid for 30 calendar da",
+        "values": {
+          "target": 3000,
+          "drawdown": 2000,
+          "fee": 143,
+          "dailyLoss": 1200,
+          "minis": 4
+        },
+        "fieldEvidence": {
+          "target": "$50,000 | Profit Target | $3,000",
+          "drawdown": "$50,000 | EOD Drawdown | $2,000",
+          "fee": "$50,000 | One-Time Fee | $143",
+          "dailyLoss": "$50,000 | Daily Loss Limit | $1,200",
+          "minis": "$50,000 | Contract Limit | 4 minis (40 micros)"
+        }
+      },
+      "etf-rules": {
+        "url": "https://elitetraderfunding.com/",
+        "scope": "Sito ufficiale · piano 50K da identificare; nessuna prova numerica",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "retrievalStatus": "ok",
+        "hash": "e1de6e99b89e4f2e73cedf458e16e603528631c19f7cf8f7e78931e9b8d1e82a",
+        "status": "changed",
+        "acceptedHash": "9c7553517ad6c4c5701ddbd49cca1efdd4dc60c436ebfe2a1f93f4717e2a007b",
+        "changed": true,
+        "requiresReview": true,
+        "excerpt": "Join our trader community Get Funded to Trade Futures with Accounts up to $150K Now hold up to 20 Elite Sim-Funded Accounts at once Scale More Get Real Capital No Time Limits Get Started Compare Plans Pass an evaluation to unlock each Elite account, trade with no time limits, and build toward LIVE ELITE, where qualified traders can receive same-day payouts on real capital. $ 13 M+ Paid Out 13,000 + Funded Traders 20 Max Accounts Trading platforms we support Elite Trader Funding is a futures prop",
+        "note": "Controllo disponibilità/testo. Nessuna conferma numerica automatica."
+      },
+      "leeloo-rules": {
+        "url": "https://support.leelootrading.com/kb/a200/leeloo-turbo-accounts-no-activation-fee.aspx",
+        "scope": "Turbo Pace · 50K · evaluation",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "retrievalStatus": "ok",
+        "hash": "eddef749cbb8ba07828132a8ec14a97bbe13a2557171b34d3630003f6b56e1e7",
+        "status": "reachable",
+        "acceptedHash": "eddef749cbb8ba07828132a8ec14a97bbe13a2557171b34d3630003f6b56e1e7",
+        "changed": false,
+        "requiresReview": false,
+        "excerpt": "Leeloo Support Portal Login English Arabic العربية Chinese (Simplified, China) 中文 Chinese (Traditional, Taiwan) 中文 Croatian hrvatski Czech čeština Dutch Nederlands English English English (United Kingdom) English French français French (Canada) français German Deutsch Hebrew עברית Hungarian magyar Italian italiano Persian فارسی Polish polski Portuguese (Brazil) português Russian русский Spanish español Thai ไทย Home News You do not have permission to access this area. Help Desk Software Powered ",
+        "note": "Controllo disponibilità/testo. Nessuna conferma numerica automatica."
+      },
+      "uprofit-rules": {
+        "url": "https://uprofit.com/",
+        "scope": "DAY Soft 2.0 · 50K · evaluation",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "retrievalStatus": "ok",
+        "hash": "482d81e7341d02509837a32f85c33cc90a1471390aef842c6f370c0c8f8ee2f3",
+        "status": "changed",
+        "acceptedHash": "e31e433b1b81a91c61c84e9b69661454857d88e5b747825ce34869c1f337a2b9",
+        "changed": true,
+        "requiresReview": true,
+        "excerpt": "Your evaluation from $29! Funding Since 2019 Trade Futures with Firm-Backed Capital Sharpen your intraday Futures strategy in a risk-free SIM environment—then unlock real capital. Start your evaluation today, hit your targets, and monetize your strategy. A clear learning path to funding. Start Your Evaluation from $29 Target $1,500 $ 500 ( 0.5 %) Today Ready to Level Up Your Trading? 60K Virtual Live accounts since 2019 13,445 Approved payout requests since 2019 $ 1,400 Average payout Why Choose",
+        "values": {
+          "target": 3000,
+          "drawdown": 2000,
+          "dailyLoss": 1100,
+          "minis": 3,
+          "consistencyPercent": 50
+        },
+        "fieldEvidence": {
+          "target": "$3,000 Profit target",
+          "drawdown": "$2,000 Drawdown",
+          "dailyLoss": "$1,100 Daily loss limit",
+          "minis": "3 Contracts",
+          "consistencyPercent": "50 % Consistency"
+        }
+      },
+      "ticktick-rules": {
+        "url": "https://tickticktrader.com/amember/signup?provider=Projectx&type=evaluation",
+        "scope": "Advanced Evaluation · 50K · evaluation",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "requiresReview": false,
+        "retrievalStatus": "failed",
+        "status": "error",
+        "error": "HTTP 403"
+      },
+      "oneup-rules": {
+        "url": "https://www.oneuptrader.com/",
+        "scope": "Evaluation · 50K · evaluation",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "retrievalStatus": "ok",
+        "hash": "0882c1c59636a89c50bd5f814aca0589279e2efbf3784fc930eb571c7386576d",
+        "status": "error",
+        "acceptedHash": "b63fa46871f59dd95241e0b9274aa86f4b014a81eab45e4351a3da21b74f72ad",
+        "changed": true,
+        "requiresReview": false,
+        "excerpt": "OneUp Trader | The Best Funded Trader Program About Us What Makes Us Different Why Choose OneUp Trader Our Offering Funded Trader Program Pricing How it Works Evaluation Guidance Withdrawals & Profit Splits Express Funding Blog Support Get Started FAQ Trading Strategies for Beginners Top Trading Strategies Trading Platforms for Beginners Contact Us Partners Login About Us What Makes Us Different Why Choose OneUp Trader Our Offering Funded Trader Program Pricing How it Works Evaluation Guidance W",
+        "error": "Varianti 50K discordanti"
+      },
+      "alpha-rules": {
+        "url": "https://help.alpha-futures.com/en/articles/11632512-standard-account-overview",
+        "scope": "Standard · 50K · evaluation",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "retrievalStatus": "ok",
+        "hash": "3cc38d220c84378cab112cc34213500b7fcc565e5f44876f583711af4a28f95b",
+        "status": "parsed",
+        "acceptedHash": "3cc38d220c84378cab112cc34213500b7fcc565e5f44876f583711af4a28f95b",
+        "changed": false,
+        "requiresReview": false,
+        "excerpt": "Standard Account is back with some upgrades!. In order to pass a Standard Evaluation: there are two conditions to be met, the trader must reach (+ maintain) the profit target, and satisfy the 50% consistency rule . There is only one way to fail on Evaluation Accounts, do not allow the Account Balance to hit or exceed the Maximum Loss Limit . Benefits of Standard Account: 1.) Double the withdrawal caps of the Zero Account 2.) No Daily Loss Guard on Evaluations. 3.) No Activation Fee 4.) 90% profi",
+        "values": {
+          "target": 3000,
+          "drawdown": 2000,
+          "fee": 129,
+          "minis": 5,
+          "consistencyPercent": 50,
+          "micros": 50
+        },
+        "fieldEvidence": {
+          "target": "Standard 50K | Profit Target | $3,000",
+          "drawdown": "Standard 50K | Maximum Loss Limit | $2,000",
+          "fee": "Standard 50K | Price | $129/month",
+          "minis": "Standard 50K | Max Position | 5 minis, 50 micros",
+          "consistencyPercent": "Standard 50K | Consistency | 50% on Evaluation 40% on Qualified",
+          "micros": "Standard 50K | Max Position | 5 minis, 50 micros"
+        }
+      },
+      "lucid-rules": {
+        "url": "https://support.lucidtrading.com/en/articles/12945790-lucidflex-evaluation-account",
+        "scope": "LucidFlex Evaluation · 50K · evaluation",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "retrievalStatus": "ok",
+        "hash": "1a2999ba83f871c1d9df2f36ab72dfc47f20aa6f9fa5db75c81fe80a54d301ec",
+        "status": "changed",
+        "acceptedHash": "1a2999ba83f871c1d9df2f36ab72dfc47f20aa6f9fa5db75c81fe80a54d301ec",
+        "changed": false,
+        "requiresReview": true,
+        "excerpt": "LucidFlex Evaluation Account Overview The LucidFlex evaluation is a simulated account with a profit target that must be hit before traders are eligible to upgrade to a LucidFlex funded account . See account sizes and details below. Account Size Profit Target Max Loss Limit Consistency % Max Size $25,000 $1,250 $1,000 40% (50% with add-on) 2 mini or 20 micros $50,000 $3,000 $2,000 40% (50% with add-on) 4 mini or 40 micros $100,000 $6,000 $3,000 40% (50% with add-on) 6 mini or 60 micros $150,000 $",
+        "values": {
+          "target": 3000,
+          "drawdown": 2000,
+          "minis": 4
+        },
+        "fieldEvidence": {
+          "target": "$50,000 | Profit Target | $3,000",
+          "drawdown": "$50,000 | Max Loss Limit | $2,000",
+          "minis": "$50,000 | Max Size | 4 mini or 40 micros"
+        }
+      },
+      "lucid-consistency": {
+        "url": "https://support.lucidtrading.com/en/articles/12945805-lucidflex-consistency-percentage",
+        "scope": "LucidFlex Evaluation consistency",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "retrievalStatus": "ok",
+        "hash": "9f11f360fc2815a19da27a847402919d8f2013404900f1bc3159d3353138a95f",
+        "status": "reachable",
+        "acceptedHash": "9f11f360fc2815a19da27a847402919d8f2013404900f1bc3159d3353138a95f",
+        "changed": false,
+        "requiresReview": false,
+        "excerpt": "Consistency The Consistency Percentage tracks a traders ability to earn profits over multiple sessions. This demonstrates a that a trader has and can adhere to a risk management strategy. The Calculation In LucidFlex evaluation accounts your Consistency Percentage must be 40% or less to be eligible to upgrade to a LucidFlex funded account. If you added the 50% consistency add-on at checkout, it must be 50% or less. Use the following formula to determine if you are adhering to the Consistency Per",
+        "note": "Controllo disponibilità/testo. Nessuna conferma numerica automatica."
+      },
+      "fundingticks-rules": {
+        "url": "https://www.fundingticks.com/terms-and-conditions",
+        "scope": "EOD Student · 50K · evaluation",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "requiresReview": false,
+        "retrievalStatus": "failed",
+        "status": "error",
+        "error": "Pagina vuota o protetta"
+      },
+      "fundednext-rules": {
+        "url": "https://helpfutures.fundednext.com/en/articles/17229536-fundednext-futures-legacy-challenge-all-rules",
+        "scope": "Legacy Challenge · 50K · evaluation",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "retrievalStatus": "ok",
+        "hash": "41f3e66e2f936050344daae6431b47b894a643b2e02bc632d2505ae2d6bd5b86",
+        "status": "changed",
+        "acceptedHash": "6037aec61d3e8f8e9d11266095f86d9eb1e47a2a87561220179a87c654886d98",
+        "changed": true,
+        "requiresReview": true,
+        "excerpt": "TL;DR: To pass the Legacy Challenge , you must reach the profit target for your account size while following the 40% Consistency Rule (daily profit can't exceed 40% of your total profit target). There is no daily loss limit , but the Maximum Loss Limit always applies — 1,000(25K) , 2,000(50K) , 3,000(100K) — on a Trailing End-of-Day basis. You must follow all prohibited-strategy and micro-scalping rules, and there is no time limit to pass. What is the FundedNext Futures Legacy Challenge? The Leg",
+        "values": {
+          "target": 3000,
+          "drawdown": 2000
+        },
+        "fieldEvidence": {
+          "target": "$50,000 | Profit Target | $3,000",
+          "drawdown": "$50,000 | Maximum Loss Limit | $2,000"
+        }
+      },
+      "topone-rules": {
+        "url": "https://help.toponefutures.com/en/articles/14595145-elite-access-maximum-loss-limit-mll-eod",
+        "scope": "Elite ACCESS Evaluation · 50K · evaluation",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "retrievalStatus": "ok",
+        "hash": "bbc4ceb79362db950936f3da53f80b57ea5c94d2faaafb257096abe72387fe5b",
+        "status": "changed",
+        "acceptedHash": "c7e6108332b1b0ec0cb0f8ee301a2008ef4464216b899677bb4e06e3a1406e31",
+        "changed": true,
+        "requiresReview": true,
+        "excerpt": "The Maximum Loss Limit (MLL) , also known as the EOD trailing drawdown , is the maximum amount your account can lose overall. It applies during both the evaluation and the funded phase and trails on an end-of-day (EOD) basis. Limits per account Account size Evaluation drawdown Funded drawdown $25,000 $1,000 (4.00%) $1,000 (4.00%) $50,000 $2,000 (4.00%) $2,000 (4.00%) $100,000 $3,000 (3.00%) $3,000 (3.00%) $150,000 $4,000 (~2.67%) $3,500 (~2.33%) How the trailing works Your breach level is active",
+        "values": {
+          "drawdown": 2000
+        },
+        "fieldEvidence": {
+          "drawdown": "$50,000 | Evaluation drawdown | $2,000 (4.00%)"
+        }
+      },
+      "phidias-rules": {
+        "url": "https://helpcenter.phidiaspropfirm.com/help/regles?locale=en",
+        "scope": "Fundamental · 50K · evaluation",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "requiresReview": false,
+        "retrievalStatus": "failed",
+        "status": "error",
+        "error": "Pagina vuota o protetta"
+      },
+      "blusky-rules": {
+        "url": "https://help.blusky.pro/en/articles/16300846-launch-plans-phases-rules-and-costs",
+        "scope": "Launch · 50K · evaluation",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "retrievalStatus": "ok",
+        "hash": "f534d8a590cc86cc8b8f9a63125e32d8c014f6853c38a5e5101b6fee2d89bdac",
+        "status": "changed",
+        "acceptedHash": "6a4045dd22d247325c982101fa55f2f0ffa526cc642a819e2436e2232a689000",
+        "changed": true,
+        "requiresReview": true,
+        "excerpt": "Launch plans are the most affordable way into a BluSky evaluation. You pay a small subscription while you trade the evaluation, and a one-off launch fee that only falls due once you have passed it. There are three phases and three account sizes. The plans at a glance Account size Launch fee Profit target Drawdown Contracts 50K $99 $3,000 $-2,000 Trailing (EOD) 5 Mini / 50 Micros 100K $149 $6,000 $-2,500 Trailing (EOD) 10 Mini / 100 Micros 200K $179 $6,000 $-2,000 Static 2 Mini / 20 Micros The la",
+        "values": {
+          "target": 3000,
+          "drawdown": 2000,
+          "activation": 99,
+          "minis": 5
+        },
+        "fieldEvidence": {
+          "target": "50K | Profit target | $3,000",
+          "drawdown": "50K | Drawdown | $-2,000 Trailing (EOD)",
+          "activation": "50K | Launch fee | $99",
+          "minis": "50K | Contracts | 5 Mini / 50 Micros"
+        }
+      },
+      "earn2trade-days": {
+        "url": "https://help.earn2trade.com/en/articles/5941958-what-are-the-evaluation-rules",
+        "scope": "No fixed minimum; consistency consequence separate",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "retrievalStatus": "ok",
+        "hash": "1a8c20113730f4eefca00b8af1255fa368e8d6d307ffcf173be6150c420fa1b5",
+        "status": "changed",
+        "acceptedHash": "b5d6c07c33638961770dbf9d0df19c4c2ad94770ac983892467081a3971b7539",
+        "changed": true,
+        "requiresReview": true,
+        "excerpt": "Both the Trader Career Path® and Gauntlet Mini™ require traders to adhere to a strict set of rules. Any deviation results in an evaluation failure, requiring a reset to continue. The core rules are: Do not reach or dip below the daily loss limit. Do not exceed the maximum position size (progression ladder) — this is a hard fail rule. This is a legacy rule that only applies to evaluations, LiveSim and Live accounts purchased before Nov 2, 2026. Evaluations, LiveSims and Live accounts following su",
+        "note": "Controllo disponibilità/testo. Nessuna conferma numerica automatica."
+      },
+      "apex-costs-apex-browser": {
+        "url": "https://apextraderfunding.com/?picker_balance=50k&picker_fee=standard&picker_type=trail-intraday",
+        "scope": "50K Intraday Standard advertised list, vendor not selected",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "requiresReview": false,
+        "retrievalStatus": "failed",
+        "status": "error",
+        "error": "HTTP 403"
+      },
+      "apex-facts-fundedActivation": {
+        "url": "https://apextraderfunding.com/help-center/uncategorized/no-activation-fee-evaluations/",
+        "scope": "Intraday Evaluation 50K · costi/funded documentati",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "requiresReview": false,
+        "retrievalStatus": "failed",
+        "status": "error",
+        "error": "HTTP 403"
+      },
+      "apex-facts-fundedDeadline": {
+        "url": "https://apextraderfunding.com/help-center/billing/pa-activation-process-deadline-explained/",
+        "scope": "Intraday Evaluation 50K · costi/funded documentati",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "requiresReview": false,
+        "retrievalStatus": "failed",
+        "status": "error",
+        "error": "HTTP 403"
+      },
+      "apex-facts-fundedPayout": {
+        "url": "https://apextraderfunding.com/help-center/intraday-trailing-drawdown-accounts/intraday-trailing-drawdown-payouts/",
+        "scope": "Intraday Evaluation 50K · costi/funded documentati",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "requiresReview": false,
+        "retrievalStatus": "failed",
+        "status": "error",
+        "error": "HTTP 403"
+      },
+      "tradeify-costs-tradeifyPrice": {
+        "url": "https://help.tradeify.co/en/articles/14369021-tradeify-pricing-reference",
+        "scope": "SELECT 50K base40 list price, no coupon",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "requiresReview": false,
+        "retrievalStatus": "failed",
+        "status": "error",
+        "error": "HTTP 403"
+      },
+      "tradeify-facts-fundedFlex": {
+        "url": "https://help.tradeify.co/en/articles/12853966-select-flex-and-select-daily-payout-policies",
+        "scope": "Select Evaluation 50K · costi/funded documentati",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "requiresReview": false,
+        "retrievalStatus": "failed",
+        "status": "error",
+        "error": "HTTP 403"
+      },
+      "mff-costs-mff-browser": {
+        "url": "https://myfundedfutures.com/",
+        "scope": "Rapid EOD 50K advertised list; customer/DLL checkout pending",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "retrievalStatus": "ok",
+        "hash": "d80b9c20a8e3f655347808e4b5926b3011535fe010f376312c1539089f7d9093",
+        "status": "changed",
+        "acceptedHash": "7d4a78b95772bfc32bc64cc80b9365957f7639c93bc3ca312acca5106ec3606a",
+        "changed": true,
+        "requiresReview": true,
+        "excerpt": "Signature 5K Anytime payouts, static MLL One-time payment $62.50 Based on current promotions $125 Start Now Evaluation Stage Profit Target $500 Max Loss Limit $250 · Static Daily Loss Limit None Consistency None Max Size 5 micros View Funded Rules Signature 5K Anytime payouts, static MLL One-time payment $62.50 Based on current promotions $125 Start Now Sim Funded Stage Payouts Anytime · $100 min Profit Split 80% Daily Loss Limit None Consistency None Payout Buffer None View Evaluation Rules",
+        "note": "Controllo disponibilità/testo. Nessuna conferma numerica automatica."
+      },
+      "mff-costs-mffFunded": {
+        "url": "https://help.myfundedfutures.com/en/articles/18337038-rapid-eod-with-dll-a-detailed-look",
+        "scope": "Rapid EOD both DLL variants",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "retrievalStatus": "ok",
+        "hash": "34ca0cddbc8270a7003a76ed046af3043f117358c1c9fba0974ef5429b9de872",
+        "status": "reachable",
+        "acceptedHash": "34ca0cddbc8270a7003a76ed046af3043f117358c1c9fba0974ef5429b9de872",
+        "changed": false,
+        "requiresReview": false,
+        "excerpt": "Rapid EOD with DLL – A Comprehensive Look MyFundedFutures has adopted a streamlined approach to evaluations. Traders can now follow a standardized evaluation process on their path to simulated funding and live account trading. The evaluation rules remain consistent, regardless of the account type you choose. Rapid EOD is now available in two versions: the Default (No DLL) version and the Add-on (DLL) version. It is the same plan with the same rules, except that the DLL version adds a Daily Loss ",
+        "note": "Controllo disponibilità/testo. Nessuna conferma numerica automatica."
+      },
+      "earn2trade-costs-earnFees": {
+        "url": "https://help.earn2trade.com/en/articles/2280137-what-is-the-fee-structure-on-the-live-or-livesim-accounts",
+        "scope": "Non-professional LiveSim; deferred from first withdrawal, not upfront",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "retrievalStatus": "ok",
+        "hash": "6500af90bfbfb79476cd37cb0494d7488424f5292fccb64286a4bb33c450d841",
+        "status": "changed",
+        "acceptedHash": "6c0e4eaaad72e02ac30bd4f6d096ba68518177927ed5898bb7a36566801025e2",
+        "changed": true,
+        "requiresReview": true,
+        "excerpt": "While data fees are covered during the evaluation for non-professional traders, funded trading accounts incur specific costs: LiveSim® Accounts : Non-professionals pay a one-time activation fee of $139 (covering all four CME exchanges). This fee is not an out-of-pocket expense — it is deducted only from the trader's first profitable withdrawal. If a trader does not make a withdrawal, they will not be expected to pay this fee. Professionals pay $140 per month per exchange. Live Accounts : Data fe",
+        "note": "Controllo disponibilità/testo. Nessuna conferma numerica automatica."
+      },
+      "earn2trade-facts-reset": {
+        "url": "https://help.earn2trade.com/en/articles/11183609-reset-pricing-for-earn2trade-accounts",
+        "scope": "Gauntlet Mini GAU50 50K · costi/funded documentati",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "retrievalStatus": "ok",
+        "hash": "465ec73dd5074bf54ab1962cfa3ba4ad56ee2f43fda21305a01a63c88783a753",
+        "status": "changed",
+        "acceptedHash": "fcb73cd86e297659f451b96fb29eea15ae4550fd2f1674b94754a48ba140c035",
+        "changed": true,
+        "requiresReview": true,
+        "excerpt": "Effective May 1, 2025, Earn2Trade is launching a new reset pricing structure designed to provide greater flexibility and fairness across all account sizes. What’s New? The new model eliminates the previous flat $100 rate to better align reset prices with subscription costs. The goal is to ensure that it’s always more affordable to reset an existing account than to purchase a new one. How Does It Work? Depending on the account size, reset prices are now either dynamic or fixed: Dynamic Pricing ($",
+        "note": "Controllo disponibilità/testo. Nessuna conferma numerica automatica."
+      },
+      "lucid-facts-price": {
+        "url": "https://lucidtrading.com/",
+        "scope": "LucidFlex Evaluation 50K · costi/funded documentati",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "requiresReview": false,
+        "retrievalStatus": "failed",
+        "status": "error",
+        "error": "Pagina vuota o protetta"
+      },
+      "lucid-facts-fundedPayout": {
+        "url": "https://support.lucidtrading.com/en/articles/12945796-lucidflex-payouts",
+        "scope": "LucidFlex Evaluation 50K · costi/funded documentati",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "retrievalStatus": "ok",
+        "hash": "6763c46919b87f99bd5f53b05483e264e56d52df40e52b72e878a31eac96f81b",
+        "status": "reachable",
+        "acceptedHash": "6763c46919b87f99bd5f53b05483e264e56d52df40e52b72e878a31eac96f81b",
+        "changed": false,
+        "requiresReview": false,
+        "excerpt": "LucidFlex uses the simplest payout system in the futures prop firm industry. General Requirements To be eligible for a payout from a LucidFlex account: You must not violate any Trading Rules , Terms & Conditions, or the LucidFlex Account Agreement. Payout requests are final once submitted, they cannot be edited or canceled. Profit Split Structure All LucidFlex funded account payouts are split 90% to the trader and 10% to Lucid Trading. Payout Eligibility Criteria There are two requirements must ",
+        "note": "Controllo disponibilità/testo. Nessuna conferma numerica automatica."
+      },
+      "iqcapital-flex": {
+        "url": "https://www.iqcapital.io/",
+        "scope": "Flex Futures 50K · evaluation · DLL 1300 USD; opzione Off separata",
+        "checkedAt": "2026-12-02T10:09:21.465Z",
+        "retrievalStatus": "ok",
+        "hash": "1153f4c230ac47d8cc54cc4a7e1808c592bdee145f0da870b7a2e2f2c72a1356",
+        "status": "changed",
+        "acceptedHash": "03cfee061924d85db474f50ffd4636b81ddd152fda0e6bedcda366b09ef23c88",
+        "changed": true,
+        "requiresReview": true,
+        "excerpt": "25K Challenge $475 $95 one-time fee −80% Profit Target $1,500 Max Drawdown $1,000 Drawdown Mode EOD Trailing Daily Loss Limit $650 Off +$30 Consistency None Monthly fee None Activation fee None Max Accounts 5 Funded reset fee None After You Pass After You Pass Start with 25K Start with 25K",
+        "note": "Controllo disponibilità/testo. Nessuna conferma numerica automatica."
+      }
+    },
+    "changes": [
+      {
+        "plan": "bulenox",
+        "source": "bulenox-rules",
+        "at": "2026-10-23T14:42:31.349Z",
+        "fields": [
+          {
+            "field": "drawdown",
+            "from": 2250,
+            "to": 2000
+          }
+        ]
+      }
+    ]
+  }
+}
