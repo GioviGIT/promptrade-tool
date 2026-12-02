@@ -1,1 +1,3 @@
 .spark-steps{display:flex;flex-wrap:wrap;gap:12px;padding:0;list-style:none}.spark-steps li{padding:10px 16px;border:1px solid #c7d9e5;border-radius:8px}.spark-steps [aria-current=step]{background:#123d58;color:white;font-weight:700}.spark-step{padding:20px;margin:18px 0;border:1px solid #d6e1e8;border-radius:12px}.spark-step.is-current{border:3px solid #1672b9;background:#eef7ff}.spark-step.is-current h3{color:#124f7b}.spark-sources{margin:28px 0;padding:20px;background:#f6f8fa;border-radius:12px}.spark-locked{color:#506677}.spark-sources table{font-size:16px}.spark-sources button{margin:12px}
+
+#spark-proposal tfoot th,#spark-proposal tfoot td{background:#e8f2f7;border-top:2px solid #769aac;font-size:1.1rem;padding:1rem;}

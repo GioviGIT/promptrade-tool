@@ -11780,6 +11780,95 @@
       ],
       "signals": [],
       "entityType": "plan"
+    },
+    {
+      "id": "aqua-official-standard-50k",
+      "company": "Aqua Futures",
+      "companyKey": "aqua",
+      "plan": "Standard 50K",
+      "size": 50000,
+      "observations": [
+        {
+          "field": "price",
+          "value": 121.34,
+          "company": "Aqua Futures",
+          "plan": "Standard 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://aquafunded.com/futures",
+          "sourceName": "Funded Futures Accounts | Futures Prop Firm | AquaFunded",
+          "sourceType": "official",
+          "method": "derived-official-campaign",
+          "consultedAt": "2026-12-02T17:30:37.282Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "{\"market\":\"futures\",\"plan\":\"One Step Standard\",\"amount\":50000,\"originalPrice\":186.67,\"currentPrice\":121.34,\"coupon\":\"CYBER\",\"discountPercent\":35,\"calculation\":\"list price × (1 − discount/100)\"} | 35 % off every account Use code CYBER",
+          "association": "matched",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown"
+          },
+          "checks": [
+            "Prezzo calcolato dal listino Futures e dallo sconto pubblico; confermare applicazione e riuso del codice su tutti i conti"
+          ],
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "listPrice",
+          "value": 186.67,
+          "company": "Aqua Futures",
+          "plan": "Standard 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://aquafunded.com/futures",
+          "sourceName": "Funded Futures Accounts | Futures Prop Firm | AquaFunded",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T17:30:37.282Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "{\"market\":\"futures\",\"plan\":\"One Step Standard\",\"amount\":50000,\"originalPrice\":186.67,\"currentPrice\":121.34,\"coupon\":\"CYBER\",\"discountPercent\":35,\"calculation\":\"list price × (1 − discount/100)\"} | 35 % off every account Use code CYBER",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "coupon",
+          "value": "CYBER",
+          "company": "Aqua Futures",
+          "plan": "Standard 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://aquafunded.com/futures",
+          "sourceName": "Funded Futures Accounts | Futures Prop Firm | AquaFunded",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T17:30:37.282Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "{\"market\":\"futures\",\"plan\":\"One Step Standard\",\"amount\":50000,\"originalPrice\":186.67,\"currentPrice\":121.34,\"coupon\":\"CYBER\",\"discountPercent\":35,\"calculation\":\"list price × (1 − discount/100)\"} | 35 % off every account Use code CYBER",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        }
+      ],
+      "signals": [],
+      "entityType": "plan"
     }
   ],
   "sources": [
@@ -13930,6 +14019,15 @@
       "status": "read",
       "method": "http",
       "readAt": "2026-12-02T16:01:59.807Z"
+    },
+    {
+      "url": "https://aquafunded.com/futures",
+      "title": "Funded Futures Accounts | Futures Prop Firm | AquaFunded",
+      "description": "Funded Futures Accounts | Futures Prop Firm | AquaFunded Skip to content Cyber Monday 35 % off every account Use code CYBER FUTURES Markets Rewards More Help Log In Get Funded Pick a market CFD CFDs Forex, indices, metals and energies FUT Futures CME index, metal and energy contracts PRP Perps New Tokenized assets across global markets Competitions Browse and join competitions for free in your dashboard 1 Alex M. +18.4% 2 Sara K. +15.1% 3 You +12.7% Log in to join CFDs Futures App Trade and track your rewards on mobile Welcome back $108,420 +4.2% today Request reward ✓ Reward paid $2,450 · 12 min Download on the App Store Get it on Google Play Company About Affiliate Contact Markets CFDs Futures Perps New Explore Rewards Company About Affiliate Contact Help Log In Get Funded Competitions Browse and join competitions for free in your dashboard Log in to join CFDs Futures App Trade and track your rewards on mobile Download on the App Store Get it on Google Play 4.6/5 Google Futures Prop Firm Trade simulated capital Earn real cash rewards Funding up to $400,000 with up to 100% profit split, paid in minutes. No activation fee Daily rewards Get Funded $10M+ Paid to traders 300k+ Traders worldwide Featured 35 % off Cyber Monday On every account. CYBER Copy code Why AquaFunded, in short Reward guarantee 24h or we add $1,000 to your reward All major trading platforms DeepCharts NinjaTrader Tradovate 24/7 support Online 42s average response time Choose your Futures account Flex No DLL Option No Funded Consistency Instant No Eval No Consistency Rule Bolt Pass in One Trade No Eval Consistency Daily Daily Rewards No Funded Consistency Buy 3 days Funded 5 days First reward Account size $25K $60 One-time fee Bundle & save 2 accounts −10% Accounts: 1 Evaluation rules Profit target $1,500 Daily loss limit $600 On Off Max drawdown $1,000 Drawdown type EOD trailing Consistency rule 40% 50% Max position size 2 contracts View funded rules Get Funded Account size Popular size $50K $89 O",
+      "sourceType": "official",
+      "status": "read",
+      "method": "http",
+      "readAt": "2026-12-02T17:30:37.282Z"
     }
   ],
   "attempts": [
