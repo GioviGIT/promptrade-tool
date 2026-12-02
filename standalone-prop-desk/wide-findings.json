@@ -9841,10 +9841,10 @@
           "sourceName": "Pricing & Plans | IQ Capital",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T14:45:19.942Z",
+          "consultedAt": "2026-12-02T15:41:11.441Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
-          "evidence": "50K · $135 · Profit Target: $3,000 · Max Drawdown: $2,000 · Profit Split: 90%",
+          "evidence": "Core – Futures / 50K · $135 · Profit Target: $3,000 · Max Drawdown: $2,000 · Profit Split: 90%",
           "association": "matched",
           "status": "pending",
           "conditions": {
@@ -9859,7 +9859,8 @@
         }
       ],
       "signals": [],
-      "entityType": "plan"
+      "entityType": "plan",
+      "targetVariant": false
     },
     {
       "id": "wide-8f3175bd0d8048d6",
@@ -9882,10 +9883,10 @@
           "sourceName": "Pricing & Plans | IQ Capital",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T14:45:19.942Z",
+          "consultedAt": "2026-12-02T15:41:11.441Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
-          "evidence": "50K · $135 · Profit Target: $3,000 · Max Drawdown: $2,000 · Profit Split: 80%",
+          "evidence": "Rapid – Futures / 50K · $135 · Profit Target: $3,000 · Max Drawdown: $2,000 · Profit Split: 80%",
           "association": "matched",
           "status": "pending",
           "conditions": {
@@ -9900,7 +9901,8 @@
         }
       ],
       "signals": [],
-      "entityType": "plan"
+      "entityType": "plan",
+      "targetVariant": false
     },
     {
       "id": "wide-fcdbaf8b206a5f1b",
@@ -9923,10 +9925,10 @@
           "sourceName": "Pricing & Plans | IQ Capital",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T14:45:19.942Z",
+          "consultedAt": "2026-12-02T15:41:11.441Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
-          "evidence": "50K · $139 · Profit Target: $3,000 · Max Drawdown: $2,000 · Profit Split: 90%",
+          "evidence": "Flex – Futures / 50K · $139 · Profit Target: $3,000 · Max Drawdown: $2,000 · Profit Split: 90%",
           "association": "matched",
           "status": "pending",
           "conditions": {
@@ -9941,7 +9943,8 @@
         }
       ],
       "signals": [],
-      "entityType": "plan"
+      "entityType": "plan",
+      "targetVariant": true
     }
   ],
   "sources": [

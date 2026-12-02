@@ -1,6 +1,15 @@
 const {test}=require('node:test'),a=require('node:assert/strict'),Q=require('./field-quality.js'),F=require('./wide-facts.cjs'),O=require('./opportunities.js'),M=require('./selection.js'),P=require('./preliminary.js'),C=require('./catalog-agent.cjs'),seed=require('./seed-v02.json');
 const fresh=()=>{const s=structuredClone(seed);s.accounts=[];s.activePlayer='ONE';s.criteria.maxFundedDays=6;s.criteria.fundedDaysRevision=20261103;return s;};
 const at=new Date().toISOString();
+test('New IQ Capital plans can fill a weekly shortfall without requiring a configured firm',()=>{
+ const s=fresh();s.firms=[];s.activePlayer='MIKI';s.accounts=[{id:'elsewhere',player:'MIKI',firmKey:'other',phase:'funded'}];
+ const doc={url:'https://www.iqcapital.io/pricing',sourceType:'official',readAt:at,html:'<h3>Flex – Futures</h3><ul><li>50K · $139 · Profit Target: $3,000 · Max Drawdown: $2,000</li></ul>'};
+ const plans=F.plansFrom(doc,{id:'iqcapital',companyKey:'iqcapital',name:'IQ Capital',plan:'Flex Futures 50K'});s.wideResearch={plans:[...plans,{...structuredClone(plans[0]),id:'variant',platform:'Tradovate'}]};
+ let result=O.build(s,M,P),row=result.rows.find(x=>x.qty);a.equal(row.plan,'Flex Futures 50K');a.equal(row.companyKey,'iqcapital');a.equal(row.qty,5);a.equal(row.lot.total,695);a.equal(row.confirmedQty,0);a.equal(result.rows.filter(x=>x.qty).length,1);a.equal(result.selected,5);
+ s.purchaseStatus={MIKI:{iqcapital:{enabled:false,reason:'Bannato'}}};a.equal(O.build(s,M,P).selected,0);s.activePlayer='GIOVI';a.equal(O.build(s,M,P).selected,5);
+ s.purchaseStatus.GIOVI={iqcapital:{enabled:true,maxNew:2}};a.equal(O.build(s,M,P).selected,2);
+ s.purchaseStatus={};s.wideResearch.plans.forEach(p=>p.observations.forEach(o=>o.consultedAt='2020-01-01'));a.equal(O.build(s,M,P).selected,0);
+});
 test('A fresh applicable coupon table beats stale list pricing and proposes five Lucid for an existing Player',()=>{
  const s=fresh(),f=s.firms.find(f=>f.id==='lucid');s.firms=[f];s.criteria.maxPrice=140;s.accounts=[{id:'L1',player:s.activePlayer,firmKey:'lucid',phase:'funded'}];f.offer={...offer(140.4,''),verifiedAt:'2026-11-10T12:00:00Z'};
  const doc={url:'https://reviews.example/lucid-trading-promo',title:'Lucid Trading promo code',sourceType:'secondary',readAt:at,html:'<table><tr><th>Plan</th><th>Size</th><th>List price</th><th>With VAULT</th></tr><tr><td>LucidPro</td><td>25K</td><td>$116</td><td>$81.20</td></tr><tr><td>LucidPro</td><td>50K</td><td>$180</td><td>$126</td></tr><tr><td>LucidFlex</td><td>50K</td><td>$180</td><td>$100</td></tr></table>'};
