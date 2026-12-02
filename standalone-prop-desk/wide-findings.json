@@ -2423,6 +2423,209 @@
           "quality": {
             "ok": true
           }
+        },
+        {
+          "field": "price",
+          "value": 89,
+          "company": "Blue Guardian Futures",
+          "plan": "Reserve 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": "tradovate",
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.061Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "{\"market\":\"futures\",\"plan\":\"reserve\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"tradovate\",\"currentPrice\":89,\"originalPrice\":118.67}",
+          "association": "matched",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown"
+          },
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "listPrice",
+          "value": 118.67,
+          "company": "Blue Guardian Futures",
+          "plan": "Reserve 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": "tradovate",
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.061Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "{\"market\":\"futures\",\"plan\":\"reserve\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"tradovate\",\"currentPrice\":89,\"originalPrice\":118.67}",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "bundle",
+          "value": {
+            "size": 5,
+            "discountsByQuantity": {
+              "1": 25,
+              "2": 30,
+              "3": 35,
+              "4": 40
+            },
+            "fifthDiscount": 50,
+            "fourDiscount": 40,
+            "base": "list"
+          },
+          "company": "Blue Guardian Futures",
+          "plan": "Reserve 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426642-futures-bundle-discounts",
+          "sourceName": "Futures bundle discounts | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T15:59:36.212Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-15T16:36:41.000Z",
+          "evidence": "Futures Reserve: Accounts in your order: Discount on every account | 1: 25% off | 2: 30% off | 3: 35% off | 4: 40% off | 5: 40% off, plus the 5th account free Reserve: the 5th account is 50% off instead of free | Reserve: the 5th account is",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "drawdown",
+          "value": "EOD",
+          "company": "Blue Guardian Futures",
+          "plan": "Reserve 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426756-reserve-account-rules",
+          "sourceName": "Reserve account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T15:59:36.080Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:06:14.000Z",
+          "evidence": "Reserve Futures uses an end-of-day trailing drawdown",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          },
+          "checks": [
+            "Fonte generale del piano: ricontrollare che valga per l’opzione selezionata"
+          ]
+        },
+        {
+          "field": "evaluationConsistency",
+          "value": 50,
+          "company": "Blue Guardian Futures",
+          "plan": "Reserve 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426756-reserve-account-rules",
+          "sourceName": "Reserve account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T15:59:36.080Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:06:14.000Z",
+          "evidence": "Reserve Futures: best day can't make up more than 50% of your total profit",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          },
+          "checks": [
+            "Fonte generale del piano: ricontrollare che valga per l’opzione selezionata"
+          ]
+        },
+        {
+          "field": "fundedDays",
+          "value": 5,
+          "company": "Blue Guardian Futures",
+          "plan": "Reserve 50K",
+          "size": 50000,
+          "phase": "funded",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426756-reserve-account-rules",
+          "sourceName": "Reserve account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T15:59:36.080Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:06:14.000Z",
+          "evidence": "Reserve Futures payout: at least 5 winning days",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          },
+          "checks": [
+            "Fonte generale del piano: ricontrollare che valga per l’opzione selezionata"
+          ]
+        },
+        {
+          "field": "shortTradeQuota",
+          "value": {
+            "maxShortProfitPct": 50,
+            "thresholdSeconds": 10,
+            "strictLess": true
+          },
+          "company": "Blue Guardian Futures",
+          "plan": "Reserve 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426756-reserve-account-rules",
+          "sourceName": "Reserve account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T15:59:36.080Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:06:14.000Z",
+          "evidence": "Reserve Futures microscalping: less than 50% of your profit may come from trades held under 10 seconds",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          },
+          "checks": [
+            "Fonte generale del piano: ricontrollare che valga per l’opzione selezionata"
+          ]
         }
       ],
       "signals": []
@@ -2549,6 +2752,209 @@
           "quality": {
             "ok": true
           }
+        },
+        {
+          "field": "price",
+          "value": 89,
+          "company": "Blue Guardian Futures",
+          "plan": "Reserve 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": "deepcharts",
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.061Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "{\"market\":\"futures\",\"plan\":\"reserve\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"deepcharts\",\"currentPrice\":89,\"originalPrice\":118.67}",
+          "association": "matched",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown"
+          },
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "listPrice",
+          "value": 118.67,
+          "company": "Blue Guardian Futures",
+          "plan": "Reserve 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": "deepcharts",
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.061Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "{\"market\":\"futures\",\"plan\":\"reserve\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"deepcharts\",\"currentPrice\":89,\"originalPrice\":118.67}",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "bundle",
+          "value": {
+            "size": 5,
+            "discountsByQuantity": {
+              "1": 25,
+              "2": 30,
+              "3": 35,
+              "4": 40
+            },
+            "fifthDiscount": 50,
+            "fourDiscount": 40,
+            "base": "list"
+          },
+          "company": "Blue Guardian Futures",
+          "plan": "Reserve 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426642-futures-bundle-discounts",
+          "sourceName": "Futures bundle discounts | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T15:59:36.212Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-15T16:36:41.000Z",
+          "evidence": "Futures Reserve: Accounts in your order: Discount on every account | 1: 25% off | 2: 30% off | 3: 35% off | 4: 40% off | 5: 40% off, plus the 5th account free Reserve: the 5th account is 50% off instead of free | Reserve: the 5th account is",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "drawdown",
+          "value": "EOD",
+          "company": "Blue Guardian Futures",
+          "plan": "Reserve 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426756-reserve-account-rules",
+          "sourceName": "Reserve account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T15:59:36.080Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:06:14.000Z",
+          "evidence": "Reserve Futures uses an end-of-day trailing drawdown",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          },
+          "checks": [
+            "Fonte generale del piano: ricontrollare che valga per l’opzione selezionata"
+          ]
+        },
+        {
+          "field": "evaluationConsistency",
+          "value": 50,
+          "company": "Blue Guardian Futures",
+          "plan": "Reserve 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426756-reserve-account-rules",
+          "sourceName": "Reserve account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T15:59:36.080Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:06:14.000Z",
+          "evidence": "Reserve Futures: best day can't make up more than 50% of your total profit",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          },
+          "checks": [
+            "Fonte generale del piano: ricontrollare che valga per l’opzione selezionata"
+          ]
+        },
+        {
+          "field": "fundedDays",
+          "value": 5,
+          "company": "Blue Guardian Futures",
+          "plan": "Reserve 50K",
+          "size": 50000,
+          "phase": "funded",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426756-reserve-account-rules",
+          "sourceName": "Reserve account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T15:59:36.080Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:06:14.000Z",
+          "evidence": "Reserve Futures payout: at least 5 winning days",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          },
+          "checks": [
+            "Fonte generale del piano: ricontrollare che valga per l’opzione selezionata"
+          ]
+        },
+        {
+          "field": "shortTradeQuota",
+          "value": {
+            "maxShortProfitPct": 50,
+            "thresholdSeconds": 10,
+            "strictLess": true
+          },
+          "company": "Blue Guardian Futures",
+          "plan": "Reserve 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426756-reserve-account-rules",
+          "sourceName": "Reserve account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T15:59:36.080Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:06:14.000Z",
+          "evidence": "Reserve Futures microscalping: less than 50% of your profit may come from trades held under 10 seconds",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          },
+          "checks": [
+            "Fonte generale del piano: ricontrollare che valga per l’opzione selezionata"
+          ]
         }
       ],
       "signals": []
@@ -2828,6 +3234,57 @@
           "checks": [
             "Confermare listino, modello e cumulabilità; non sommare il coupon singolo"
           ]
+        },
+        {
+          "field": "price",
+          "value": 349,
+          "company": "Blue Guardian Futures",
+          "plan": "Direct 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": "tradovate",
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.061Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "{\"market\":\"futures\",\"plan\":\"direct\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"tradovate\",\"currentPrice\":349,\"originalPrice\":465.33}",
+          "association": "matched",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown"
+          },
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "listPrice",
+          "value": 465.33,
+          "company": "Blue Guardian Futures",
+          "plan": "Direct 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": "tradovate",
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.061Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "{\"market\":\"futures\",\"plan\":\"direct\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"tradovate\",\"currentPrice\":349,\"originalPrice\":465.33}",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
         }
       ],
       "signals": []
@@ -2921,6 +3378,57 @@
           "checks": [
             "Confermare listino, modello e cumulabilità; non sommare il coupon singolo"
           ]
+        },
+        {
+          "field": "price",
+          "value": 349,
+          "company": "Blue Guardian Futures",
+          "plan": "Direct 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": "deepcharts",
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.061Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "{\"market\":\"futures\",\"plan\":\"direct\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"deepcharts\",\"currentPrice\":349,\"originalPrice\":465.33}",
+          "association": "matched",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown"
+          },
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "listPrice",
+          "value": 465.33,
+          "company": "Blue Guardian Futures",
+          "plan": "Direct 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": "deepcharts",
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.061Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "{\"market\":\"futures\",\"plan\":\"direct\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"deepcharts\",\"currentPrice\":349,\"originalPrice\":465.33}",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
         }
       ],
       "signals": []
@@ -5521,6 +6029,158 @@
           "quality": {
             "ok": true
           }
+        },
+        {
+          "field": "bundle",
+          "value": {
+            "size": 5,
+            "discountsByQuantity": {
+              "1": 25,
+              "2": 30,
+              "3": 35,
+              "4": 40
+            },
+            "fifthDiscount": 50,
+            "fourDiscount": 40,
+            "base": "list"
+          },
+          "company": "Blue Guardian Futures",
+          "plan": "Reserve 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426642-futures-bundle-discounts",
+          "sourceName": "Futures bundle discounts | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T15:59:36.212Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-15T16:36:41.000Z",
+          "evidence": "Futures Reserve: Accounts in your order: Discount on every account | 1: 25% off | 2: 30% off | 3: 35% off | 4: 40% off | 5: 40% off, plus the 5th account free Reserve: the 5th account is 50% off instead of free | Reserve: the 5th account is",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "drawdown",
+          "value": "EOD",
+          "company": "Blue Guardian Futures",
+          "plan": "Reserve 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426756-reserve-account-rules",
+          "sourceName": "Reserve account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T15:59:36.080Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:06:14.000Z",
+          "evidence": "Reserve Futures uses an end-of-day trailing drawdown",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          },
+          "checks": [
+            "Fonte generale del piano: ricontrollare che valga per l’opzione selezionata"
+          ]
+        },
+        {
+          "field": "evaluationConsistency",
+          "value": 50,
+          "company": "Blue Guardian Futures",
+          "plan": "Reserve 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426756-reserve-account-rules",
+          "sourceName": "Reserve account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T15:59:36.080Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:06:14.000Z",
+          "evidence": "Reserve Futures: best day can't make up more than 50% of your total profit",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          },
+          "checks": [
+            "Fonte generale del piano: ricontrollare che valga per l’opzione selezionata"
+          ]
+        },
+        {
+          "field": "fundedDays",
+          "value": 5,
+          "company": "Blue Guardian Futures",
+          "plan": "Reserve 50K",
+          "size": 50000,
+          "phase": "funded",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426756-reserve-account-rules",
+          "sourceName": "Reserve account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T15:59:36.080Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:06:14.000Z",
+          "evidence": "Reserve Futures payout: at least 5 winning days",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          },
+          "checks": [
+            "Fonte generale del piano: ricontrollare che valga per l’opzione selezionata"
+          ]
+        },
+        {
+          "field": "shortTradeQuota",
+          "value": {
+            "maxShortProfitPct": 50,
+            "thresholdSeconds": 10,
+            "strictLess": true
+          },
+          "company": "Blue Guardian Futures",
+          "plan": "Reserve 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426756-reserve-account-rules",
+          "sourceName": "Reserve account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T15:59:36.080Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:06:14.000Z",
+          "evidence": "Reserve Futures microscalping: less than 50% of your profit may come from trades held under 10 seconds",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          },
+          "checks": [
+            "Fonte generale del piano: ricontrollare che valga per l’opzione selezionata"
+          ]
         }
       ],
       "signals": []
@@ -9069,6 +9729,209 @@
           "quality": {
             "ok": true
           }
+        },
+        {
+          "field": "price",
+          "value": 149,
+          "company": "Blue Guardian Futures",
+          "plan": "Elite 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": "tradovate",
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.061Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "{\"market\":\"futures\",\"plan\":\"elite\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"tradovate\",\"currentPrice\":149,\"originalPrice\":198.67}",
+          "association": "matched",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown"
+          },
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "listPrice",
+          "value": 198.67,
+          "company": "Blue Guardian Futures",
+          "plan": "Elite 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": "tradovate",
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.061Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "{\"market\":\"futures\",\"plan\":\"elite\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"tradovate\",\"currentPrice\":149,\"originalPrice\":198.67}",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "bundle",
+          "value": {
+            "size": 5,
+            "discountsByQuantity": {
+              "1": 25,
+              "2": 30,
+              "3": 35,
+              "4": 40
+            },
+            "fifthDiscount": 100,
+            "fourDiscount": 40,
+            "base": "list"
+          },
+          "company": "Blue Guardian Futures",
+          "plan": "Elite 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426642-futures-bundle-discounts",
+          "sourceName": "Futures bundle discounts | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T15:59:36.212Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-15T16:36:41.000Z",
+          "evidence": "Futures Elite: Accounts in your order: Discount on every account | 1: 25% off | 2: 30% off | 3: 35% off | 4: 40% off | 5: 40% off, plus the 5th account free Reserve: the 5th account is 50% off instead of free",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "drawdown",
+          "value": "EOD",
+          "company": "Blue Guardian Futures",
+          "plan": "Elite 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426760-elite-account-rules",
+          "sourceName": "Elite account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T15:59:35.908Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:05:30.000Z",
+          "evidence": "Elite Futures uses an end-of-day trailing drawdown",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          },
+          "checks": [
+            "Fonte generale del piano: ricontrollare che valga per l’opzione selezionata"
+          ]
+        },
+        {
+          "field": "days",
+          "value": 1,
+          "company": "Blue Guardian Futures",
+          "plan": "Elite 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426760-elite-account-rules",
+          "sourceName": "Elite account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T15:59:35.908Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:05:30.000Z",
+          "evidence": "Elite Futures: pass in as little as one trading day",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          },
+          "checks": [
+            "Fonte generale del piano: ricontrollare che valga per l’opzione selezionata"
+          ]
+        },
+        {
+          "field": "fundedDays",
+          "value": 3,
+          "company": "Blue Guardian Futures",
+          "plan": "Elite 50K",
+          "size": 50000,
+          "phase": "funded",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426760-elite-account-rules",
+          "sourceName": "Elite account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T15:59:35.908Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:05:30.000Z",
+          "evidence": "Elite Futures payout: 3 days after your first trade",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          },
+          "checks": [
+            "Fonte generale del piano: ricontrollare che valga per l’opzione selezionata"
+          ]
+        },
+        {
+          "field": "shortTradeQuota",
+          "value": {
+            "maxShortProfitPct": 50,
+            "thresholdSeconds": 10,
+            "strictLess": true
+          },
+          "company": "Blue Guardian Futures",
+          "plan": "Elite 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426760-elite-account-rules",
+          "sourceName": "Elite account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T15:59:35.908Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:05:30.000Z",
+          "evidence": "Elite Futures microscalping: less than 50% of your profit may come from trades held under 10 seconds",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          },
+          "checks": [
+            "Fonte generale del piano: ricontrollare che valga per l’opzione selezionata"
+          ]
         }
       ],
       "signals": [],
@@ -9160,6 +10023,209 @@
           "quality": {
             "ok": true
           }
+        },
+        {
+          "field": "price",
+          "value": 149,
+          "company": "Blue Guardian Futures",
+          "plan": "Elite 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": "deepcharts",
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.061Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "{\"market\":\"futures\",\"plan\":\"elite\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"deepcharts\",\"currentPrice\":149,\"originalPrice\":198.67}",
+          "association": "matched",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown"
+          },
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "listPrice",
+          "value": 198.67,
+          "company": "Blue Guardian Futures",
+          "plan": "Elite 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": "deepcharts",
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.061Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "{\"market\":\"futures\",\"plan\":\"elite\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"deepcharts\",\"currentPrice\":149,\"originalPrice\":198.67}",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "bundle",
+          "value": {
+            "size": 5,
+            "discountsByQuantity": {
+              "1": 25,
+              "2": 30,
+              "3": 35,
+              "4": 40
+            },
+            "fifthDiscount": 100,
+            "fourDiscount": 40,
+            "base": "list"
+          },
+          "company": "Blue Guardian Futures",
+          "plan": "Elite 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426642-futures-bundle-discounts",
+          "sourceName": "Futures bundle discounts | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T15:59:36.212Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-15T16:36:41.000Z",
+          "evidence": "Futures Elite: Accounts in your order: Discount on every account | 1: 25% off | 2: 30% off | 3: 35% off | 4: 40% off | 5: 40% off, plus the 5th account free Reserve: the 5th account is 50% off instead of free",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "drawdown",
+          "value": "EOD",
+          "company": "Blue Guardian Futures",
+          "plan": "Elite 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426760-elite-account-rules",
+          "sourceName": "Elite account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T15:59:35.908Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:05:30.000Z",
+          "evidence": "Elite Futures uses an end-of-day trailing drawdown",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          },
+          "checks": [
+            "Fonte generale del piano: ricontrollare che valga per l’opzione selezionata"
+          ]
+        },
+        {
+          "field": "days",
+          "value": 1,
+          "company": "Blue Guardian Futures",
+          "plan": "Elite 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426760-elite-account-rules",
+          "sourceName": "Elite account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T15:59:35.908Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:05:30.000Z",
+          "evidence": "Elite Futures: pass in as little as one trading day",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          },
+          "checks": [
+            "Fonte generale del piano: ricontrollare che valga per l’opzione selezionata"
+          ]
+        },
+        {
+          "field": "fundedDays",
+          "value": 3,
+          "company": "Blue Guardian Futures",
+          "plan": "Elite 50K",
+          "size": 50000,
+          "phase": "funded",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426760-elite-account-rules",
+          "sourceName": "Elite account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T15:59:35.908Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:05:30.000Z",
+          "evidence": "Elite Futures payout: 3 days after your first trade",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          },
+          "checks": [
+            "Fonte generale del piano: ricontrollare che valga per l’opzione selezionata"
+          ]
+        },
+        {
+          "field": "shortTradeQuota",
+          "value": {
+            "maxShortProfitPct": 50,
+            "thresholdSeconds": 10,
+            "strictLess": true
+          },
+          "company": "Blue Guardian Futures",
+          "plan": "Elite 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426760-elite-account-rules",
+          "sourceName": "Elite account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T15:59:35.908Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:05:30.000Z",
+          "evidence": "Elite Futures microscalping: less than 50% of your profit may come from trades held under 10 seconds",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          },
+          "checks": [
+            "Fonte generale del piano: ricontrollare che valga per l’opzione selezionata"
+          ]
         }
       ],
       "signals": [],
@@ -9945,6 +11011,775 @@
       "signals": [],
       "entityType": "plan",
       "targetVariant": true
+    },
+    {
+      "id": "wide-430ac3606859c446",
+      "company": "Blue Guardian Futures",
+      "companyKey": "blueguardian",
+      "plan": "Instant Reserve 50K",
+      "size": 50000,
+      "addons": [],
+      "option": "activation-unspecified",
+      "observations": [
+        {
+          "field": "consistency",
+          "value": "none",
+          "company": "Blue Guardian Futures",
+          "plan": "Instant Reserve 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.061Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "No consistency rule",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        }
+      ],
+      "signals": [],
+      "entityType": "plan"
+    },
+    {
+      "id": "wide-09da0e531dadcf87",
+      "company": "Blue Guardian Futures",
+      "companyKey": "blueguardian",
+      "plan": "Zero 50K",
+      "size": 50000,
+      "platform": "tradovate",
+      "option": "platform-tradovate",
+      "observations": [
+        {
+          "field": "price",
+          "value": 119,
+          "company": "Blue Guardian Futures",
+          "plan": "Zero 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": "tradovate",
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.061Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "{\"market\":\"futures\",\"plan\":\"zero\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"tradovate\",\"currentPrice\":119,\"originalPrice\":158.67}",
+          "association": "matched",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown"
+          },
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "listPrice",
+          "value": 158.67,
+          "company": "Blue Guardian Futures",
+          "plan": "Zero 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": "tradovate",
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.061Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "{\"market\":\"futures\",\"plan\":\"zero\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"tradovate\",\"currentPrice\":119,\"originalPrice\":158.67}",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "fundedDrawdown",
+          "value": "INTRADAY",
+          "company": "Blue Guardian Futures",
+          "plan": "Zero 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18446026-zero-account-rules",
+          "sourceName": "Zero account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.623Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:04:41.000Z",
+          "evidence": "Funded Zero accounts always use an intraday trailing drawdown",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          },
+          "checks": [
+            "Fonte generale del piano: ricontrollare che valga per l’opzione selezionata"
+          ]
+        },
+        {
+          "field": "shortTradeQuota",
+          "value": {
+            "maxShortProfitPct": 50,
+            "thresholdSeconds": 10,
+            "strictLess": true
+          },
+          "company": "Blue Guardian Futures",
+          "plan": "Zero 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18446026-zero-account-rules",
+          "sourceName": "Zero account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.623Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:04:41.000Z",
+          "evidence": "Zero Futures microscalping: less than 50% of your profit may come from trades held under 10 seconds",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          },
+          "checks": [
+            "Fonte generale del piano: ricontrollare che valga per l’opzione selezionata"
+          ]
+        }
+      ],
+      "signals": [],
+      "entityType": "plan"
+    },
+    {
+      "id": "wide-a88c8ae30901ed3f",
+      "company": "Blue Guardian Futures",
+      "companyKey": "blueguardian",
+      "plan": "Zero 50K",
+      "size": 50000,
+      "platform": "deepcharts",
+      "option": "platform-deepcharts",
+      "observations": [
+        {
+          "field": "price",
+          "value": 119,
+          "company": "Blue Guardian Futures",
+          "plan": "Zero 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": "deepcharts",
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.061Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "{\"market\":\"futures\",\"plan\":\"zero\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"deepcharts\",\"currentPrice\":119,\"originalPrice\":158.67}",
+          "association": "matched",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown"
+          },
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "listPrice",
+          "value": 158.67,
+          "company": "Blue Guardian Futures",
+          "plan": "Zero 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": "deepcharts",
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.061Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "{\"market\":\"futures\",\"plan\":\"zero\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"deepcharts\",\"currentPrice\":119,\"originalPrice\":158.67}",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "fundedDrawdown",
+          "value": "INTRADAY",
+          "company": "Blue Guardian Futures",
+          "plan": "Zero 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18446026-zero-account-rules",
+          "sourceName": "Zero account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.623Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:04:41.000Z",
+          "evidence": "Funded Zero accounts always use an intraday trailing drawdown",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          },
+          "checks": [
+            "Fonte generale del piano: ricontrollare che valga per l’opzione selezionata"
+          ]
+        },
+        {
+          "field": "shortTradeQuota",
+          "value": {
+            "maxShortProfitPct": 50,
+            "thresholdSeconds": 10,
+            "strictLess": true
+          },
+          "company": "Blue Guardian Futures",
+          "plan": "Zero 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18446026-zero-account-rules",
+          "sourceName": "Zero account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.623Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:04:41.000Z",
+          "evidence": "Zero Futures microscalping: less than 50% of your profit may come from trades held under 10 seconds",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          },
+          "checks": [
+            "Fonte generale del piano: ricontrollare che valga per l’opzione selezionata"
+          ]
+        }
+      ],
+      "signals": [],
+      "entityType": "plan"
+    },
+    {
+      "id": "blueguardian-current-elite",
+      "company": "Blue Guardian Futures",
+      "companyKey": "blueguardian",
+      "plan": "Elite 50K",
+      "size": 50000,
+      "option": "activation-unspecified",
+      "observations": [
+        {
+          "field": "drawdown",
+          "value": "EOD",
+          "company": "Blue Guardian Futures",
+          "plan": "Elite 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426760-elite-account-rules",
+          "sourceName": "Elite account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.239Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:05:30.000Z",
+          "evidence": "Elite Futures uses an end-of-day trailing drawdown",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "activation",
+          "value": 0,
+          "company": "Blue Guardian Futures",
+          "plan": "Elite 50K",
+          "size": 50000,
+          "phase": "funded",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426760-elite-account-rules",
+          "sourceName": "Elite account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.239Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:05:30.000Z",
+          "evidence": "Elite Futures: No monthly or activation fees",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "days",
+          "value": 1,
+          "company": "Blue Guardian Futures",
+          "plan": "Elite 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426760-elite-account-rules",
+          "sourceName": "Elite account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.239Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:05:30.000Z",
+          "evidence": "Elite Futures: pass in as little as one trading day",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "fundedDays",
+          "value": 3,
+          "company": "Blue Guardian Futures",
+          "plan": "Elite 50K",
+          "size": 50000,
+          "phase": "funded",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426760-elite-account-rules",
+          "sourceName": "Elite account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.239Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:05:30.000Z",
+          "evidence": "Elite Futures payout: 3 days after your first trade",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "shortTradeQuota",
+          "value": {
+            "maxShortProfitPct": 50,
+            "thresholdSeconds": 10,
+            "strictLess": true
+          },
+          "company": "Blue Guardian Futures",
+          "plan": "Elite 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426760-elite-account-rules",
+          "sourceName": "Elite account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.239Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:05:30.000Z",
+          "evidence": "Elite Futures microscalping: less than 50% of your profit may come from trades held under 10 seconds",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "bundle",
+          "value": {
+            "size": 5,
+            "discountsByQuantity": {
+              "1": 25,
+              "2": 30,
+              "3": 35,
+              "4": 40
+            },
+            "fifthDiscount": 100,
+            "fourDiscount": 40,
+            "base": "list"
+          },
+          "company": "Blue Guardian Futures",
+          "plan": "Elite 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426642-futures-bundle-discounts",
+          "sourceName": "Futures bundle discounts | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.807Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-15T16:36:41.000Z",
+          "evidence": "Futures Elite: Accounts in your order: Discount on every account | 1: 25% off | 2: 30% off | 3: 35% off | 4: 40% off | 5: 40% off, plus the 5th account free Reserve: the 5th account is 50% off instead of free",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        }
+      ],
+      "signals": [],
+      "entityType": "plan"
+    },
+    {
+      "id": "blueguardian-current-reserve",
+      "company": "Blue Guardian Futures",
+      "companyKey": "blueguardian",
+      "plan": "Reserve 50K",
+      "size": 50000,
+      "option": "activation-unspecified",
+      "observations": [
+        {
+          "field": "drawdown",
+          "value": "EOD",
+          "company": "Blue Guardian Futures",
+          "plan": "Reserve 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426756-reserve-account-rules",
+          "sourceName": "Reserve account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.433Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:06:14.000Z",
+          "evidence": "Reserve Futures uses an end-of-day trailing drawdown",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "activation",
+          "value": 0,
+          "company": "Blue Guardian Futures",
+          "plan": "Reserve 50K",
+          "size": 50000,
+          "phase": "funded",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426756-reserve-account-rules",
+          "sourceName": "Reserve account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.433Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:06:14.000Z",
+          "evidence": "Reserve Futures: No monthly or activation fees",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "evaluationConsistency",
+          "value": 50,
+          "company": "Blue Guardian Futures",
+          "plan": "Reserve 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426756-reserve-account-rules",
+          "sourceName": "Reserve account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.433Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:06:14.000Z",
+          "evidence": "Reserve Futures: best day can't make up more than 50% of your total profit",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "fundedDays",
+          "value": 5,
+          "company": "Blue Guardian Futures",
+          "plan": "Reserve 50K",
+          "size": 50000,
+          "phase": "funded",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426756-reserve-account-rules",
+          "sourceName": "Reserve account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.433Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:06:14.000Z",
+          "evidence": "Reserve Futures payout: at least 5 winning days",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "shortTradeQuota",
+          "value": {
+            "maxShortProfitPct": 50,
+            "thresholdSeconds": 10,
+            "strictLess": true
+          },
+          "company": "Blue Guardian Futures",
+          "plan": "Reserve 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426756-reserve-account-rules",
+          "sourceName": "Reserve account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.433Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:06:14.000Z",
+          "evidence": "Reserve Futures microscalping: less than 50% of your profit may come from trades held under 10 seconds",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "bundle",
+          "value": {
+            "size": 5,
+            "discountsByQuantity": {
+              "1": 25,
+              "2": 30,
+              "3": 35,
+              "4": 40
+            },
+            "fifthDiscount": 50,
+            "fourDiscount": 40,
+            "base": "list"
+          },
+          "company": "Blue Guardian Futures",
+          "plan": "Reserve 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426642-futures-bundle-discounts",
+          "sourceName": "Futures bundle discounts | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.807Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-15T16:36:41.000Z",
+          "evidence": "Futures Reserve: Accounts in your order: Discount on every account | 1: 25% off | 2: 30% off | 3: 35% off | 4: 40% off | 5: 40% off, plus the 5th account free Reserve: the 5th account is 50% off instead of free | Reserve: the 5th account is",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "bundle",
+          "value": {
+            "size": 5,
+            "discountsByAccount": [
+              25,
+              30,
+              35,
+              40,
+              50
+            ],
+            "base": "list",
+            "total": null
+          },
+          "company": "Blue Guardian Futures",
+          "plan": "Reserve 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/fr/blogs/blue-guardian-futures-multi-account-discounts",
+          "sourceName": "Économisez jusqu’à 100 % : remises sur les comptes multiples Blue Guardian Futures",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-11-29T05:50:17.141Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Reserve: 1st Account 25% Off | 2nd Account 30% Off | 3rd Account 35% Off | 4th Account 40% Off | 5th Account 50% Off",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "checks": [
+            "Confermare listino, modello e cumulabilità; non sommare il coupon singolo"
+          ],
+          "quality": {
+            "ok": true
+          }
+        }
+      ],
+      "signals": [],
+      "entityType": "plan"
+    },
+    {
+      "id": "blueguardian-current-zero",
+      "company": "Blue Guardian Futures",
+      "companyKey": "blueguardian",
+      "plan": "Zero 50K",
+      "size": 50000,
+      "option": "activation-unspecified",
+      "observations": [
+        {
+          "field": "activation",
+          "value": 0,
+          "company": "Blue Guardian Futures",
+          "plan": "Zero 50K",
+          "size": 50000,
+          "phase": "funded",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18446026-zero-account-rules",
+          "sourceName": "Zero account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.623Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:04:41.000Z",
+          "evidence": "Zero Futures: No monthly or activation fees",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "fundedDrawdown",
+          "value": "INTRADAY",
+          "company": "Blue Guardian Futures",
+          "plan": "Zero 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18446026-zero-account-rules",
+          "sourceName": "Zero account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.623Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:04:41.000Z",
+          "evidence": "Funded Zero accounts always use an intraday trailing drawdown",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "shortTradeQuota",
+          "value": {
+            "maxShortProfitPct": 50,
+            "thresholdSeconds": 10,
+            "strictLess": true
+          },
+          "company": "Blue Guardian Futures",
+          "plan": "Zero 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18446026-zero-account-rules",
+          "sourceName": "Zero account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T16:01:59.623Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:04:41.000Z",
+          "evidence": "Zero Futures microscalping: less than 50% of your profit may come from trades held under 10 seconds",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        }
+      ],
+      "signals": [],
+      "entityType": "plan"
     }
   ],
   "sources": [
@@ -12050,6 +13885,51 @@
       "status": "read",
       "method": "http",
       "readAt": "2026-12-02T14:45:19.942Z"
+    },
+    {
+      "url": "https://blueguardian.com/home?market=futures",
+      "title": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+      "description": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts 25% OFF All accounts | CFDs & Futures Code: BG25 25% OFF All accounts | CFDs & Futures Code: BG25 How It Works Affiliates About FAQ 🇬🇧 Login Get Funded 4.9/5 on Google Empowering Traders Funding Success Funding Success One firm. Multiple markets. Endless opportunity. Get Funded How it Works Total Payouts $ 0 M+ Avg. Process Time 0 hour Active Traders 0 K+ Customer Support 0 /7 Live Powering trading across 170+ countries Choose your market your market Two markets. Same Commitment. CFD CFD Discover Futures Futures Discover Perps Perps Coming soon CFD Futures Perps Soon Discover Futures Most Popular Instant No waiting. Get funded instantly and get paid on demand. Start Challenge Up to 90% profit split No evaluation, ever On-demand payouts 1 Step One target. One step. The fastest way to a funded account. Start Challenge Up to 90% profit split Payouts in 7 days Lowest fee for a single-phase challenge 2 Step Two phases, your pace. Built for traders who want room to prove skills. Start Challenge Up to 90% profit split Payouts in 7 days Easier targets, more breathing room Elite Premium caps. Fast cadence. Start Challenge Payouts every 3 days, the fastest non-daily cadence in futures prop Caps scale with consistency, up to $4,500 per payout $25K size carries no Daily Loss Limit Reserve Most flexible option. With and without DLL. Start Challenge Choose No DLL or a lower-priced DLL option Flat payout caps: $1K / $2K / $2.5K / $3K No consistency in Funded Zero Zero payout caps. Paid every day Start Challenge Daily payouts No Dailly Loss Limit No payout cap No consistency rule on funded Direct Skip the eval. No shortcuts after. Start Challenge Instant funded, no evaluation, no demo Instant payout Consistency scales: 20% → 25% → 30% New at Blue Guardian Blue Guardian BG LABS · DROP 001 5th Anniversary Zero BG Labs · Drop 001 Instant Reserve 50K Skip evaluation. Start trading with a $50K simulated account. Pro",
+      "sourceType": "official",
+      "status": "read",
+      "method": "http",
+      "readAt": "2026-12-02T16:01:59.061Z"
+    },
+    {
+      "url": "https://blueguardian.com/faq/articles/18426760-elite-account-rules",
+      "title": "Elite account rules | Blue Guardian FAQ",
+      "description": "Elite account rules | Blue Guardian FAQ 25% OFF All accounts | CFDs & Futures Code: BG25 25% OFF All accounts | CFDs & Futures Code: BG25 How It Works Affiliates About FAQ 🇬🇧 Login Get Funded Browse topics Search the FAQ Getting started Account inactivity rule How Blue Guardian works Getting help and using your dashboard Verification & KYC KYC verification: what you need and when Who can sign up: age and restricted countries Account rules: ownership, devices and fair use Payouts How payouts work Billing & accounts Paying for your account: methods, card rules and refunds How many accounts can I have? Futures bundle discounts Trading rules Prohibited trading strategies What happens if I break a rule? Futures risk management rules Trading hours and the trading day CFD news trading rules Platforms & instruments Trading platforms CFD trading conditions: markets, commissions and leverage Futures contract limits and funded scaling Futures instruments, codes and costs CFD plans Instant Standard account rules Instant Starter account rules 1 Step Standard rules 2 Step Standard rules 1 Step Nano rules 2 Step Nano rules Buy Now Pay Later (BNPL) rules CFD Path to Live Futures plans Reserve account rules Elite account rules Express account rules Direct account rules Elite, Reserve & Direct Path to Live Zero account rules Zero Path to Live Instant Reserve account rules Affiliates & competitions Affiliate program Monthly trading competition Home › FAQ › Futures plans › Elite account rules Applies to: Futures Updated 29 Nov 2026 · 3 min read Elite account rules Short answer Elite is a one-phase Futures evaluation that you can pass in as little as one trading day. Hit the profit target within an end-of-day trailing drawdown. Your contract limit stays the same from evaluation to funded. Once funded, you can request a payout 3 days after your first trade, from profit above your buffer, with a 90% profit split. How the end-of-day trailing drawdown moves Replay End-of-day balance Loss ",
+      "sourceType": "official",
+      "status": "read",
+      "method": "http",
+      "readAt": "2026-12-02T16:01:59.239Z"
+    },
+    {
+      "url": "https://blueguardian.com/faq/articles/18426756-reserve-account-rules",
+      "title": "Reserve account rules | Blue Guardian FAQ",
+      "description": "Reserve account rules | Blue Guardian FAQ 25% OFF All accounts | CFDs & Futures Code: BG25 25% OFF All accounts | CFDs & Futures Code: BG25 How It Works Affiliates About FAQ 🇬🇧 Login Get Funded Browse topics Search the FAQ Getting started Account inactivity rule How Blue Guardian works Getting help and using your dashboard Verification & KYC KYC verification: what you need and when Who can sign up: age and restricted countries Account rules: ownership, devices and fair use Payouts How payouts work Billing & accounts Paying for your account: methods, card rules and refunds How many accounts can I have? Futures bundle discounts Trading rules Prohibited trading strategies What happens if I break a rule? Futures risk management rules Trading hours and the trading day CFD news trading rules Platforms & instruments Trading platforms CFD trading conditions: markets, commissions and leverage Futures contract limits and funded scaling Futures instruments, codes and costs CFD plans Instant Standard account rules Instant Starter account rules 1 Step Standard rules 2 Step Standard rules 1 Step Nano rules 2 Step Nano rules Buy Now Pay Later (BNPL) rules CFD Path to Live Futures plans Reserve account rules Elite account rules Express account rules Direct account rules Elite, Reserve & Direct Path to Live Zero account rules Zero Path to Live Instant Reserve account rules Affiliates & competitions Affiliate program Monthly trading competition Home › FAQ › Futures plans › Reserve account rules Applies to: Futures Updated 29 Nov 2026 · 3 min read Reserve account rules Short answer Reserve is a one-phase Futures evaluation. Hit a 6% profit target while meeting the consistency rule and staying within an end-of-day trailing drawdown. There's no daily loss limit unless you choose the optional one at checkout for a lower price. Once funded, you can request up to 50% of your profit after 5 winning days, with a 90% profit split. How the end-of-day trailing drawdown moves Replay End-of-day",
+      "sourceType": "official",
+      "status": "read",
+      "method": "http",
+      "readAt": "2026-12-02T16:01:59.433Z"
+    },
+    {
+      "url": "https://blueguardian.com/faq/articles/18446026-zero-account-rules",
+      "title": "Zero account rules | Blue Guardian FAQ",
+      "description": "Zero account rules | Blue Guardian FAQ 25% OFF All accounts | CFDs & Futures Code: BG25 25% OFF All accounts | CFDs & Futures Code: BG25 How It Works Affiliates About FAQ 🇬🇧 Login Get Funded Browse topics Search the FAQ Getting started Account inactivity rule How Blue Guardian works Getting help and using your dashboard Verification & KYC KYC verification: what you need and when Who can sign up: age and restricted countries Account rules: ownership, devices and fair use Payouts How payouts work Billing & accounts Paying for your account: methods, card rules and refunds How many accounts can I have? Futures bundle discounts Trading rules Prohibited trading strategies What happens if I break a rule? Futures risk management rules Trading hours and the trading day CFD news trading rules Platforms & instruments Trading platforms CFD trading conditions: markets, commissions and leverage Futures contract limits and funded scaling Futures instruments, codes and costs CFD plans Instant Standard account rules Instant Starter account rules 1 Step Standard rules 2 Step Standard rules 1 Step Nano rules 2 Step Nano rules Buy Now Pay Later (BNPL) rules CFD Path to Live Futures plans Reserve account rules Elite account rules Express account rules Direct account rules Elite, Reserve & Direct Path to Live Zero account rules Zero Path to Live Instant Reserve account rules Affiliates & competitions Affiliate program Monthly trading competition Home › FAQ › Futures plans › Zero account rules Applies to: Futures Updated 29 Nov 2026 · 6 min read Zero account rules Short answer Zero is a one-phase Futures evaluation built around daily payouts with no payout cap. Hit a 6% profit target while meeting your chosen consistency rule and staying within the drawdown. You build your account at checkout: end-of-day or intraday drawdown for the evaluation, with or without a daily loss limit, and 30%, 40% or 50% consistency. Once funded, you can withdraw profit above your buffer every day, with a 90",
+      "sourceType": "official",
+      "status": "read",
+      "method": "http",
+      "readAt": "2026-12-02T16:01:59.623Z"
+    },
+    {
+      "url": "https://blueguardian.com/faq/articles/18426642-futures-bundle-discounts",
+      "title": "Futures bundle discounts | Blue Guardian FAQ",
+      "description": "Futures bundle discounts | Blue Guardian FAQ 25% OFF All accounts | CFDs & Futures Code: BG25 25% OFF All accounts | CFDs & Futures Code: BG25 How It Works Affiliates About FAQ 🇬🇧 Login Get Funded Browse topics Search the FAQ Getting started Account inactivity rule How Blue Guardian works Getting help and using your dashboard Verification & KYC KYC verification: what you need and when Who can sign up: age and restricted countries Account rules: ownership, devices and fair use Payouts How payouts work Billing & accounts Paying for your account: methods, card rules and refunds How many accounts can I have? Futures bundle discounts Trading rules Prohibited trading strategies What happens if I break a rule? Futures risk management rules Trading hours and the trading day CFD news trading rules Platforms & instruments Trading platforms CFD trading conditions: markets, commissions and leverage Futures contract limits and funded scaling Futures instruments, codes and costs CFD plans Instant Standard account rules Instant Starter account rules 1 Step Standard rules 2 Step Standard rules 1 Step Nano rules 2 Step Nano rules Buy Now Pay Later (BNPL) rules CFD Path to Live Futures plans Reserve account rules Elite account rules Express account rules Direct account rules Elite, Reserve & Direct Path to Live Zero account rules Zero Path to Live Instant Reserve account rules Affiliates & competitions Affiliate program Monthly trading competition Home › FAQ › Billing & accounts › Futures bundle discounts Applies to: Futures Updated 15 Nov 2026 · 1 min read Futures bundle discounts Short answer Buy several Futures accounts in one order and every account in the order gets a bigger discount. The discount is applied automatically at checkout. Zero has its own bundle: buy 5 Zero accounts in one order and get 5% off the total. Discount tiers Accounts in your order Discount on every account 1 25% off 2 30% off 3 35% off 4 40% off 5 40% off, plus the 5th account free Reserve: the 5th acco",
+      "sourceType": "official",
+      "status": "read",
+      "method": "http",
+      "readAt": "2026-12-02T16:01:59.807Z"
     }
   ],
   "attempts": [

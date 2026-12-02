@@ -1,5 +1,5 @@
 (function(root){'use strict';
-const known={iqcapital:['iqcapital.io'],apex:['apextraderfunding.com'],lucid:['lucidtrading.com'],mff:['myfundedfutures.com'],tradeify:['tradeify.co']};
+const known={blueguardian:['blueguardian.com'],iqcapital:['iqcapital.io'],apex:['apextraderfunding.com'],lucid:['lucidtrading.com'],mff:['myfundedfutures.com'],tradeify:['tradeify.co']};
 const norm=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'');
 function host(url){try{return new URL(url).hostname.toLowerCase();}catch{return '';}}
 const inside=(h,d)=>h===d||h.endsWith('.'+d);
