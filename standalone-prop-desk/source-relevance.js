@@ -1,5 +1,5 @@
 (function(root){'use strict';
-const known={blueguardian:['blueguardian.com'],iqcapital:['iqcapital.io'],apex:['apextraderfunding.com'],lucid:['lucidtrading.com'],mff:['myfundedfutures.com'],tradeify:['tradeify.co']};
+const known={bulenox:['bulenox.com'],fff:['fundedfuturesfamily.com','fundedfamilyone.com'],futureselite:['futureselite.com'],alpha:['alpha-futures.com'],e8:['e8futures.com','e8markets.com'],halcyon:['halcyontraderfunding.com'],blueguardian:['blueguardian.com'],iqcapital:['iqcapital.io'],apex:['apextraderfunding.com'],lucid:['lucidtrading.com'],mff:['myfundedfutures.com'],tradeify:['tradeify.co']};
 const norm=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'');
 function host(url){try{return new URL(url).hostname.toLowerCase();}catch{return '';}}
 const inside=(h,d)=>h===d||h.endsWith('.'+d);
@@ -9,7 +9,7 @@ function tradableURL(url){try{const u=new URL(url);return u.protocol==='https:'&
 const sector=s=>/futures|prop[\s_-]*(?:firm|trad)|funded[\s_-]*(?:trading|trader|account|futures)|evaluation|drawdown|payout|profit[\s_-]*target/i.test(String(s));
 function relevant(result,f,official=[]){const url=result.url||result.source;if(!tradableURL(url))return false;const h=host(url);if([...domains(f),...official.map(host)].some(d=>inside(h,d)))return true;
  const text=[url,result.title,result.sourceName,result.description].join(' '),n=norm(text),k=key(f);
- const names={iqcapital:['iqcapital'],apex:['apextraderfunding'],lucid:['lucidtrading','lucidpro','lucidflex','luciddaily'],mff:['myfundedfutures','mffu'],tradeify:['tradeify']}[k];
+ const names={bulenox:['bulenox'],futureselite:['futureselite'],iqcapital:['iqcapital'],apex:['apextraderfunding'],lucid:['lucidtrading','lucidpro','lucidflex','luciddaily'],mff:['myfundedfutures','mffu'],tradeify:['tradeify']}[k];
  const words=String(f.name||f.company||f.companyKey||'').toLowerCase().split(/\W+/).filter(x=>x.length>2&&!['futures','trading','funding','trader','markets'].includes(x));
  const context=[result.title,result.sourceName,result.description,new URL(url).pathname].join(' ');
  return (names?names.some(x=>n.includes(x)):words.length>0&&words.every(x=>n.includes(norm(x))))&&(sector(context)||!!names&&/promo[ -]?code|discount[ -]?code|coupon/i.test(context));
