@@ -1,6 +1,13 @@
 const {test}=require('node:test'),a=require('node:assert/strict'),Q=require('./field-quality.js'),F=require('./wide-facts.cjs'),O=require('./opportunities.js'),M=require('./selection.js'),P=require('./preliminary.js'),C=require('./catalog-agent.cjs'),seed=require('./seed-v02.json');
 const fresh=()=>{const s=structuredClone(seed);s.accounts=[];s.activePlayer='ONE';s.criteria.maxFundedDays=6;s.criteria.fundedDaysRevision=20261103;return s;};
 const at=new Date().toISOString();
+test('A fresh applicable coupon table beats stale list pricing and proposes five Lucid for an existing Player',()=>{
+ const s=fresh(),f=s.firms.find(f=>f.id==='lucid');s.firms=[f];s.criteria.maxPrice=140;s.accounts=[{id:'L1',player:s.activePlayer,firmKey:'lucid',phase:'funded'}];f.offer={...offer(140.4,''),verifiedAt:'2026-11-10T12:00:00Z'};
+ const doc={url:'https://reviews.example/lucid-trading-promo',title:'Lucid Trading promo code',sourceType:'secondary',readAt:at,html:'<table><tr><th>Plan</th><th>Size</th><th>List price</th><th>With VAULT</th></tr><tr><td>LucidPro</td><td>25K</td><td>$116</td><td>$81.20</td></tr><tr><td>LucidPro</td><td>50K</td><td>$180</td><td>$126</td></tr><tr><td>LucidFlex</td><td>50K</td><td>$180</td><td>$100</td></tr></table>'};
+ const plans=F.plansFrom(doc,f);s.wideResearch={plans};let r=O.build(s,M,P).rows.find(x=>x.f);
+ a.equal(r.quote.price,126);a.equal(r.quote.coupon,'VAULT');a.equal(r.quote.sourceType,'secondary');a.equal(r.qty,5);a.equal(r.lot.total,630);a.equal(r.confirmedQty,0);a.ok(!r.candidates.some(q=>q.price===81.2||q.price===100));
+ const p=plans.find(p=>p.plan==='LucidPro 50K');p.observations.push({...p.observations.find(o=>o.field==='price'),value:80,evidence:'LucidPro 50K evaluation price $80 first purchase only',conditions:{customer:'initial'}});r=O.build(s,M,P).rows.find(x=>x.f);a.equal(r.quote.price,126);
+});
 test('Lucid inventory allows five but the actual evaluation price still has to meet the saved budget',()=>{
  const s=fresh(),f=s.firms.find(f=>f.id==='lucid');s.firms=[f];f.offer=null;
  s.accounts=[{id:'L1',player:s.activePlayer,firmKey:'lucid',phase:'funded'}];

@@ -2,7 +2,7 @@
 const fs=require('node:fs/promises'),path=require('node:path'),C=require('./catalog-agent.cjs'),S=require('./secondary-research.cjs'),F=require('./wide-facts.cjs'),crypto=require('node:crypto');
 const Relevance=require('./source-relevance.js');
 const FILE=path.join(__dirname,'wide-findings.json');
-const PROMOTIONS={blueguardian:[{url:'https://blueguardian.com/fr/blogs/blue-guardian-futures-multi-account-discounts',sourceType:'official'}],lucid:[{url:'https://damnpropfirms.com/trading-guides/lucid-trading-promo-vault-explained-permanent-access-to-discounts/',sourceType:'secondary'}]};
+const PROMOTIONS={blueguardian:[{url:'https://blueguardian.com/fr/blogs/blue-guardian-futures-multi-account-discounts',sourceType:'official'}],lucid:[{url:'https://propdesknews.com/firms/lucid-trading/promo-code/',sourceType:'secondary'},{url:'https://damnpropfirms.com/trading-guides/lucid-trading-promo-vault-explained-permanent-access-to-discounts/',sourceType:'secondary'}]};
 const DIRECTORIES=['https://tradedeskhq.io/prop-firms/no-activation-fee/','https://www.pickmyfuturesprop.com/best/no-activation-fee-prop-firms'];
 let job={running:false,stage:'',completed:0,total:0,error:null};
 const hash=s=>crypto.createHash('sha256').update(s).digest('hex').slice(0,16);

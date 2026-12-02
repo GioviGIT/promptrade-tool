@@ -9463,6 +9463,362 @@
       ],
       "signals": [],
       "entityType": "plan"
+    },
+    {
+      "id": "wide-84d28e489e42f881",
+      "company": "Lucid Trading",
+      "companyKey": "lucid",
+      "plan": "LucidPro 50K",
+      "size": 50000,
+      "observations": [
+        {
+          "field": "price",
+          "value": 126,
+          "company": "Lucid Trading",
+          "plan": "LucidPro 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://propdesknews.com/firms/lucid-trading/promo-code/",
+          "sourceName": "Lucid Trading Discount Code (Dec 2026): VAULT, 30% Off",
+          "sourceType": "secondary",
+          "method": "http",
+          "consultedAt": "2026-12-02T14:30:37.850Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Plan | Size | List price | With VAULT | How we checked / LucidPro | 50K | $180 | $126 | On Lucid Trading&#x27;s page, Nov 30",
+          "association": "matched",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown"
+          },
+          "checks": [
+            "Verificare opzioni DLL, payout e ripetibilità del coupon per il lotto"
+          ],
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "listPrice",
+          "value": 180,
+          "company": "Lucid Trading",
+          "plan": "LucidPro 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://propdesknews.com/firms/lucid-trading/promo-code/",
+          "sourceName": "Lucid Trading Discount Code (Dec 2026): VAULT, 30% Off",
+          "sourceType": "secondary",
+          "method": "http",
+          "consultedAt": "2026-12-02T14:30:37.850Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Plan | Size | List price | With VAULT | How we checked / LucidPro | 50K | $180 | $126 | On Lucid Trading&#x27;s page, Nov 30",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "coupon",
+          "value": "VAULT",
+          "company": "Lucid Trading",
+          "plan": "LucidPro 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://propdesknews.com/firms/lucid-trading/promo-code/",
+          "sourceName": "Lucid Trading Discount Code (Dec 2026): VAULT, 30% Off",
+          "sourceType": "secondary",
+          "method": "http",
+          "consultedAt": "2026-12-02T14:30:37.850Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Plan | Size | List price | With VAULT | How we checked / LucidPro | 50K | $180 | $126 | On Lucid Trading&#x27;s page, Nov 30",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        }
+      ],
+      "signals": [],
+      "entityType": "plan"
+    },
+    {
+      "id": "wide-eab14cd3bb0e1d24",
+      "company": "Lucid Trading",
+      "companyKey": "lucid",
+      "plan": "LucidFlex 50K",
+      "size": 50000,
+      "observations": [
+        {
+          "field": "price",
+          "value": 88.2,
+          "company": "Lucid Trading",
+          "plan": "LucidFlex 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://propdesknews.com/firms/lucid-trading/promo-code/",
+          "sourceName": "Lucid Trading Discount Code (Dec 2026): VAULT, 30% Off",
+          "sourceType": "secondary",
+          "method": "http",
+          "consultedAt": "2026-12-02T14:30:37.850Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Plan | Size | List price | With VAULT | How we checked / LucidFlex | 50K | $126 | $88.20 | On Lucid Trading&#x27;s page, Nov 27",
+          "association": "matched",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown"
+          },
+          "checks": [
+            "Verificare opzioni DLL, payout e ripetibilità del coupon per il lotto"
+          ],
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "listPrice",
+          "value": 126,
+          "company": "Lucid Trading",
+          "plan": "LucidFlex 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://propdesknews.com/firms/lucid-trading/promo-code/",
+          "sourceName": "Lucid Trading Discount Code (Dec 2026): VAULT, 30% Off",
+          "sourceType": "secondary",
+          "method": "http",
+          "consultedAt": "2026-12-02T14:30:37.850Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Plan | Size | List price | With VAULT | How we checked / LucidFlex | 50K | $126 | $88.20 | On Lucid Trading&#x27;s page, Nov 27",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "coupon",
+          "value": "VAULT",
+          "company": "Lucid Trading",
+          "plan": "LucidFlex 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://propdesknews.com/firms/lucid-trading/promo-code/",
+          "sourceName": "Lucid Trading Discount Code (Dec 2026): VAULT, 30% Off",
+          "sourceType": "secondary",
+          "method": "http",
+          "consultedAt": "2026-12-02T14:30:37.850Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Plan | Size | List price | With VAULT | How we checked / LucidFlex | 50K | $126 | $88.20 | On Lucid Trading&#x27;s page, Nov 27",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        }
+      ],
+      "signals": [],
+      "entityType": "plan"
+    },
+    {
+      "id": "wide-a38b9268109f13d3",
+      "company": "Lucid Trading",
+      "companyKey": "lucid",
+      "plan": "LucidDaily 50K",
+      "size": 50000,
+      "observations": [
+        {
+          "field": "price",
+          "value": 65.8,
+          "company": "Lucid Trading",
+          "plan": "LucidDaily 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://propdesknews.com/firms/lucid-trading/promo-code/",
+          "sourceName": "Lucid Trading Discount Code (Dec 2026): VAULT, 30% Off",
+          "sourceType": "secondary",
+          "method": "http",
+          "consultedAt": "2026-12-02T14:30:37.850Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Plan | Size | List price | With VAULT | How we checked / LucidDaily | 50K | $94 | $65.80 | Our math, Nov 23",
+          "association": "matched",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown"
+          },
+          "checks": [
+            "Verificare opzioni DLL, payout e ripetibilità del coupon per il lotto"
+          ],
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "listPrice",
+          "value": 94,
+          "company": "Lucid Trading",
+          "plan": "LucidDaily 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://propdesknews.com/firms/lucid-trading/promo-code/",
+          "sourceName": "Lucid Trading Discount Code (Dec 2026): VAULT, 30% Off",
+          "sourceType": "secondary",
+          "method": "http",
+          "consultedAt": "2026-12-02T14:30:37.850Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Plan | Size | List price | With VAULT | How we checked / LucidDaily | 50K | $94 | $65.80 | Our math, Nov 23",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "coupon",
+          "value": "VAULT",
+          "company": "Lucid Trading",
+          "plan": "LucidDaily 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://propdesknews.com/firms/lucid-trading/promo-code/",
+          "sourceName": "Lucid Trading Discount Code (Dec 2026): VAULT, 30% Off",
+          "sourceType": "secondary",
+          "method": "http",
+          "consultedAt": "2026-12-02T14:30:37.850Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Plan | Size | List price | With VAULT | How we checked / LucidDaily | 50K | $94 | $65.80 | Our math, Nov 23",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        }
+      ],
+      "signals": [],
+      "entityType": "plan"
+    },
+    {
+      "id": "wide-eee75dc04e363a6a",
+      "company": "Lucid Trading",
+      "companyKey": "lucid",
+      "plan": "LucidDirect 50K",
+      "size": 50000,
+      "observations": [
+        {
+          "field": "price",
+          "value": 360.5,
+          "company": "Lucid Trading",
+          "plan": "LucidDirect 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://propdesknews.com/firms/lucid-trading/promo-code/",
+          "sourceName": "Lucid Trading Discount Code (Dec 2026): VAULT, 30% Off",
+          "sourceType": "secondary",
+          "method": "http",
+          "consultedAt": "2026-12-02T14:30:37.850Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Plan | Size | List price | With VAULT | How we checked / LucidDirect | 50K | $515 | $360.50 | On Lucid Trading&#x27;s page, Nov 27",
+          "association": "matched",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown"
+          },
+          "checks": [
+            "Verificare opzioni DLL, payout e ripetibilità del coupon per il lotto"
+          ],
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "listPrice",
+          "value": 515,
+          "company": "Lucid Trading",
+          "plan": "LucidDirect 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://propdesknews.com/firms/lucid-trading/promo-code/",
+          "sourceName": "Lucid Trading Discount Code (Dec 2026): VAULT, 30% Off",
+          "sourceType": "secondary",
+          "method": "http",
+          "consultedAt": "2026-12-02T14:30:37.850Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Plan | Size | List price | With VAULT | How we checked / LucidDirect | 50K | $515 | $360.50 | On Lucid Trading&#x27;s page, Nov 27",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "coupon",
+          "value": "VAULT",
+          "company": "Lucid Trading",
+          "plan": "LucidDirect 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://propdesknews.com/firms/lucid-trading/promo-code/",
+          "sourceName": "Lucid Trading Discount Code (Dec 2026): VAULT, 30% Off",
+          "sourceType": "secondary",
+          "method": "http",
+          "consultedAt": "2026-12-02T14:30:37.850Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Plan | Size | List price | With VAULT | How we checked / LucidDirect | 50K | $515 | $360.50 | On Lucid Trading&#x27;s page, Nov 27",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        }
+      ],
+      "signals": [],
+      "entityType": "plan"
     }
   ],
   "sources": [
@@ -11552,6 +11908,14 @@
       "status": "error",
       "error": "HTTP 202",
       "attemptedAt": "2026-12-02T12:32:24.664Z"
+    },
+    {
+      "url": "https://propdesknews.com/firms/lucid-trading/promo-code/",
+      "title": "Lucid Trading Discount Code (Dec 2026): VAULT, 30% Off",
+      "sourceType": "secondary",
+      "status": "read",
+      "method": "http",
+      "readAt": "2026-12-02T14:30:37.850Z"
     }
   ],
   "attempts": [
@@ -13354,5 +13718,6 @@
   "sourceValidation": {
     "removedSources": 130,
     "policy": "Identità della società e settore prop trading; domini ufficiali distinti dagli omonimi"
-  }
+  },
+  "lastTargetedReadAt": "2026-12-02T14:30:37.850Z"
 }
