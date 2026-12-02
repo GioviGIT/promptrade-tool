@@ -22,7 +22,7 @@ for f in seed['firms']:
 snapshot={'updatedAt':network.get('lastAttemptAt'),'network':{k:network[k] for k in ['offers','sources','lastAttemptAt','day','changes'] if k in network},'wide':{k:wide[k] for k in ['plans','sources','attempts','signals','checkedAt','lastSuccessAt','partial'] if k in wide}}
 if os.environ.get('GITHUB_REPOSITORY'):
  repo=os.environ['GITHUB_REPOSITORY'];snapshot['automation']={'enabled':True,'workflowUrl':'https://github.com/'+repo+'/actions/workflows/research.yml','description':'ogni giorno alle 05:21 UTC; anche avvio manuale su GitHub','lastRunUrl':'https://github.com/'+repo+'/actions/runs/'+os.environ.get('GITHUB_RUN_ID','')}
-model='\n'.join(read(n) for n in ['field-quality.js','desk-ux.js','opportunities.js','preliminary.js','evidence.js','selection.js','catalog-data.js','spark-accounting.js','spark-flow.js'])
+model='\n'.join(read(n) for n in ['field-quality.js','desk-ux.js','opportunities.js','preliminary.js','evidence.js','selection.js','catalog-data.js','spark-accounting.js','spark-flow.js','exclusions.js'])
 app=read('app-v02.js').replace('/*WORKSPACE_UI*/',read('workspace-ui.js')+'\n'+read('comparison-ui.js')+'\n'+read('site-reference.js')+'\n'+read('spark-ui.js'))
 # These helpers use the shared reference, never a private API on static Hosting.
 app=app.replace("let publicReference=DESK_PUBLIC_REFERENCE;",'let publicReference=DESK_PUBLIC_REFERENCE;').replace("if(location.protocol!=='file:')fetch('/api/site-reference'", "if(false)fetch('/api/site-reference'")
