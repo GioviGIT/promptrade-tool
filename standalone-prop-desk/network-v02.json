@@ -1,5 +1,5 @@
 {
-  "lastAttemptAt": "2026-12-03T07:39:02.451Z",
+  "lastAttemptAt": "2026-12-03T12:02:01.859Z",
   "day": "2026-12-03",
   "offers": {
     "lucid": {
@@ -11,7 +11,7 @@
       "remainingUses": null,
       "expiresAt": null,
       "note": "Prezzo o variante non estratti in modo univoco: confermare manualmente.",
-      "checkedAt": "2026-12-03T07:39:02.451Z"
+      "checkedAt": "2026-12-03T12:02:01.859Z"
     },
     "tradeify": {
       "status": "pending",
@@ -22,21 +22,21 @@
       "remainingUses": null,
       "expiresAt": null,
       "note": "La pagina mostra banner e date promozionali non congruenti: nessun prezzo Growth 50K viene applicato automaticamente.",
-      "checkedAt": "2026-12-03T07:39:02.451Z",
+      "checkedAt": "2026-12-03T12:02:01.859Z",
       "lastError": "HTTP 403"
     },
     "fundednext": {
       "status": "pending",
       "finalPrice": 134.99,
       "coupon": "RAPID",
-      "verifiedAt": "2026-12-03T08:29:18.622Z",
+      "verifiedAt": "2026-12-03T12:02:01.859Z",
       "source": "https://helpfutures.fundednext.com/en/articles/16295692-fundednext-futures-rapid-daily-rapid-pro-up-discount-offer",
       "remainingUses": null,
       "expiresAt": null,
       "note": "Rapid Pro 50K DLL, acquisti successivi; fonte pubblica letta, da confermare al checkout.",
       "listPrice": 299.99,
       "proof": "Rapid Pro 50K DLL recurring purchases: price $134.99; Coupon Code: RAPID",
-      "checkedAt": "2026-12-03T08:29:18.622Z"
+      "checkedAt": "2026-12-03T12:02:01.859Z"
     },
     "fff": {
       "status": "verified",
@@ -49,7 +49,7 @@
       "note": "Prime Standard 50K · primo addebito mensile. Calcolo prudenziale con 35% (fascia dopo i primi 5 usi); non assume disponibilità del 45%. Rinnovi e scadenza da confermare al checkout.",
       "listPrice": 179,
       "proof": "$50,000 | $179/mo · 4 minis/40 micros | $204/mo · 5 minis/50 micros · PRIME — 40% OFF EVALS & RESETS (5 uses, then 35%",
-      "checkedAt": "2026-12-03T07:39:02.451Z",
+      "checkedAt": "2026-12-03T12:02:01.859Z",
       "lastError": "Reindirizzamento a host diverso"
     },
     "alpha-zero": {
@@ -61,7 +61,7 @@
       "remainingUses": null,
       "expiresAt": null,
       "note": "Listino Zero 50K presente; coupon non associato con certezza a questo piano. Serve preventivo della variante.",
-      "checkedAt": "2026-12-03T07:39:02.451Z"
+      "checkedAt": "2026-12-03T12:02:01.859Z"
     },
     "mff-builder": {
       "status": "pending",
@@ -72,7 +72,7 @@
       "remainingUses": null,
       "expiresAt": null,
       "note": "Builder 50K individuato: 1 day, EOD, attivazione $0. Limite sim funded 1. Codice e sconto per acquisti successivi da confermare.",
-      "checkedAt": "2026-12-03T07:39:02.451Z"
+      "checkedAt": "2026-12-03T12:02:01.859Z"
     },
     "apex": {
       "finalPrice": null,
@@ -80,7 +80,7 @@
       "verifiedAt": null,
       "source": "https://apextraderfunding.com/help-center/uncategorized/no-activation-fee-evaluations/",
       "status": "pending",
-      "checkedAt": "2026-12-03T07:39:02.451Z",
+      "checkedAt": "2026-12-03T12:02:01.859Z",
       "lastError": "HTTP 403"
     },
     "bulenox": {
@@ -92,7 +92,7 @@
       "remainingUses": null,
       "expiresAt": null,
       "note": "Prezzo o variante non estratti in modo univoco: confermare manualmente.",
-      "checkedAt": "2026-12-03T07:39:02.451Z"
+      "checkedAt": "2026-12-03T12:02:01.859Z"
     },
     "aqua": {
       "status": "pending",
@@ -103,7 +103,7 @@
       "remainingUses": null,
       "expiresAt": null,
       "note": "Prezzo o variante non estratti in modo univoco: confermare manualmente.",
-      "checkedAt": "2026-12-03T07:39:02.451Z"
+      "checkedAt": "2026-12-03T12:02:01.859Z"
     },
     "futureselite": {
       "status": "pending",
@@ -114,7 +114,7 @@
       "remainingUses": null,
       "expiresAt": null,
       "note": "Prezzo o variante non estratti in modo univoco: confermare manualmente.",
-      "checkedAt": "2026-12-03T07:39:02.451Z"
+      "checkedAt": "2026-12-03T12:02:01.859Z"
     },
     "blueguardian": {
       "status": "pending",
@@ -125,7 +125,7 @@
       "remainingUses": null,
       "expiresAt": null,
       "note": "Prezzo o variante non estratti in modo univoco: confermare manualmente.",
-      "checkedAt": "2026-12-03T07:39:02.451Z",
+      "checkedAt": "2026-12-03T12:02:01.859Z",
       "lastError": "Reindirizzamento a host diverso"
     },
     "e8-signature": {
@@ -137,7 +137,7 @@
       "remainingUses": null,
       "expiresAt": null,
       "note": "Prezzo o variante non estratti in modo univoco: confermare manualmente.",
-      "checkedAt": "2026-12-03T07:39:02.451Z",
+      "checkedAt": "2026-12-03T12:02:01.859Z",
       "lastError": "HTTP 403"
     }
   },
@@ -148,8 +148,8 @@
         "https://alpha-futures.com/product/zero",
         "https://help.alpha-futures.com/en/articles/11771813-zero-account-overview"
       ],
-      "checkedAt": "2026-12-03T07:39:02.451Z",
-      "lastSuccessAt": "2026-12-03T07:39:02.451Z",
+      "checkedAt": "2026-12-03T12:02:01.859Z",
+      "lastSuccessAt": "2026-12-03T12:02:01.859Z",
       "signatureVersion": 2,
       "status": "ok",
       "hash": "87b1f2864c1b1464273256f374234ffbd117318b681bf00b5899d1d108c74a06",
@@ -162,7 +162,7 @@
         "https://apextraderfunding.com/help-center/uncategorized/no-activation-fee-evaluations/",
         "https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-evaluations/"
       ],
-      "checkedAt": "2026-12-03T07:39:02.451Z",
+      "checkedAt": "2026-12-03T12:02:01.859Z",
       "lastSuccessAt": null,
       "signatureVersion": null,
       "status": "error",
@@ -175,8 +175,8 @@
         "https://intercom.help/aquafutures-help-center/en/articles/16934774-standard-account-rules",
         "https://intercom.help/aquafutures-help-center/en/articles/16941660-payout-policy"
       ],
-      "checkedAt": "2026-12-03T07:39:02.451Z",
-      "lastSuccessAt": "2026-12-03T07:39:02.451Z",
+      "checkedAt": "2026-12-03T12:02:01.859Z",
+      "lastSuccessAt": "2026-12-03T12:02:01.859Z",
       "signatureVersion": 2,
       "status": "ok",
       "hash": "1b02d5f82fb1cff8a56ed6705284ec0aa16a2d330f223b198afba9c002a5e286",
@@ -189,7 +189,7 @@
         "https://helpfutures.blueguardian.com/en/articles/15654479-standard-account-rules",
         "https://helpfutures.blueguardian.com/en/articles/15654479-standard-account-rules"
       ],
-      "checkedAt": "2026-12-03T07:39:02.451Z",
+      "checkedAt": "2026-12-03T12:02:01.859Z",
       "lastSuccessAt": "2026-11-10T23:07:19.550Z",
       "signatureVersion": 2,
       "status": "error",
@@ -202,8 +202,8 @@
         "https://bulenox.com/",
         "https://bulenox.com/help-center/momentum"
       ],
-      "checkedAt": "2026-12-03T07:39:02.451Z",
-      "lastSuccessAt": "2026-12-03T07:39:02.451Z",
+      "checkedAt": "2026-12-03T12:02:01.859Z",
+      "lastSuccessAt": "2026-12-03T12:02:01.859Z",
       "signatureVersion": 2,
       "status": "ok",
       "hash": "e5c1591c92bca1d875d290e320e6a8c3733d03cdaf15918021c6fba2f7b66eb9",
@@ -216,7 +216,7 @@
         "https://helpfutures.e8markets.com/en/articles/11755943-e8-signature",
         "https://helpfutures.e8markets.com/en/articles/11755943-e8-signature"
       ],
-      "checkedAt": "2026-12-03T07:39:02.451Z",
+      "checkedAt": "2026-12-03T12:02:01.859Z",
       "lastSuccessAt": "2026-11-10T23:07:19.550Z",
       "signatureVersion": 2,
       "status": "error",
@@ -229,7 +229,7 @@
         "https://www.fundedfuturesfamily.com/",
         "https://www.fundedfuturesfamily.com/prime-plan/"
       ],
-      "checkedAt": "2026-12-03T07:39:02.451Z",
+      "checkedAt": "2026-12-03T12:02:01.859Z",
       "lastSuccessAt": "2026-11-10T23:07:19.550Z",
       "signatureVersion": 2,
       "status": "error",
@@ -242,11 +242,12 @@
         "https://helpfutures.fundednext.com/en/articles/16295692-fundednext-futures-rapid-daily-rapid-pro-up-discount-offer",
         "https://helpfutures.fundednext.com/en/articles/18568699-fundednext-futures-rapid-pro"
       ],
-      "checkedAt": "2026-12-03T08:29:18.622Z",
-      "lastSuccessAt": "2026-12-03T08:29:18.622Z",
+      "checkedAt": "2026-12-03T12:02:01.859Z",
+      "lastSuccessAt": "2026-12-03T12:02:01.859Z",
       "signatureVersion": 2,
       "status": "ok",
-      "hash": "de241838dd8c391c6aad80f25409d1df0bb7cc81a69ab4d6d4b9b0b31850ad7d",
+      "hash": "492c766e92ece23253a23e0e494aec6c1caaba47e84aff3be50533d9d62b731e",
+      "changed": true,
       "offerStatus": "pending"
     },
     {
@@ -255,8 +256,8 @@
         "https://faq.futureselite.com/en/articles/17584343-prime-rules-at-a-glance",
         "https://faq.futureselite.com/en/articles/17584395-prime-funded-stage-and-payouts"
       ],
-      "checkedAt": "2026-12-03T07:39:02.451Z",
-      "lastSuccessAt": "2026-12-03T07:39:02.451Z",
+      "checkedAt": "2026-12-03T12:02:01.859Z",
+      "lastSuccessAt": "2026-12-03T12:02:01.859Z",
       "signatureVersion": 2,
       "status": "ok",
       "hash": "a14e0940ded6ca302e75e74d58d8611e239839deb3a811a57d0aee54f7cc7cbc",
@@ -269,8 +270,8 @@
         "https://lucidtrading.com/?account=lucid-pro-50000",
         "https://support.lucidtrading.com/en/articles/12890029-lucidpro-evaluation-account"
       ],
-      "checkedAt": "2026-12-03T07:39:02.451Z",
-      "lastSuccessAt": "2026-12-03T07:39:02.451Z",
+      "checkedAt": "2026-12-03T12:02:01.859Z",
+      "lastSuccessAt": "2026-12-03T12:02:01.859Z",
       "signatureVersion": 2,
       "status": "ok",
       "hash": "c68de2ceaa815dadd70af49d6b20c8f66f22db6c3d83295dd701d74f116b89f1",
@@ -283,8 +284,8 @@
         "https://myfundedfutures.com/",
         "https://help.myfundedfutures.com/en/articles/14290805-builder-plan-50k-a-comprehensive-guide"
       ],
-      "checkedAt": "2026-12-03T07:39:02.451Z",
-      "lastSuccessAt": "2026-12-03T07:39:02.451Z",
+      "checkedAt": "2026-12-03T12:02:01.859Z",
+      "lastSuccessAt": "2026-12-03T12:02:01.859Z",
       "signatureVersion": 2,
       "status": "ok",
       "hash": "4d7123baf1a9f7fde15cf5cf0f23c3911e39e8dd8d78d20b98637093c25eada4",
@@ -297,7 +298,7 @@
         "https://tradeify.co/",
         "https://help.tradeify.co/en/articles/10495915-growth-evaluation-accounts"
       ],
-      "checkedAt": "2026-12-03T07:39:02.451Z",
+      "checkedAt": "2026-12-03T12:02:01.859Z",
       "lastSuccessAt": "2026-11-02T21:45:46.724Z",
       "signatureVersion": 2,
       "status": "error",
@@ -306,6 +307,11 @@
     }
   ],
   "changes": [
+    {
+      "id": "fundednext",
+      "at": "2026-12-03T12:02:01.859Z",
+      "text": "Fonte modificata: ricontrollare regole, variante e condizioni promozionali."
+    },
     {
       "id": "aqua",
       "at": "2026-12-02T12:18:11.442Z",
