@@ -1,11 +1,10 @@
 {
   "schemaVersion": 2,
   "runSummary": {
-    "read": 38,
-    "errors": 6,
-    "scope": "Ricerca mirata: prezzi, coupon, limiti e trade brevi; date delle singole evidenze distinte"
+    "read": 11,
+    "scope": "Ulteriore ricerca mirata sui prezzi mancanti; date delle singole evidenze distinte"
   },
-  "checkedAt": "2026-12-03T08:37:33.808Z",
+  "checkedAt": "2026-12-03T10:51:09.137Z",
   "targets": [
     {
       "id": "lucid",
@@ -2588,10 +2587,10 @@
           "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T16:01:59.061Z",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
-          "evidence": "{\"market\":\"futures\",\"plan\":\"reserve\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"tradovate\",\"currentPrice\":89,\"originalPrice\":118.67}",
+          "evidence": "{\"market\":\"futures\",\"plan\":\"reserve\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"tradovate\",\"currentPrice\":83.07,\"originalPrice\":118.67}",
           "association": "matched",
           "status": "pending",
           "quality": {
@@ -2749,6 +2748,33 @@
           "checks": [
             "Fonte generale del piano: ricontrollare che valga per l’opzione selezionata"
           ]
+        },
+        {
+          "field": "price",
+          "value": 83.07,
+          "company": "Blue Guardian Futures",
+          "plan": "Reserve 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": "tradovate",
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "{\"market\":\"futures\",\"plan\":\"reserve\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"tradovate\",\"currentPrice\":83.07,\"originalPrice\":118.67}",
+          "association": "matched",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown"
+          },
+          "quality": {
+            "ok": true
+          }
         }
       ],
       "signals": []
@@ -2917,10 +2943,10 @@
           "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T16:01:59.061Z",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
-          "evidence": "{\"market\":\"futures\",\"plan\":\"reserve\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"deepcharts\",\"currentPrice\":89,\"originalPrice\":118.67}",
+          "evidence": "{\"market\":\"futures\",\"plan\":\"reserve\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"deepcharts\",\"currentPrice\":83.07,\"originalPrice\":118.67}",
           "association": "matched",
           "status": "pending",
           "quality": {
@@ -3078,6 +3104,33 @@
           "checks": [
             "Fonte generale del piano: ricontrollare che valga per l’opzione selezionata"
           ]
+        },
+        {
+          "field": "price",
+          "value": 83.07,
+          "company": "Blue Guardian Futures",
+          "plan": "Reserve 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": "deepcharts",
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "{\"market\":\"futures\",\"plan\":\"reserve\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"deepcharts\",\"currentPrice\":83.07,\"originalPrice\":118.67}",
+          "association": "matched",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown"
+          },
+          "quality": {
+            "ok": true
+          }
         }
       ],
       "signals": []
@@ -3399,12 +3452,39 @@
           "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T16:01:59.061Z",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
-          "evidence": "{\"market\":\"futures\",\"plan\":\"direct\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"tradovate\",\"currentPrice\":349,\"originalPrice\":465.33}",
+          "evidence": "{\"market\":\"futures\",\"plan\":\"direct\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"tradovate\",\"currentPrice\":325.73,\"originalPrice\":465.33}",
           "association": "matched",
           "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "price",
+          "value": 325.73,
+          "company": "Blue Guardian Futures",
+          "plan": "Direct 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": "tradovate",
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "{\"market\":\"futures\",\"plan\":\"direct\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"tradovate\",\"currentPrice\":325.73,\"originalPrice\":465.33}",
+          "association": "matched",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown"
+          },
           "quality": {
             "ok": true
           }
@@ -3543,12 +3623,39 @@
           "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T16:01:59.061Z",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
-          "evidence": "{\"market\":\"futures\",\"plan\":\"direct\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"deepcharts\",\"currentPrice\":349,\"originalPrice\":465.33}",
+          "evidence": "{\"market\":\"futures\",\"plan\":\"direct\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"deepcharts\",\"currentPrice\":325.73,\"originalPrice\":465.33}",
           "association": "matched",
           "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "price",
+          "value": 325.73,
+          "company": "Blue Guardian Futures",
+          "plan": "Direct 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": "deepcharts",
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "{\"market\":\"futures\",\"plan\":\"direct\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"deepcharts\",\"currentPrice\":325.73,\"originalPrice\":465.33}",
+          "association": "matched",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown"
+          },
           "quality": {
             "ok": true
           }
@@ -9439,10 +9546,10 @@
           "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T16:01:59.061Z",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
-          "evidence": "{\"market\":\"futures\",\"plan\":\"elite\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"tradovate\",\"currentPrice\":149,\"originalPrice\":198.67}",
+          "evidence": "{\"market\":\"futures\",\"plan\":\"elite\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"tradovate\",\"currentPrice\":139.07,\"originalPrice\":198.67}",
           "association": "matched",
           "status": "pending",
           "quality": {
@@ -9600,6 +9707,33 @@
           "checks": [
             "Fonte generale del piano: ricontrollare che valga per l’opzione selezionata"
           ]
+        },
+        {
+          "field": "price",
+          "value": 139.07,
+          "company": "Blue Guardian Futures",
+          "plan": "Elite 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": "tradovate",
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "{\"market\":\"futures\",\"plan\":\"elite\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"tradovate\",\"currentPrice\":139.07,\"originalPrice\":198.67}",
+          "association": "matched",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown"
+          },
+          "quality": {
+            "ok": true
+          }
         }
       ],
       "signals": [],
@@ -9733,10 +9867,10 @@
           "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T16:01:59.061Z",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
-          "evidence": "{\"market\":\"futures\",\"plan\":\"elite\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"deepcharts\",\"currentPrice\":149,\"originalPrice\":198.67}",
+          "evidence": "{\"market\":\"futures\",\"plan\":\"elite\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"deepcharts\",\"currentPrice\":139.07,\"originalPrice\":198.67}",
           "association": "matched",
           "status": "pending",
           "quality": {
@@ -9894,6 +10028,33 @@
           "checks": [
             "Fonte generale del piano: ricontrollare che valga per l’opzione selezionata"
           ]
+        },
+        {
+          "field": "price",
+          "value": 139.07,
+          "company": "Blue Guardian Futures",
+          "plan": "Elite 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": "deepcharts",
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "{\"market\":\"futures\",\"plan\":\"elite\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"deepcharts\",\"currentPrice\":139.07,\"originalPrice\":198.67}",
+          "association": "matched",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown"
+          },
+          "quality": {
+            "ok": true
+          }
         }
       ],
       "signals": [],
@@ -10703,7 +10864,7 @@
           "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T16:01:59.061Z",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "No consistency rule",
@@ -10767,10 +10928,10 @@
           "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T16:01:59.061Z",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
-          "evidence": "{\"market\":\"futures\",\"plan\":\"zero\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"tradovate\",\"currentPrice\":119,\"originalPrice\":158.67}",
+          "evidence": "{\"market\":\"futures\",\"plan\":\"zero\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"tradovate\",\"currentPrice\":111,\"originalPrice\":158.67}",
           "association": "matched",
           "status": "pending",
           "quality": {
@@ -10836,6 +10997,33 @@
           "checks": [
             "Fonte generale del piano: ricontrollare che valga per l’opzione selezionata"
           ]
+        },
+        {
+          "field": "price",
+          "value": 111,
+          "company": "Blue Guardian Futures",
+          "plan": "Zero 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": "tradovate",
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "{\"market\":\"futures\",\"plan\":\"zero\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"tradovate\",\"currentPrice\":111,\"originalPrice\":158.67}",
+          "association": "matched",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown"
+          },
+          "quality": {
+            "ok": true
+          }
         }
       ],
       "signals": [],
@@ -10891,10 +11079,10 @@
           "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T16:01:59.061Z",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
-          "evidence": "{\"market\":\"futures\",\"plan\":\"zero\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"deepcharts\",\"currentPrice\":119,\"originalPrice\":158.67}",
+          "evidence": "{\"market\":\"futures\",\"plan\":\"zero\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"deepcharts\",\"currentPrice\":111,\"originalPrice\":158.67}",
           "association": "matched",
           "status": "pending",
           "quality": {
@@ -10960,6 +11148,33 @@
           "checks": [
             "Fonte generale del piano: ricontrollare che valga per l’opzione selezionata"
           ]
+        },
+        {
+          "field": "price",
+          "value": 111,
+          "company": "Blue Guardian Futures",
+          "plan": "Zero 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": "deepcharts",
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "{\"market\":\"futures\",\"plan\":\"zero\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"deepcharts\",\"currentPrice\":111,\"originalPrice\":158.67}",
+          "association": "matched",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown"
+          },
+          "quality": {
+            "ok": true
+          }
         }
       ],
       "signals": [],
@@ -17088,6 +17303,2295 @@
       ],
       "signals": [],
       "entityType": "plan"
+    },
+    {
+      "id": "alpha-extra-target",
+      "company": "Alpha Futures",
+      "companyKey": "alpha",
+      "plan": "Standard 50K",
+      "platform": null,
+      "size": 50000,
+      "observations": [
+        {
+          "field": "price",
+          "value": 77.4,
+          "company": "Alpha Futures",
+          "plan": "Standard 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://alpha-futures.com/product/standard",
+          "sourceName": "Alpha Futures Futures / Standard 50K | Standard Plan Evaluation, No Activation Fee | Alpha Futures",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.323Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Standard 50K / price $77.4 / 50K Standard Eval $129 /month / DEC40 40% off all accounts",
+          "association": "matched",
+          "status": "pending",
+          "coupon": "DEC40",
+          "conditions": {
+            "billing": "monthly"
+          },
+          "checks": [],
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "listPrice",
+          "value": 129,
+          "company": "Alpha Futures",
+          "plan": "Standard 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://alpha-futures.com/product/standard",
+          "sourceName": "Alpha Futures Futures / Standard 50K | Standard Plan Evaluation, No Activation Fee | Alpha Futures",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.323Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Standard 50K / list price $129",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "coupon",
+          "value": "DEC40",
+          "company": "Alpha Futures",
+          "plan": "Standard 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://alpha-futures.com/product/standard",
+          "sourceName": "Alpha Futures Futures / Standard 50K | Standard Plan Evaluation, No Activation Fee | Alpha Futures",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.323Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Standard 50K / code DEC40",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "billing",
+          "value": "monthly",
+          "company": "Alpha Futures",
+          "plan": "Standard 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://alpha-futures.com/product/standard",
+          "sourceName": "Alpha Futures Futures / Standard 50K | Standard Plan Evaluation, No Activation Fee | Alpha Futures",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.323Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "50K Standard Eval $129 /month",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "days",
+          "value": 2,
+          "company": "Alpha Futures",
+          "plan": "Standard 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://alpha-futures.com/product/standard",
+          "sourceName": "Alpha Futures Futures / Standard 50K | Standard Plan Evaluation, No Activation Fee | Alpha Futures",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.323Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Standard 50K Minimum Trading Days 2",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "evaluationConsistency",
+          "value": 50,
+          "company": "Alpha Futures",
+          "plan": "Standard 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://alpha-futures.com/product/standard",
+          "sourceName": "Alpha Futures Futures / Standard 50K | Standard Plan Evaluation, No Activation Fee | Alpha Futures",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.323Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Standard 50K evaluation Consistency Rule 50%",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "bundle",
+          "value": {
+            "size": 5,
+            "total": null,
+            "offer": "accounts can I have? You can run up to 5 accounts at the same time, so many traders take multiple evaluations in parallel to scale faster"
+          },
+          "company": "Alpha Futures",
+          "plan": "Standard 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://alpha-futures.com/product/standard",
+          "sourceName": "Standard Plan Evaluation, No Activation Fee | Alpha Futures",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.323Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "accounts can I have? You can run up to 5 accounts at the same time, so many traders take multiple evaluations in parallel to scale faster",
+          "association": "ambiguous",
+          "status": "pending",
+          "ambiguity": "Sconto trovato; base di calcolo/cumulabilità non dimostrate",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        }
+      ],
+      "signals": [],
+      "entityType": "plan"
+    },
+    {
+      "id": "wide-6a298a0b0b631342",
+      "company": "Alpha Futures",
+      "companyKey": "alpha",
+      "plan": "Standard 50K",
+      "size": 50000,
+      "option": "activation-unspecified",
+      "observations": [
+        {
+          "field": "days",
+          "value": 2,
+          "company": "Alpha Futures",
+          "plan": "Standard 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://alpha-futures.com/product/standard",
+          "sourceName": "Standard Plan Evaluation, No Activation Fee | Alpha Futures",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.323Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Minimum Trading Days 2",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "eval_profit_target",
+          "value": 3000,
+          "company": "Alpha Futures",
+          "plan": "Standard 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://alpha-futures.com/product/standard",
+          "sourceName": "Standard Plan Evaluation, No Activation Fee | Alpha Futures",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.323Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Profit Target $3,000",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "activation",
+          "value": 0,
+          "company": "Alpha Futures",
+          "plan": "Standard 50K",
+          "size": 50000,
+          "phase": "funded",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://alpha-futures.com/product/standard",
+          "sourceName": "Standard Plan Evaluation, No Activation Fee | Alpha Futures",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.323Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "No Activation Fee",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "billing",
+          "value": "monthly",
+          "company": "Alpha Futures",
+          "plan": "Standard 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://alpha-futures.com/product/standard",
+          "sourceName": "Standard Plan Evaluation, No Activation Fee | Alpha Futures",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.323Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "/month",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "bundle",
+          "value": {
+            "size": 5,
+            "total": null,
+            "offer": "accounts can I have? You can run up to 5 accounts at the same time, so many traders take multiple evaluations in parallel to scale faster"
+          },
+          "company": "Alpha Futures",
+          "plan": "Standard 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://alpha-futures.com/product/standard",
+          "sourceName": "Standard Plan Evaluation, No Activation Fee | Alpha Futures",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.323Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "accounts can I have? You can run up to 5 accounts at the same time, so many traders take multiple evaluations in parallel to scale faster",
+          "association": "ambiguous",
+          "status": "pending",
+          "ambiguity": "Sconto trovato; base di calcolo/cumulabilità non dimostrate",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        }
+      ],
+      "signals": [],
+      "entityType": "plan"
+    },
+    {
+      "id": "blueguardian-extra-common-elite",
+      "company": "Blue Guardian Futures",
+      "companyKey": "blueguardian",
+      "plan": "Elite 50K",
+      "platform": null,
+      "size": 50000,
+      "observations": [
+        {
+          "field": "price",
+          "value": 139.07,
+          "company": "Blue Guardian Futures",
+          "plan": "Elite 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian Futures Futures / Elite 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Elite 50K / price $139.07 / Futures 50K; identical public prices on tradovate, deepcharts",
+          "association": "matched",
+          "status": "pending",
+          "coupon": "DECEMBER",
+          "conditions": {
+            "customer": "unknown"
+          },
+          "checks": [],
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "listPrice",
+          "value": 198.67,
+          "company": "Blue Guardian Futures",
+          "plan": "Elite 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian Futures Futures / Elite 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Elite 50K / list price $198.67",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "coupon",
+          "value": "DECEMBER",
+          "company": "Blue Guardian Futures",
+          "plan": "Elite 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian Futures Futures / Elite 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Elite 50K / code DECEMBER",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "bundle",
+          "value": {
+            "size": 5,
+            "discountsByQuantity": {
+              "1": 25,
+              "2": 30,
+              "3": 35,
+              "4": 40
+            },
+            "fifthDiscount": 100,
+            "fourDiscount": 40,
+            "base": "list"
+          },
+          "company": "Blue Guardian Futures",
+          "plan": "Elite 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426642-futures-bundle-discounts",
+          "sourceName": "Futures bundle discounts | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T15:59:36.212Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-15T16:36:41.000Z",
+          "evidence": "Futures Elite: Accounts in your order: Discount on every account | 1: 25% off | 2: 30% off | 3: 35% off | 4: 40% off | 5: 40% off, plus the 5th account free Reserve: the 5th account is 50% off instead of free",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        }
+      ],
+      "signals": [],
+      "entityType": "plan"
+    },
+    {
+      "id": "blueguardian-extra-common-reserve",
+      "company": "Blue Guardian Futures",
+      "companyKey": "blueguardian",
+      "plan": "Reserve 50K",
+      "platform": null,
+      "size": 50000,
+      "observations": [
+        {
+          "field": "price",
+          "value": 83.07,
+          "company": "Blue Guardian Futures",
+          "plan": "Reserve 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian Futures Futures / Reserve 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Reserve 50K / price $83.07 / Futures 50K; identical public prices on tradovate, deepcharts",
+          "association": "matched",
+          "status": "pending",
+          "coupon": "DECEMBER",
+          "conditions": {
+            "customer": "unknown"
+          },
+          "checks": [],
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "listPrice",
+          "value": 118.67,
+          "company": "Blue Guardian Futures",
+          "plan": "Reserve 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian Futures Futures / Reserve 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Reserve 50K / list price $118.67",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "coupon",
+          "value": "DECEMBER",
+          "company": "Blue Guardian Futures",
+          "plan": "Reserve 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian Futures Futures / Reserve 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Reserve 50K / code DECEMBER",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "bundle",
+          "value": {
+            "size": 5,
+            "discountsByAccount": [
+              25,
+              30,
+              35,
+              40,
+              50
+            ],
+            "base": "list",
+            "total": null
+          },
+          "company": "Blue Guardian Futures",
+          "plan": "Reserve 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/fr/blogs/blue-guardian-futures-multi-account-discounts",
+          "sourceName": "Économisez jusqu’à 100 % : remises sur les comptes multiples Blue Guardian Futures",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-11-29T05:50:17.141Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Reserve: 1st Account 25% Off | 2nd Account 30% Off | 3rd Account 35% Off | 4th Account 40% Off | 5th Account 50% Off",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "checks": [
+            "Confermare listino, modello e cumulabilità; non sommare il coupon singolo"
+          ],
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "bundle",
+          "value": {
+            "size": 5,
+            "discountsByQuantity": {
+              "1": 25,
+              "2": 30,
+              "3": 35,
+              "4": 40
+            },
+            "fifthDiscount": 50,
+            "fourDiscount": 40,
+            "base": "list"
+          },
+          "company": "Blue Guardian Futures",
+          "plan": "Reserve 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426642-futures-bundle-discounts",
+          "sourceName": "Futures bundle discounts | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-02T15:59:36.212Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-15T16:36:41.000Z",
+          "evidence": "Futures Reserve: Accounts in your order: Discount on every account | 1: 25% off | 2: 30% off | 3: 35% off | 4: 40% off | 5: 40% off, plus the 5th account free Reserve: the 5th account is 50% off instead of free | Reserve: the 5th account is",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        }
+      ],
+      "signals": [],
+      "entityType": "plan"
+    },
+    {
+      "id": "blueguardian-extra-common-zero",
+      "company": "Blue Guardian Futures",
+      "companyKey": "blueguardian",
+      "plan": "Zero 50K",
+      "platform": null,
+      "size": 50000,
+      "observations": [
+        {
+          "field": "price",
+          "value": 111,
+          "company": "Blue Guardian Futures",
+          "plan": "Zero 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian Futures Futures / Zero 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Zero 50K / price $111 / Futures 50K; identical public prices on tradovate, deepcharts",
+          "association": "matched",
+          "status": "pending",
+          "coupon": "DECEMBER",
+          "conditions": {
+            "customer": "unknown"
+          },
+          "checks": [],
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "listPrice",
+          "value": 158.67,
+          "company": "Blue Guardian Futures",
+          "plan": "Zero 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian Futures Futures / Zero 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Zero 50K / list price $158.67",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "coupon",
+          "value": "DECEMBER",
+          "company": "Blue Guardian Futures",
+          "plan": "Zero 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian Futures Futures / Zero 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Zero 50K / code DECEMBER",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        }
+      ],
+      "signals": [],
+      "entityType": "plan"
+    },
+    {
+      "id": "blueguardian-extra-common-direct",
+      "company": "Blue Guardian Futures",
+      "companyKey": "blueguardian",
+      "plan": "Direct 50K",
+      "platform": null,
+      "size": 50000,
+      "observations": [
+        {
+          "field": "price",
+          "value": 325.73,
+          "company": "Blue Guardian Futures",
+          "plan": "Direct 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian Futures Futures / Direct 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Direct 50K / price $325.73 / Futures 50K; identical public prices on tradovate, deepcharts",
+          "association": "matched",
+          "status": "pending",
+          "coupon": "DECEMBER",
+          "conditions": {
+            "customer": "unknown"
+          },
+          "checks": [],
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "listPrice",
+          "value": 465.33,
+          "company": "Blue Guardian Futures",
+          "plan": "Direct 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian Futures Futures / Direct 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Direct 50K / list price $465.33",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "coupon",
+          "value": "DECEMBER",
+          "company": "Blue Guardian Futures",
+          "plan": "Direct 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian Futures Futures / Direct 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Direct 50K / code DECEMBER",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "bundle",
+          "value": {
+            "size": 5,
+            "discountsByAccount": [
+              25,
+              30,
+              35,
+              40,
+              100
+            ],
+            "base": "list",
+            "total": null
+          },
+          "company": "Blue Guardian Futures",
+          "plan": "Direct 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/fr/blogs/blue-guardian-futures-multi-account-discounts",
+          "sourceName": "Économisez jusqu’à 100 % : remises sur les comptes multiples Blue Guardian Futures",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-11-03T16:34:43.393Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Direct: 1st Account 25% Off | 2nd Account 30% Off | 3rd Account 35% Off | 4th Account 40% Off | 5th Account 100% Off",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "checks": [
+            "Confermare listino, modello e cumulabilità; non sommare il coupon singolo"
+          ]
+        }
+      ],
+      "signals": [],
+      "entityType": "plan"
+    },
+    {
+      "id": "fundednext-extra-target",
+      "company": "FundedNext Futures",
+      "companyKey": "fundednext",
+      "plan": "Flex Challenge 50K",
+      "platform": null,
+      "size": 50000,
+      "observations": [
+        {
+          "field": "price",
+          "value": 74.99,
+          "company": "FundedNext Futures",
+          "plan": "Flex Challenge 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://promo.fundednext.com/futures-flex-challenge",
+          "sourceName": "FundedNext Futures Futures / Flex Challenge 50K | FundedNext Futures Flex Challenge | Start at $74.99",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:45:34.996Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Flex Challenge 50K / price $74.99 / Flex $50K 47% OFF $74.99 $141.99 With code FNFLEX",
+          "association": "matched",
+          "status": "pending",
+          "coupon": "FNFLEX",
+          "conditions": {
+            "remainingUses": 2,
+            "billing": "once"
+          },
+          "checks": [
+            "Riservato ai primi due acquisti Flex; verificare usi residui e prezzo dei conti successivi"
+          ],
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "listPrice",
+          "value": 141.99,
+          "company": "FundedNext Futures",
+          "plan": "Flex Challenge 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://promo.fundednext.com/futures-flex-challenge",
+          "sourceName": "FundedNext Futures Futures / Flex Challenge 50K | FundedNext Futures Flex Challenge | Start at $74.99",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:45:34.996Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Flex Challenge 50K / list price $141.99",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "coupon",
+          "value": "FNFLEX",
+          "company": "FundedNext Futures",
+          "plan": "Flex Challenge 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://promo.fundednext.com/futures-flex-challenge",
+          "sourceName": "FundedNext Futures Futures / Flex Challenge 50K | FundedNext Futures Flex Challenge | Start at $74.99",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:45:34.996Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Flex Challenge 50K / code FNFLEX",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "evaluationConsistency",
+          "value": 40,
+          "company": "FundedNext Futures",
+          "plan": "Flex Challenge 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://promo.fundednext.com/futures-flex-challenge",
+          "sourceName": "FundedNext Futures Futures / Flex Challenge 50K | FundedNext Futures Flex Challenge | Start at $74.99",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:45:34.996Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Flex Challenge evaluation 40% consistency applies in the Challenge only",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "billing",
+          "value": "once",
+          "company": "FundedNext Futures",
+          "plan": "Flex Challenge 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://promo.fundednext.com/futures-flex-challenge",
+          "sourceName": "FundedNext Futures Futures / Flex Challenge 50K | FundedNext Futures Flex Challenge | Start at $74.99",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:45:34.996Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Flex one-time fee",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        }
+      ],
+      "signals": [],
+      "entityType": "plan"
+    },
+    {
+      "id": "wide-14c0025793cdca89",
+      "company": "FundedNext Futures",
+      "companyKey": "fundednext",
+      "plan": "Flex 50K",
+      "size": 50000,
+      "addons": [],
+      "option": "activation-unspecified",
+      "observations": [
+        {
+          "field": "eval_profit_target",
+          "value": 2500,
+          "company": "FundedNext Futures",
+          "plan": "Flex 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://promo.fundednext.com/futures-flex-challenge",
+          "sourceName": "FundedNext Futures Flex Challenge | Start at $74.99",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:45:34.996Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Profit target $2,500",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "billing",
+          "value": "once",
+          "company": "FundedNext Futures",
+          "plan": "Flex 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://promo.fundednext.com/futures-flex-challenge",
+          "sourceName": "FundedNext Futures Flex Challenge | Start at $74.99",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:45:34.996Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "one-time fee",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "listPrice",
+          "value": 74.99,
+          "company": "FundedNext Futures",
+          "plan": "Flex 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://promo.fundednext.com/futures-flex-challenge",
+          "sourceName": "FundedNext Futures Flex Challenge | Start at $74.99",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:45:34.996Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Flex $50K 47% OFF $74.99 $141.99 With code FNFLEX · one-time fee Challenge rules Funded & reward ",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "price",
+          "value": 141.99,
+          "company": "FundedNext Futures",
+          "plan": "Flex 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://promo.fundednext.com/futures-flex-challenge",
+          "sourceName": "FundedNext Futures Flex Challenge | Start at $74.99",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:45:34.996Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Flex $50K 47% OFF $74.99 $141.99 With code FNFLEX · one-time fee Challenge rules Funded & reward ",
+          "association": "matched",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown",
+            "remainingUses": null,
+            "billing": "once"
+          },
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "coupon",
+          "value": "FNFLEX",
+          "company": "FundedNext Futures",
+          "plan": "Flex 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://promo.fundednext.com/futures-flex-challenge",
+          "sourceName": "FundedNext Futures Flex Challenge | Start at $74.99",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:45:34.996Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "code FNFLEX",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        }
+      ],
+      "signals": [],
+      "entityType": "plan"
+    },
+    {
+      "id": "wide-d3610a4bb690baad",
+      "company": "FundedNext Futures",
+      "companyKey": "fundednext",
+      "plan": "Flex Challenge 50K",
+      "size": 50000,
+      "observations": [
+        {
+          "field": "price",
+          "value": 133.99,
+          "company": "FundedNext Futures",
+          "plan": "Flex Challenge 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://helpfutures.fundednext.com/en/articles/15053874-what-are-the-available-account-sizes-and-their-prices-in-fundednext-futures",
+          "sourceName": "What are the available Account sizes and their Prices in FundedNext Futures? | FundedNext Futures Help Center",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:42:56.725Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "What are the available Account sizes and their Prices in FundedNext Futures? / 2. Flex Challenge\n$133.99",
+          "association": "ambiguous",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown",
+            "remainingUses": null,
+            "billing": "unknown"
+          },
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "price",
+          "value": 69.99,
+          "company": "FundedNext Futures",
+          "plan": "Flex Challenge 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://helpfutures.fundednext.com/en/articles/15053874-what-are-the-available-account-sizes-and-their-prices-in-fundednext-futures",
+          "sourceName": "What are the available Account sizes and their Prices in FundedNext Futures? | FundedNext Futures Help Center",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:42:56.725Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "What are the available Account sizes and their Prices in FundedNext Futures? / 2. Flex Challenge\n$69.99",
+          "association": "ambiguous",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown",
+            "remainingUses": null,
+            "billing": "unknown"
+          },
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "price",
+          "value": 79.99,
+          "company": "FundedNext Futures",
+          "plan": "Flex Challenge 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://helpfutures.fundednext.com/en/articles/15053874-what-are-the-available-account-sizes-and-their-prices-in-fundednext-futures",
+          "sourceName": "What are the available Account sizes and their Prices in FundedNext Futures? | FundedNext Futures Help Center",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:42:56.725Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "What are the available Account sizes and their Prices in FundedNext Futures? / 2. Flex Challenge\n$79.99",
+          "association": "ambiguous",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown",
+            "remainingUses": null,
+            "billing": "unknown"
+          },
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "price",
+          "value": 264.99,
+          "company": "FundedNext Futures",
+          "plan": "Flex Challenge 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://helpfutures.fundednext.com/en/articles/15053874-what-are-the-available-account-sizes-and-their-prices-in-fundednext-futures",
+          "sourceName": "What are the available Account sizes and their Prices in FundedNext Futures? | FundedNext Futures Help Center",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:42:56.725Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "What are the available Account sizes and their Prices in FundedNext Futures? / 2. Flex Challenge\n$264.99",
+          "association": "ambiguous",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown",
+            "remainingUses": null,
+            "billing": "unknown"
+          },
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "price",
+          "value": 139.99,
+          "company": "FundedNext Futures",
+          "plan": "Flex Challenge 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://helpfutures.fundednext.com/en/articles/15053874-what-are-the-available-account-sizes-and-their-prices-in-fundednext-futures",
+          "sourceName": "What are the available Account sizes and their Prices in FundedNext Futures? | FundedNext Futures Help Center",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:42:56.725Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "What are the available Account sizes and their Prices in FundedNext Futures? / 2. Flex Challenge\n$139.99",
+          "association": "ambiguous",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown",
+            "remainingUses": null,
+            "billing": "unknown"
+          },
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "price",
+          "value": 149.99,
+          "company": "FundedNext Futures",
+          "plan": "Flex Challenge 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://helpfutures.fundednext.com/en/articles/15053874-what-are-the-available-account-sizes-and-their-prices-in-fundednext-futures",
+          "sourceName": "What are the available Account sizes and their Prices in FundedNext Futures? | FundedNext Futures Help Center",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:42:56.725Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "What are the available Account sizes and their Prices in FundedNext Futures? / 2. Flex Challenge\n$149.99",
+          "association": "ambiguous",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown",
+            "remainingUses": null,
+            "billing": "unknown"
+          },
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "price",
+          "value": 483.99,
+          "company": "FundedNext Futures",
+          "plan": "Flex Challenge 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://helpfutures.fundednext.com/en/articles/15053874-what-are-the-available-account-sizes-and-their-prices-in-fundednext-futures",
+          "sourceName": "What are the available Account sizes and their Prices in FundedNext Futures? | FundedNext Futures Help Center",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:42:56.725Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "What are the available Account sizes and their Prices in FundedNext Futures? / 2. Flex Challenge\n$483.99",
+          "association": "ambiguous",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown",
+            "remainingUses": null,
+            "billing": "unknown"
+          },
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "price",
+          "value": 249.99,
+          "company": "FundedNext Futures",
+          "plan": "Flex Challenge 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://helpfutures.fundednext.com/en/articles/15053874-what-are-the-available-account-sizes-and-their-prices-in-fundednext-futures",
+          "sourceName": "What are the available Account sizes and their Prices in FundedNext Futures? | FundedNext Futures Help Center",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:42:56.725Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "What are the available Account sizes and their Prices in FundedNext Futures? / 2. Flex Challenge\n$249.99",
+          "association": "ambiguous",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown",
+            "remainingUses": null,
+            "billing": "unknown"
+          },
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "price",
+          "value": 289.99,
+          "company": "FundedNext Futures",
+          "plan": "Flex Challenge 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://helpfutures.fundednext.com/en/articles/15053874-what-are-the-available-account-sizes-and-their-prices-in-fundednext-futures",
+          "sourceName": "What are the available Account sizes and their Prices in FundedNext Futures? | FundedNext Futures Help Center",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:42:56.725Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "What are the available Account sizes and their Prices in FundedNext Futures? / 2. Flex Challenge\n$289.99",
+          "association": "ambiguous",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown",
+            "remainingUses": null,
+            "billing": "unknown"
+          },
+          "quality": {
+            "ok": true
+          }
+        }
+      ],
+      "signals": [],
+      "entityType": "plan"
+    },
+    {
+      "id": "found-ftmo-extra-target",
+      "company": "FTMO",
+      "companyKey": "found-ftmo",
+      "plan": "Growth 50K",
+      "platform": null,
+      "size": 50000,
+      "observations": [
+        {
+          "field": "price",
+          "value": 119,
+          "company": "FTMO",
+          "plan": "Growth 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://ftmo.com/en/futures/comparison-table/",
+          "sourceName": "FTMO Futures / Growth 50K | Comparison Table | FTMO.com",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:42:56.058Z",
+          "publishedAt": "2026-08-27T13:11:24+00:00",
+          "contentUpdatedAt": "2026-11-05T09:13:32+00:00",
+          "evidence": "Growth 50K / price $119 / FTMO Futures Growth 50K monthly subscription $119",
+          "association": "matched",
+          "status": "pending",
+          "coupon": "",
+          "conditions": {
+            "billing": "monthly"
+          },
+          "checks": [],
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "billing",
+          "value": "monthly",
+          "company": "FTMO",
+          "plan": "Growth 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://ftmo.com/en/futures/comparison-table/",
+          "sourceName": "FTMO Futures / Growth 50K | Comparison Table | FTMO.com",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:42:56.058Z",
+          "publishedAt": "2026-08-27T13:11:24+00:00",
+          "contentUpdatedAt": "2026-11-05T09:13:32+00:00",
+          "evidence": "FTMO Futures Growth monthly subscription",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "activation",
+          "value": 0,
+          "company": "FTMO",
+          "plan": "Growth 50K",
+          "size": 50000,
+          "phase": "funded",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://ftmo.com/en/futures/comparison-table/",
+          "sourceName": "FTMO Futures / Growth 50K | Comparison Table | FTMO.com",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:42:56.058Z",
+          "publishedAt": "2026-08-27T13:11:24+00:00",
+          "contentUpdatedAt": "2026-11-05T09:13:32+00:00",
+          "evidence": "FTMO Futures Growth: Every account No Activation Fee",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "evaluationConsistency",
+          "value": 40,
+          "company": "FTMO",
+          "plan": "Growth 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://ftmo.com/en/futures/comparison-table/",
+          "sourceName": "FTMO Futures / Growth 50K | Comparison Table | FTMO.com",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:42:56.058Z",
+          "publishedAt": "2026-08-27T13:11:24+00:00",
+          "contentUpdatedAt": "2026-11-05T09:13:32+00:00",
+          "evidence": "FTMO Futures Growth evaluation Consistency Rule ≤ 40%",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        }
+      ],
+      "signals": [],
+      "entityType": "plan"
+    },
+    {
+      "id": "found-phidias-extra-target",
+      "company": "Phidias",
+      "companyKey": "found-phidias",
+      "plan": "Fundamental 50K",
+      "platform": null,
+      "size": 50000,
+      "observations": [
+        {
+          "field": "days",
+          "value": 3,
+          "company": "Phidias",
+          "plan": "Fundamental 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://phidiaspropfirm.com/rules",
+          "sourceName": "Phidias Futures / Fundamental 50K | All Our Rules | Phidias Propfirm",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:45:35.879Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-09-22T08:15:33+00:00",
+          "evidence": "Fundamental 50K — Min. Trading Days (Eval) 3",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "fundedDays",
+          "value": 10,
+          "company": "Phidias",
+          "plan": "Fundamental 50K",
+          "size": 50000,
+          "phase": "funded",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://phidiaspropfirm.com/rules",
+          "sourceName": "Phidias Futures / Fundamental 50K | All Our Rules | Phidias Propfirm",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:45:35.879Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-09-22T08:15:33+00:00",
+          "evidence": "Fundamental accounts use EOD trailing drawdown , require 3 minimum trading days during evaluation and 10 minimum days on the funded",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "price",
+          "value": 116,
+          "company": "Phidias",
+          "plan": "Fundamental 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://phidiaspropfirm.com/accounts",
+          "sourceName": "Phidias Futures / Fundamental 50K | Our Funded Account Trading | Phidias Propfirm",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.598Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-05-07T14:46:54+00:00",
+          "evidence": "Fundamental 50K / price $116 / Fundamental 50K OTP / 80% discount from the public USD configurator",
+          "association": "matched",
+          "status": "pending",
+          "coupon": "LOCKIN80",
+          "conditions": {
+            "billing": "once"
+          },
+          "checks": [
+            "Codice del configuratore pubblico: confermare eventuale codice promozionale successivo"
+          ],
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "listPrice",
+          "value": 580,
+          "company": "Phidias",
+          "plan": "Fundamental 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://phidiaspropfirm.com/accounts",
+          "sourceName": "Phidias Futures / Fundamental 50K | Our Funded Account Trading | Phidias Propfirm",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.598Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-05-07T14:46:54+00:00",
+          "evidence": "Fundamental 50K / list price $580",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "coupon",
+          "value": "LOCKIN80",
+          "company": "Phidias",
+          "plan": "Fundamental 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://phidiaspropfirm.com/accounts",
+          "sourceName": "Phidias Futures / Fundamental 50K | Our Funded Account Trading | Phidias Propfirm",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.598Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-05-07T14:46:54+00:00",
+          "evidence": "Fundamental 50K / code LOCKIN80",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "billing",
+          "value": "once",
+          "company": "Phidias",
+          "plan": "Fundamental 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://phidiaspropfirm.com/accounts",
+          "sourceName": "Phidias Futures / Fundamental 50K | Our Funded Account Trading | Phidias Propfirm",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.598Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-05-07T14:46:54+00:00",
+          "evidence": "Fundamental OTP one-time",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "activation",
+          "value": 0,
+          "company": "Phidias",
+          "plan": "Fundamental 50K",
+          "size": 50000,
+          "phase": "funded",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://phidiaspropfirm.com/accounts",
+          "sourceName": "Phidias Futures / Fundamental 50K | Our Funded Account Trading | Phidias Propfirm",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.598Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-05-07T14:46:54+00:00",
+          "evidence": "Fundamental one-time payment: no activation fee",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        }
+      ],
+      "signals": [],
+      "option": "activation-unspecified",
+      "entityType": "plan"
+    },
+    {
+      "id": "found-the5ers-extra-target",
+      "company": "The5ers",
+      "companyKey": "found-the5ers",
+      "plan": "Day Trade 50K",
+      "platform": null,
+      "size": 50000,
+      "observations": [
+        {
+          "field": "price",
+          "value": 97,
+          "company": "The5ers",
+          "plan": "Day Trade 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://the5ers.com/futures/",
+          "sourceName": "The5ers Futures / Day Trade 50K | Futures - The5ers | The5ers",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:42:56.160Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Day Trade 50K / price $97 / DayTrade Popular $50K Evaluation Phase Pro Stage $3,000 $2,000 $2,000 $2,000 EOD EOD x 40% 5 days, $150 5 days, $150 x $1,250 ✓ ✓ x 5 $97 One-Time",
+          "association": "matched",
+          "status": "pending",
+          "coupon": "",
+          "conditions": {
+            "billing": "once"
+          },
+          "checks": [],
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "billing",
+          "value": "once",
+          "company": "The5ers",
+          "plan": "Day Trade 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://the5ers.com/futures/",
+          "sourceName": "The5ers Futures / Day Trade 50K | Futures - The5ers | The5ers",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:42:56.160Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Day Trade 50K One-Time",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "drawdown",
+          "value": "EOD",
+          "company": "The5ers",
+          "plan": "Day Trade 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://the5ers.com/futures/",
+          "sourceName": "The5ers Futures / Day Trade 50K | Futures - The5ers | The5ers",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:42:56.160Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "DayTrade Popular $50K Evaluation Phase Pro Stage $3,000 $2,000 $2,000 $2,000 EOD EOD x 40% 5 days, $150 5 days, $150 x $1,250 ✓ ✓ x 5 $97 One-Time",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": false,
+            "reason": "La citazione non dimostra il drawdown"
+          }
+        },
+        {
+          "field": "days",
+          "value": 5,
+          "company": "The5ers",
+          "plan": "Day Trade 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://the5ers.com/futures/",
+          "sourceName": "The5ers Futures / Day Trade 50K | Futures - The5ers | The5ers",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:42:56.160Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Day Trade 50K evaluation Qualifying Days 5 days, $150",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        }
+      ],
+      "signals": [],
+      "entityType": "plan"
+    },
+    {
+      "id": "found-topone-extra-target",
+      "company": "Top One",
+      "companyKey": "found-topone",
+      "plan": "Elite Daily 50K",
+      "platform": null,
+      "size": 50000,
+      "observations": [
+        {
+          "field": "price",
+          "value": 119.9,
+          "company": "Top One",
+          "plan": "Elite Daily 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://toponefutures.com/",
+          "sourceName": "Top One Futures / Elite Daily 50K | Top One Futures",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.906Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Elite Daily 50K / price $119.9 / Elite Daily 50K 45% off list $218",
+          "association": "matched",
+          "status": "pending",
+          "coupon": "XMAS",
+          "conditions": {
+            "billing": "once"
+          },
+          "checks": [],
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "listPrice",
+          "value": 218,
+          "company": "Top One",
+          "plan": "Elite Daily 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://toponefutures.com/",
+          "sourceName": "Top One Futures / Elite Daily 50K | Top One Futures",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.906Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Elite Daily 50K / list price $218",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "coupon",
+          "value": "XMAS",
+          "company": "Top One",
+          "plan": "Elite Daily 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://toponefutures.com/",
+          "sourceName": "Top One Futures / Elite Daily 50K | Top One Futures",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.906Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Elite Daily 50K / code XMAS",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "evaluationConsistency",
+          "value": 40,
+          "company": "Top One",
+          "plan": "Elite Daily 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://toponefutures.com/",
+          "sourceName": "Top One Futures / Elite Daily 50K | Top One Futures",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.906Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "$50K Evaluation Daily Payouts No Activation Fee $218 $120 45% OFF Evaluation rules Funded rules Profit Target $3,000 Max Drawdown (EOD) $2,000 Daily loss limit $1,000 Reset Fee $115 Consistency on Eval 40%",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "activation",
+          "value": 0,
+          "company": "Top One",
+          "plan": "Elite Daily 50K",
+          "size": 50000,
+          "phase": "funded",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://toponefutures.com/",
+          "sourceName": "Top One Futures / Elite Daily 50K | Top One Futures",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.906Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "$50K Evaluation Daily Payouts No Activation Fee $218 $120 45% OFF Evaluation rules Funded rules Profit Target $3,000 Max Drawdown (EOD) $2,000 Daily loss limit $1,000 Reset Fee $115 Consistency on Eval 40%",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "billing",
+          "value": "once",
+          "company": "Top One",
+          "plan": "Elite Daily 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://toponefutures.com/",
+          "sourceName": "Top One Futures / Elite Daily 50K | Top One Futures",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.906Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Elite Daily One time fee",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        }
+      ],
+      "signals": [],
+      "entityType": "plan"
+    },
+    {
+      "id": "found-tradeday-extra-eod",
+      "company": "TradeDay",
+      "companyKey": "found-tradeday",
+      "plan": "Quick Pay 50K",
+      "platform": "Tradovate",
+      "size": 50000,
+      "observations": [
+        {
+          "field": "price",
+          "value": 99,
+          "company": "TradeDay",
+          "plan": "Quick Pay 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": "Tradovate",
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://tradeday.com/",
+          "sourceName": "TradeDay Futures / Quick Pay 50K | TradeDay 2.0 | Futures Prop Trading & Funded Trader Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.616Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Quick Pay 50K / price $99 / Tradovate Quick Pay Most Popular End of Day 50k $ 248 $ 99 one-time fee Profit Target $3,000 Trailing Max Drawdown $2,000 (calculated End of Day) Position Limits - 5 Contracts (50 Micros) Consistency 45% Min Trad",
+          "association": "matched",
+          "status": "pending",
+          "coupon": "SALE60",
+          "conditions": {
+            "billing": "once"
+          },
+          "checks": [
+            "Prezzo pubblicizzato arrotondato; variante EOD anche nel funded"
+          ],
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "listPrice",
+          "value": 248,
+          "company": "TradeDay",
+          "plan": "Quick Pay 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": "Tradovate",
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://tradeday.com/",
+          "sourceName": "TradeDay Futures / Quick Pay 50K | TradeDay 2.0 | Futures Prop Trading & Funded Trader Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.616Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Quick Pay 50K / list price $248",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "coupon",
+          "value": "SALE60",
+          "company": "TradeDay",
+          "plan": "Quick Pay 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": "Tradovate",
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://tradeday.com/",
+          "sourceName": "TradeDay Futures / Quick Pay 50K | TradeDay 2.0 | Futures Prop Trading & Funded Trader Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.616Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Quick Pay 50K / code SALE60",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "days",
+          "value": 3,
+          "company": "TradeDay",
+          "plan": "Quick Pay 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": "Tradovate",
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://tradeday.com/",
+          "sourceName": "TradeDay Futures / Quick Pay 50K | TradeDay 2.0 | Futures Prop Trading & Funded Trader Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.616Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Tradovate Quick Pay Most Popular End of Day 50k $ 248 $ 99 one-time fee Profit Target $3,000 Trailing Max Drawdown $2,000 (calculated End of Day) Position Limits - 5 Contracts (50 Micros) Consistency 45% Min Trading Days 3",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "evaluationConsistency",
+          "value": 45,
+          "company": "TradeDay",
+          "plan": "Quick Pay 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": "Tradovate",
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://tradeday.com/",
+          "sourceName": "TradeDay Futures / Quick Pay 50K | TradeDay 2.0 | Futures Prop Trading & Funded Trader Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.616Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Tradovate Quick Pay Most Popular End of Day 50k $ 248 $ 99 one-time fee Profit Target $3,000 Trailing Max Drawdown $2,000 (calculated End of Day) Position Limits - 5 Contracts (50 Micros) Consistency 45% Min Trading Days 3",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "drawdown",
+          "value": "EOD",
+          "company": "TradeDay",
+          "plan": "Quick Pay 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": "Tradovate",
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://tradeday.com/",
+          "sourceName": "TradeDay Futures / Quick Pay 50K | TradeDay 2.0 | Futures Prop Trading & Funded Trader Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.616Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Tradovate Quick Pay Most Popular End of Day 50k $ 248 $ 99 one-time fee Profit Target $3,000 Trailing Max Drawdown $2,000 (calculated End of Day) Position Limits - 5 Contracts (50 Micros) Consistency 45% Min Trading Days 3",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "billing",
+          "value": "once",
+          "company": "TradeDay",
+          "plan": "Quick Pay 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": "Tradovate",
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://tradeday.com/",
+          "sourceName": "TradeDay Futures / Quick Pay 50K | TradeDay 2.0 | Futures Prop Trading & Funded Trader Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.616Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Quick Pay one-time fee",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        }
+      ],
+      "signals": [],
+      "option": "eod-both",
+      "entityType": "plan"
+    },
+    {
+      "id": "found-uprofit-extra-target",
+      "company": "UProfit",
+      "companyKey": "found-uprofit",
+      "plan": "Day Soft 50K",
+      "platform": null,
+      "size": 50000,
+      "observations": [
+        {
+          "field": "price",
+          "value": 78,
+          "company": "UProfit",
+          "plan": "Day Soft 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://uprofit.com/",
+          "sourceName": "UProfit Futures / Day Soft 50K | Funding Since 2019 | UProfit — UProfit",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.487Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Day Soft 50K / price $78 / DAY 2.0 Soft 50K automatic 40% discount, displayed price",
+          "association": "matched",
+          "status": "pending",
+          "coupon": "",
+          "conditions": {
+            "billing": "monthly"
+          },
+          "checks": [],
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "listPrice",
+          "value": 130,
+          "company": "UProfit",
+          "plan": "Day Soft 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://uprofit.com/",
+          "sourceName": "UProfit Futures / Day Soft 50K | Funding Since 2019 | UProfit — UProfit",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.487Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Day Soft 50K / list price $130",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "billing",
+          "value": "monthly",
+          "company": "UProfit",
+          "plan": "Day Soft 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://uprofit.com/",
+          "sourceName": "UProfit Futures / Day Soft 50K | Funding Since 2019 | UProfit — UProfit",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.487Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "DAY Soft 50K / Month",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "evaluationConsistency",
+          "value": 50,
+          "company": "UProfit",
+          "plan": "Day Soft 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://uprofit.com/",
+          "sourceName": "UProfit Futures / Day Soft 50K | Funding Since 2019 | UProfit — UProfit",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.487Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "DAY Soft evaluation 50% Consistency",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "activation",
+          "value": 0,
+          "company": "UProfit",
+          "plan": "Day Soft 50K",
+          "size": 50000,
+          "phase": "funded",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://uprofit.com/",
+          "sourceName": "UProfit Futures / Day Soft 50K | Funding Since 2019 | UProfit — UProfit",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.487Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "DAY 2.0 $0 activation fee",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        }
+      ],
+      "signals": [],
+      "entityType": "plan"
     }
   ],
   "sources": [
@@ -18887,17 +21391,6 @@
       "method": "http"
     },
     {
-      "url": "https://blueguardian.com/home?market=futures",
-      "sourceType": "official",
-      "title": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
-      "description": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts 30% OFF All accounts | CFDs & Futures Code: DECEMBER 30% OFF All accounts | CFDs & Futures Code: DECEMBER How It Works Affiliates About FAQ 🇬🇧 Login Get Funded 4.9/5 on Google Empowering Traders Funding Success Funding Success One firm. Multiple markets. Endless opportunity. Get Funded How it Works Total Payouts $ 0 M+ Avg. Process Time 0 hour Active Traders 0 K+ Customer Support 0 /7 Live Powering trading across 170+ countries Choose your market your market Two markets. Same Commitment. CFD CFD Discover Futures Futures Discover Perps Perps Coming soon CFD Futures Perps Soon Discover Futures Most Popular Instant No waiting. Get funded instantly and get paid on demand. Start Challenge Up to 90% profit split No evaluation, ever On-demand payouts 1 Step One target. One step. The fastest way to a funded account. Start Challenge Up to 90% profit split Payouts in 7 days Lowest fee for a single-phase challenge 2 Step Two phases, your pace. Built for traders who want room to prove skills. Start Challenge Up to 90% profit split Payouts in 7 days Easier targets, more breathing room Elite Premium caps. Fast cadence. Start Challenge Payouts every 3 days, the fastest non-daily cadence in futures prop Caps scale with consistency, up to $4,500 per payout $25K size carries no Daily Loss Limit Reserve Most flexible option. With and without DLL. Start Challenge Choose No DLL or a lower-priced DLL option Flat payout caps: $1K / $2K / $2.5K / $3K No consistency in Funded Zero Zero payout caps. Paid every day Start Challenge Daily payouts No Dailly Loss Limit No payout cap No consistency rule on funded Direct Skip the eval. No shortcuts after. Start Challenge Instant funded, no evaluation, no demo Instant payout Consistency scales: 20% → 25% → 30% New at Blue Guardian Blue Guardian BG LABS · DROP 001 5th Anniversary Zero BG Labs · Drop 001 Instant Reserve 50K Skip evaluation. Start trading with a $50K simulated acco",
-      "readAt": "2026-12-03T07:39:48.587Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
       "url": "https://blueguardian.com/faq/articles/18426760-elite-account-rules",
       "sourceType": "official",
       "title": "Elite account rules | Blue Guardian FAQ",
@@ -19770,6 +22263,94 @@
       "status": "read",
       "readAt": "2026-12-03T08:20:00.939Z",
       "company": "Tradeify"
+    },
+    {
+      "url": "https://alpha-futures.com/product/standard",
+      "sourceType": "official",
+      "title": "Standard Plan Evaluation, No Activation Fee | Alpha Futures",
+      "description": "Standard Plan Evaluation, No Activation Fee | Alpha Futures DEC40 40% off all accounts Start Standard Evaluation The Industry Standard for Trading Futures Take on the Alpha Futures Standard evaluation with a proven one-step path. Hit the profit target, stay inside the rules, and work toward your first payout. Start Standard Evaluation Explore Standard Plan Loved by Real Traders 4.4 out of 5 on Trustpilot (more than 6,000 reviews, October 2026). $110M Approved Payouts Awarded to Qualified Analysts inside our simulated trading environment. 315,329 Qualified Analysts Across 140+ countries, all trading their edge through Alpha Futures. Evaluation Choose Your Evaluation 50K Standard Eval $129 /month Minimum Trading Days 2 Profit Target $3,000 Max Position Size 5 minis / 50 micros Max Drawdown $2,000 Resets $109 Daily Loss Guard None Consistency Rule 50% Remove Consistency Rule Qualified account +$70 View Qualified Rules Get Started 50K Standard Qualified No Fee Once Qualified Minimum Trading Days 5 Profit Target None Max Position Size 5 minis / 50 micros Max Drawdown $2,000 Resets $599 Daily Loss Guard $1,000 Consistency Rule 40% Max Payout $3,000 Remove Consistency Rule Qualified account +$70 View Evaluation Rules Get Started Best Value 100K Standard Eval $239 /month Minimum Trading Days 2 Profit Target $6,000 Max Position Size 10 minis / 100 micros Max Drawdown $3,000 Resets $199 Daily Loss Guard None Consistency Rule 50% Remove Consistency Rule Qualified account +$90 View Qualified Rules Get Started 100K Standard Qualified No Fee Once Qualified Minimum Trading Days 5 Profit Target None Max Position Size 10 minis / 100 micros Max Drawdown $3,000 Resets $799 Daily Loss Guard $2,000 Consistency Rule 40% Max Payout $4,000 Remove Consistency Rule Qualified account +$90 View Evaluation Rules Get Started 150K Standard Eval $349 /month Minimum Trading Days 2 Profit Target $9,000 Max Position Size 15 minis / 150 micros Max Drawdown $4,500 Resets $289 Daily Loss Guard None Cons",
+      "readAt": "2026-12-03T10:41:33.323Z",
+      "status": "read"
+    },
+    {
+      "url": "https://blueguardian.com/home?market=futures",
+      "sourceType": "official",
+      "title": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+      "description": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts 30% OFF All accounts | CFDs & Futures Code: DECEMBER 30% OFF All accounts | CFDs & Futures Code: DECEMBER How It Works Affiliates About FAQ 🇬🇧 Login Get Funded 4.9/5 on Google Empowering Traders Funding Success Funding Success One firm. Multiple markets. Endless opportunity. Get Funded How it Works Total Payouts $ 0 M+ Avg. Process Time 0 hour Active Traders 0 K+ Customer Support 0 /7 Live Powering trading across 170+ countries Choose your market your market Two markets. Same Commitment. CFD CFD Discover Futures Futures Discover Perps Perps Coming soon CFD Futures Perps Soon Discover Futures Most Popular Instant No waiting. Get funded instantly and get paid on demand. Start Challenge Up to 90% profit split No evaluation, ever On-demand payouts 1 Step One target. One step. The fastest way to a funded account. Start Challenge Up to 90% profit split Payouts in 7 days Lowest fee for a single-phase challenge 2 Step Two phases, your pace. Built for traders who want room to prove skills. Start Challenge Up to 90% profit split Payouts in 7 days Easier targets, more breathing room Elite Premium caps. Fast cadence. Start Challenge Payouts every 3 days, the fastest non-daily cadence in futures prop Caps scale with consistency, up to $4,500 per payout $25K size carries no Daily Loss Limit Reserve Most flexible option. With and without DLL. Start Challenge Choose No DLL or a lower-priced DLL option Flat payout caps: $1K / $2K / $2.5K / $3K No consistency in Funded Zero Zero payout caps. Paid every day Start Challenge Daily payouts No Dailly Loss Limit No payout cap No consistency rule on funded Direct Skip the eval. No shortcuts after. Start Challenge Instant funded, no evaluation, no demo Instant payout Consistency scales: 20% → 25% → 30% New at Blue Guardian Blue Guardian BG LABS · DROP 001 5th Anniversary Zero BG Labs · Drop 001 Instant Reserve 50K Skip evaluation. Start trading with a $50K simulated acco",
+      "readAt": "2026-12-03T10:41:33.415Z",
+      "status": "read"
+    },
+    {
+      "url": "https://promo.fundednext.com/futures-flex-challenge",
+      "sourceType": "official",
+      "title": "FundedNext Futures Flex Challenge | Start at $74.99",
+      "description": "FundedNext Futures Flex Challenge | Start at $74.99 Futures Start Flex from $74.99 FundedNext Futures Flex Challenge Futures Flex Challenge Lower targets. Lowest entry. The lowest profit targets across FundedNext Futures. No daily loss limit, no buffer rule. After you pass, no consistency rule in your FundedNext Account. Start Flex from $74.99 View rules Save up to 47% with code FNFLEX Profit target From $2,500 Daily loss limit None Buffer rule None Reward share 95% How Flex works Lower entry, easier path to funding. End-of-day trailing drawdown only. No time limit. Five reward journeys from one FundedNext Account. 95% Keep 95% of your rewards The highest reward share across FundedNext Futures plans, paid out every 5 days once you're eligible. $74.99 Lowest entry price on Futures One-time challenge fee. No recurring charges. Resets from $82.99 if you need another shot. No daily loss limit Trade your plan without a daily cap. Only the EOD trailing max loss applies. Rewards every 5 days Request a reward after 5 benchmark days and $500 profit in the cycle. Five reward journeys Earn up to five rewards from one account, then enter the live funding review pool. STEP 01 Pass the Challenge Hit the profit target with no daily loss limit and no buffer. 40% consistency applies in the Challenge only. STEP 02 Get your FundedNext Account No consistency rule after you pass. Same contract limits, same EOD trailing drawdown. STEP 03 Collect your rewards 95% reward share, paid every 5 days. Complete all five journeys to qualify for live funding review. Pick your account Three sizes. One-time fee. Launch pricing applies to your first two accounts with code FNFLEX . Account $50K Popular $74.99 $141.99 Account $100K $144.99 $273.99 Account $150K $259.99 $490.99 One-time fee, no subscription No time limit to pass News trading allowed 24/7 support, ~60 sec replies Flex $50K 47% OFF $74.99 $141.99 With code FNFLEX · one-time fee Challenge rules Funded & reward Profit target $2,500 Max loss",
+      "readAt": "2026-12-03T10:45:34.996Z",
+      "status": "read"
+    },
+    {
+      "url": "https://helpfutures.fundednext.com/en/articles/15053874-what-are-the-available-account-sizes-and-their-prices-in-fundednext-futures",
+      "sourceType": "official",
+      "title": "What are the available Account sizes and their Prices in FundedNext Futures? | FundedNext Futures Help Center",
+      "description": "What are the available Account sizes and their Prices in FundedNext Futures? | FundedNext Futures Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name &quot;Inter&quot;. This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content What are the available Account sizes and their Prices in FundedNext Futures? September 25, 2026 Table of contents TL;DR: FundedNext Futures offers multiple account sizes across different challenge models, including $25K, $50K, $100K, and $150K accounts. Pricing varies depending on the selected challenge type — Rapid Pro and Daily, Legacy, or Flex —with each model offering different trading conditions, rules, and features. The Flex Account also includes a 95% Reward Share for traders seeking higher profit potential. 1. Rapid Pro and Daily Challenge The FundedNext Futures Rapid Pro & Daily Challenge is designed for traders who want speed and flexibility in a single challenge, with a fast one-day pass, an End-of-Day trailing drawdown, and two selectable paths — Rapid Pro and Rapid Daily. The Rapid Challenge is available in multiple account sizes, allowing traders to choose the path and model that best suit their trading style and risk management preferences. Account Model Account Size Base Price Offer Price Rapid Pro + Add-On + Offer Price Rapid Pro and Daily $25K $159.98 $79.99 $59.99 Rapid Pro and Daily $50K $299.98 $169.99 $129.99 Rapid Pro and Daily $100K $499.98 $279.99 $229.99 2. Flex Challenge The FundedNext Futures Flex Challenge is designed for traders who prefer more adaptable trading conditions with a low profit target , flexible trailing drawdown , and features like the 95% Reward Share . The Flex Challenge is available in multiple account sizes, allowing traders to choose a model that best suits their trading style and risk management preferences. Account Model Account Size Base Price First 2 Purchases 3rd purchase onwards Flex $50K $133.99 $69.99 $79.99",
+      "readAt": "2026-12-03T10:42:56.725Z",
+      "status": "read"
+    },
+    {
+      "url": "https://ftmo.com/en/futures/comparison-table/",
+      "sourceType": "official",
+      "title": "Comparison Table | FTMO.com",
+      "description": "Comparison Table | FTMO.com { document.body.classList.toggle('no-scroll', value); }); // Set scroll to true when we are scrolled 5.2% of viewport height on mobile or 6% on desktop. // Scroll variable is used to change navbar background from transparent to solid when scrolling. const checkScroll = () => { const isMobile = window.innerWidth threshold; }; checkScroll(); window.addEventListener('scroll', checkScroll); } }\" @keydown.escape.prevent.stop=\" if (menuOpen || activeItem) { activeItem = null; menuOpen = false; } \" > { document.getElementById('first-mega-item-cfd')?.focus() })\" @blur=\"hoveredItem = null\" :class=\"{ 'bg-background-hover': hoveredItem === 'cfd' || activeItem === 'cfd', 'text-content-primary': hoveredItem === 'cfd' || activeItem === 'cfd' || hoveredItem === null && !menuOpen, 'text-gray-400': (hoveredItem !== null && hoveredItem !== 'cfd' && (activeItem === 'cfd' ? false : true)) || (menuOpen && hoveredItem === null && (activeItem === 'cfd' ? false : true)) }\" class=\"flex items-center gap-1.5 py-3 px-2 xl:px-3 transition-colors duration-200 rounded-lg focus:outline-none\"> CFD { document.getElementById('first-mega-item-futures')?.focus() })\" @blur=\"hoveredItem = null\" :class=\"{ 'bg-background-hover': hoveredItem === 'futures' || activeItem === 'futures', 'text-content-primary': hoveredItem === 'futures' || activeItem === 'futures' || hoveredItem === null && !menuOpen, 'text-gray-400': (hoveredItem !== null && hoveredItem !== 'futures' && (activeItem === 'futures' ? false : true)) || (menuOpen && hoveredItem === null && (activeItem === 'futures' ? false : true)) }\" class=\"flex items-center gap-1.5 py-3 px-2 xl:px-3 transition-colors duration-200 rounded-lg focus:outline-none\"> New Futures { document.getElementById('first-mega-item-trading')?.focus() })\" @blur=\"hoveredItem = null\" :class=\"{ 'bg-background-hover': hoveredItem === 'trading' || activeItem === 'trading', 'text-content-primary': hoveredItem === 'trading' || activeItem === 'trading' || hover",
+      "readAt": "2026-12-03T10:42:56.058Z",
+      "status": "read"
+    },
+    {
+      "url": "https://phidiaspropfirm.com/rules",
+      "sourceType": "official",
+      "title": "All Our Rules | Phidias Propfirm",
+      "description": "All Our Rules | Phidias Propfirm Skip to content Up to 60% off evaluations Limited time PHIDIAS How It Works Accounts Rules Resources FAQ Contact Support Blog Discord Sign In Get Funded How It Works Accounts Rules FAQ Contact Support Blog Discord Sign In Get Funded THE PHIDIAS PROPFIRM RULES Our rules will never be a problem, they are designed to be selective, never punitive! &times; All Express to Live Fundamental Premium Challenge Table of Contents Getting Started Foreword How It Works General Rules Risk & Drawdown EOD Rules Overnight & Over-Week Trading Hours Trading Rules News Trading Commissions Authorized Products Consistency Policy 30% Consistency Rule Payouts & Withdrawals Withdrawal Rules Activation Fees Phidias Wallet Account Types Express to Live Fundamental Premium 10K Challenge ELITE & MASTER LIVE Account Limits & Copy Trading Policies Country Restrictions Refund Policy Market Data Getting Started 1 Foreword All Accounts At Phidias Propfirm, we firmly believe in your autonomy when it comes to trading. Your trading style is an expression of your personality and your strategy, and we are here to support you without hindrance. Whether you prefer scalping, intraday or swing trading, you have carte blanche as long as your trading is legitimate, in phase with market conditions, and we can replicate your trades on our corporate accounts. You can trade a wide range of instruments and assets, from Forex to Indices, commodities, rates, and Cryptocurrencies. You will find a complete list of available symbols in the Authorized Products section below. Trading Styles Scalping, Intraday, Swing Your Freedom Trade any style, any authorized instrument We encourage all our traders to avoid gambling practices unrelated to trading. In case of intentional or repetitive non-conforming behavior on one or more accounts, we reserve the right to take measures to reduce risks, ranging from removing conflicting positions to rebalancing the account, reducing contracts or closing the",
+      "readAt": "2026-12-03T10:45:35.879Z",
+      "status": "read"
+    },
+    {
+      "url": "https://phidiaspropfirm.com/accounts",
+      "sourceType": "official",
+      "title": "Our Funded Account Trading | Phidias Propfirm",
+      "description": "Our Funded Account Trading | Phidias Propfirm Skip to content Up to 60% off evaluations Limited time PHIDIAS How It Works Accounts Rules Resources FAQ Contact Support Blog Discord Sign In Get Funded How It Works Accounts Rules FAQ Contact Support Blog Discord Sign In Get Funded Accounts Choose Your Trading Account Pick your type, size, and platform. Every rule visible before you buy. Account Type Account Size Platform How You Pay Monthly Lower upfront. Activation fee on pass. One-Time Payment Best Value One payment. No fees. Done. 25K Express to Live Fastest Path to Funded $55 one-time $277 without code Save 80% Rithmic Activation Fee $149 $0 Rules change once you pass. Compare both phases: Evaluation After You Pass The rules you trade with now $500 Drawdown $1,500 Profit Target 0 Min. Days 2 / 20 Max Minis / Micros Get Funded Now Discount code this.classList.remove('copied'),1800)\" data-code=\"PHIDIAS80\"> PHIDIAS80 $15M+ Paid to Traders Every dollar verified. 30min Avg Payout Speed 90% processed under 30 minutes. $55 Starting Price One-time. No monthly fees. 0 Payouts Denied Not one. Ever. Details Everything You Need to Know Select an account type below to see full specs, rules, and the path to a LIVE funded account. Compare Same Firm. Different Styles. See how Express to Live, Fundamental, and Premium accounts differ at a glance. Platforms Three Platforms. Your Choice. Each platform serves different trader needs. Pick the one that fits your style. Rithmic Best for scalpers Ultra-low latency execution Institutional-grade data feeds Best for custom indicators Desktop only (Windows preferred) TradingView requires workarounds No built-in trade copier Tradovate Best for TradingView users & multi-device Native TradingView integration Any device: web, mobile, desktop Full Mac & iOS + Android support Built-in trade copier Real-time execution Intuitive, modern UI DeepCharts Best for orderflow & data-driven traders Advanced orderflow tools Web-based, any browser Built-in tra",
+      "readAt": "2026-12-03T10:41:33.598Z",
+      "status": "read"
+    },
+    {
+      "url": "https://the5ers.com/futures/",
+      "sourceType": "official",
+      "title": "Futures - The5ers | The5ers",
+      "description": "Futures - The5ers | The5ers Own Your Future Be the 5% Step out of the retail crowd and qualify for a prop account of up to $500K. See programs 80% Profit split $500K Max buying power NEWS Fully allowed FEE BACK With your 3rd payout Programs Start your Journey DayTrade Swing Compare all programs Open and close positions within the same session. Positions are closed before the market close — no overnight exposure, and weekend holding doesn’t apply. DayTrade Popular $50K Evaluation Phase Pro Stage $3,000 $2,000 $2,000 $2,000 EOD EOD x 40% 5 days, $150 5 days, $150 x $1,250 ✓ ✓ x 5 $97 One-Time Refunded on your 3rd payout Loading... DayTrade $25K Evaluation Phase Pro Stage $1,500 $1,000 $1,000 $1,000 EOD EOD x 40% 5 days, $100 5 days, $100 x $600 ✓ ✓ x 5 $57 One-Time Refunded on your 3rd payout Loading... Profit Target Max Loss Limit Drawdown Type Consistency Per Day Qualifying Days Daily Pause Scaling Payouts Maximum Payouts DayTrade Popular $50K Evaluation Phase Pro Stage Profit Target $3,000 $2,000 Max Loss Limit $2,000 $2,000 Drawdown Type EOD EOD Consistency Per Day x 40% Qualifying Days 5 days, $150 5 days, $150 Daily Pause x $1,250 Scaling Payouts ✓ ✓ Maximum Payouts x 5 $97 One-Time Refunded on your 3rd payout Loading... DayTrade $25K Evaluation Phase Pro Stage Profit Target $1,500 $1,000 Max Loss Limit $1,000 $1,000 Drawdown Type EOD EOD Consistency Per Day x 40% Qualifying Days 5 days, $100 5 days, $100 Daily Pause x $600 Scaling Payouts ✓ ✓ Maximum Payouts x 5 $57 One-Time Refunded on your 3rd payout Loading... More then a prop firm Learn the Craft Get access to our EDGEucation resources, and join a global community that shares your passion. Explore Academy Join the Community Hear From the Community Trustpilot Member interviews Member interviews Payouts Trustpilot reviews Rohit Kumar Interview with a trader who withdrew $35,000 Watch Now! Interview with a trader who withdrew $35,000 Carlos Garabito Interview with a trader who withdrew $9,000 Watch Now! Interv",
+      "readAt": "2026-12-03T10:42:56.160Z",
+      "status": "read"
+    },
+    {
+      "url": "https://toponefutures.com/",
+      "sourceType": "official",
+      "title": "Top One Futures",
+      "description": "Top One Futures × Get up to 55% OFF when bundling 5+ Ignite Accounts w. code: XMAS Get up to 55% OFF when bundling 5+ Ignite Accounts w. code: Get up to 55% OFF when bundling 5+ Ignite Accounts w. code: Get up to 55% OFF when bundling 5+ Ignite Accounts w. code: Get up to 55% OFF when bundling 5+ Ignite Accounts w. code: Get up to 55% OFF when bundling 5+ Ignite Accounts w. code: Get up to 55% OFF when bundling 5+ Ignite Accounts w. code: Get up to 55% OFF when bundling 5+ Ignite Accounts w. code: Get up to 55% OFF when bundling 5+ Ignite Accounts w. code: Get up to 55% OFF when bundling 5+ Ignite Accounts w. code: Get up to 55% OFF when bundling 5+ Ignite Accounts w. code: Launchpad CFDs FAQs EN EN PT JA Log in EN Start trading now Select your preferred language English (Current) Portuguese (Current) Japanese (Current) Log in Start trading now NEW Elite Access Just $39 each Pass in One Day Lowest cost when buying 2+ Unlimited $35 resets Limited time offer Copy trade up to 20 accounts 25% OFF activation feees + static drawdown Elite Access now with a 6% 4% profit target Pay after passing - activation fee only No Consistency on Evaluation Lowest all-in cost for a prop evaluation - Industry wide Get started for only $39 Buy 1, Get 1 FREE with Code: XMAS Excellent (5,000+ reviews) on Top Rated Futures Firm Trade Today. Get Paid Tomorrow. 5,000+ 5-Star Reviews 24/7 Support &lt; 60 second support times &lt; 12 Hour average payout times Trade up to $3M in simulated funds. Daily Payouts, 20 Account Copy Trading 2.0 , and the lowest price Instant Funding all available at Top One Futures. ELITE ACCESS EXCLUSIVE Start trading now Buy 1 Elite Access, Get 1 FREE XMAS Copy Trade up to 20 Accounts Start for just $39 Get 50% OFF Ignite XMAS DECEMBER DEALS ✦ ✦ ✦ ✦ ✦ UP TO 55% OFF DECEMBER DEALS Happy Holidays from Top One Futures Receive the gift of huge deals all December long! 50% OFF Ignite 45% OFF Elite Daily Up to 40% OFF Instant Sim Funding Elite Access BOGO Start now Choose ",
+      "readAt": "2026-12-03T10:41:33.906Z",
+      "status": "read"
+    },
+    {
+      "url": "https://tradeday.com/",
+      "sourceType": "official",
+      "title": "TradeDay 2.0 | Futures Prop Trading & Funded Trader Accounts",
+      "description": "TradeDay 2.0 | Futures Prop Trading & Funded Trader Accounts NEW No subscription required - one-time fee only Sale Extended 60% off + no activation fee 00d 00h 00m 00s Use code SALE60 2027-01-01 6:00 About Us How It Works Pricing Blog FAQs Contact Log In Get Funded English Português (Brasil) WE FUND FUTURES TRADERS Established 2020. Trusted by traders worldwide. No subscriptions. 60% off - accounts from $39! Get Funded Now $15M+ Verified Payouts 1000s of Funded Traders 6+ Years in Operation 15,000+ Trader Community Excellent Based on 1000s of reviews 4.6 4.6 4.8 Trade up to 10 accounts Accounts from $39 What&#x27;s New? Why us WHAT MAKES TRADEDAY DIFFERENT? Since 2020, TradeDay has funded futures traders worldwide, paying out millions through a transparent, trader-first model. Day-One Payouts Multiple accounts Trusted since 2020 Flexible drawdown options Over $15 million in Verified Payouts Payout Certificate Heather $13,207 Payout Certificate Shahmir $18,832 Payout Certificate Brian $12,326 Payout Certificate Brandon $5,369 Payout Certificate Kou $64,317 Payout Certificate Jose $3,752 Payout Certificate Wilson $25,827 Payout Certificate Michael $1,436 Payout Certificate Cristian $783 Payout Certificate Josh $1,832 Payout Certificate Heather $13,207 Payout Certificate Shahmir $18,832 Payout Certificate Brian $12,326 Payout Certificate Brandon $5,369 Payout Certificate Kou $64,317 Payout Certificate Jose $3,752 Payout Certificate Wilson $25,827 Payout Certificate Michael $1,436 Payout Certificate Cristian $783 Payout Certificate Josh $1,832 Pricing Simple pricing. No hidden fees. 60% off! BUILD YOUR ACCOUNT Daily payouts True Day-One Payouts - No buffer Pass in 3 days Fastest route to funded Tradovate / Rithmic Intraday End of Day Thank you! Your submission has been received! Oops! Something went wrong while submitting the form. New Intraday 25k $ 99 $ 39 one-time fee Profit Target $1,500 Trailing Max Drawdown $1,000 (calculated Intraday) Position Limits - 2 Contract",
+      "readAt": "2026-12-03T10:41:33.616Z",
+      "status": "read"
+    },
+    {
+      "url": "https://uprofit.com/",
+      "sourceType": "official",
+      "title": "Funding Since 2019 | UProfit — UProfit",
+      "description": "Funding Since 2019 | UProfit — UProfit 🟡 DAY 2.0 · 40% OFF automatic · $0 activation fee 🟡 DAY 2.0 · 40% OFF automatic · $0 activation fee 🟡 DAY 2.0 · 40% OFF automatic · $0 activation fee 🟡 DAY 2.0 · 40% OFF automatic · $0 activation fee 🟡 DAY 2.0 · 40% OFF automatic · $0 activation fee 🟡 DAY 2.0 · 40% OFF automatic · $0 activation fee 🟡 DAY 2.0 · 40% OFF automatic · $0 activation fee 🟡 DAY 2.0 · 40% OFF automatic · $0 activation fee Our way DAY Program 2.0 Platforms Help Blog English en English French Spanish Portugese Sign in Sign in Sign up for free Our way DAY Program 2.0 Platforms Help Blog Terms & Conditions Privacy policy Cookie Notice English en English French Spanish Portugese Sign in Sign in Sign up for free Our way DAY Program 2.0 Platforms Help Blog English en English French Spanish Portugese Sign in Sign in Sign up for free Your evaluation from $29! Funding Since 2019 Trade Futures with Firm-Backed Capital Sharpen your intraday Futures strategy in a risk-free SIM environment—then unlock real capital. Start your evaluation today, hit your targets, and monetize your strategy. A clear learning path to funding. Start Your Evaluation from $29 Target $1,500 $ 500 ( 0.5 %) Today Ready to Level Up Your Trading? 60K Virtual Live accounts since 2019 13,445 Approved payout requests since 2019 $ 1,400 Average payout Why Choose Uprofit’s Funded Trading Account? No Personal Funds at Risk. Live dashboard so you always know where you stand. Fast Payouts with no hidden fees. 24/7 Support at your fingertips. Mobile platform for Tradingview and Tradoverse Start Your Evaluation from $29 Trade on trusted platforms Day Soft Day Soft Day Flex 50 K $ 130 $ 78 / Month Trade with Get started $3,000 Profit target $1,100 Daily loss limit 50 % Consistency 3 Contracts (max) $2,000 Drawdown 100 K $ 193 $ 116 / Month Trade with Get started $6,000 Profit target $2,200 Daily loss limit 50 % Consistency 6 Contracts (max) $3,000 Drawdown 150 K $ 327 $ 196 / Month Trade with Get s",
+      "readAt": "2026-12-03T10:41:33.487Z",
+      "status": "read"
     }
   ],
   "attempts": [
@@ -21851,5 +24432,5 @@
     "removedSources": 0,
     "policy": "Identità della società e settore prop trading; domini ufficiali distinti dagli omonimi"
   },
-  "lastSuccessAt": "2026-12-03T08:37:33.808Z"
+  "lastSuccessAt": "2026-12-03T10:51:09.137Z"
 }
