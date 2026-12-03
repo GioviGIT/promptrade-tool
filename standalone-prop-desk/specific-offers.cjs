@@ -1,0 +1,26 @@
+'use strict';
+const N=require('./network.cjs'),P=require('./public-data.cjs'),round=n=>Math.round(n*100)/100;
+function parse(doc,firm,record){let u;try{u=new URL(doc.url);}catch{return [];}const text=N.plain(doc.html||''),out=[],make=(plan,suffix)=>({id:(firm.companyKey||firm.id)+'-specific-'+suffix,company:firm.name,companyKey:firm.companyKey||firm.id,plan,size:50000,observations:[],signals:[]}),add=(p,field,value,evidence,extra={})=>p.observations.push(record(p,doc,field,value,evidence,{sourceName:(firm.name+' Futures / '+p.plan+' | '+(doc.title||u.hostname)).slice(0,180),...extra}));
+ if(u.hostname==='blueguardian.com'&&u.pathname==='/home')for(const chunk of [doc.html||'',...P.nextChunks(doc.html||'')]){
+  const t=chunk.replace(/\\"/g,'"'),m=t.match(/"labsDrops"\s*:\s*/);if(!m)continue;let drops;try{drops=P.literalAt(t,m.index+m[0].length).value;}catch{continue;}
+  for(const d of drops.filter(d=>d.name==='Instant Reserve 50K'&&d.market==='futures'&&d.status==='live'&&d.isActive&&d.live?.price>0)){
+   const p=make('Instant Reserve 50K','instant-reserve'),price=d.live.price,coupon=d.planSelector?.coupon?.code||'',proof=JSON.stringify({market:'futures',plan:p.plan,size:50000,price,listPrice:d.live.listPrice,coupon});
+   add(p,'price',price,proof,{conditions:{customer:'unknown',billing:'once'},checks:['Prezzo pubblicato nei dati live; il codice indicato nella scheda non è associato in modo coerente a questo importo. Coupon non confermato']});if(d.live.listPrice>0)add(p,'listPrice',d.live.listPrice,proof);if(coupon)add(p,'couponReference',coupon,proof,{association:'ambiguous',checks:['Codice presente nella scheda, ma percentuale e prezzo live non coincidono: non usarlo per calcolare il costo']});add(p,'billing','once','Instant Reserve 50K / per account one-time');add(p,'days',0,'Instant Reserve 50K / Skip evaluation. Funded from day one');
+   const rules=d.planSelector?.rewardRules||[],days=rules.find(r=>r.label==='Minimum Trading Days');if(/^\d+$/.test(days?.value||''))add(p,'fundedDays',+days.value,'Instant Reserve payout: Minimum Trading Days '+days.value+'; '+days.tooltip);const loss=d.planSelector?.accountRules?.find(r=>r.label==='Max Loss');if(/EOD/.test(loss?.value||''))add(p,'drawdown','EOD','Instant Reserve Max Loss: '+loss.value);if(d.planSelector?.maxPerTrader>0)add(p,'capacity',d.planSelector.maxPerTrader,'Instant Reserve max funded accounts per trader: '+d.planSelector.maxPerTrader);
+   const size=d.planSelector?.bundleMinUnits,discount=d.planSelector?.bundleDiscountPercent;if(size===5&&discount>0&&discount<100&&/5% off 5 accounts/.test(d.live.purchaseNote||''))add(p,'bundle',{size,total:round(price*size*(1-discount/100))},'Instant Reserve: '+d.live.purchaseNote+' / 5 × $'+price+' less '+discount+'%',{checks:['Bundle applicato al prezzo pubblicato, senza sommare di nuovo BG25']});out.push(p);
+  }
+  if(out.length)break;
+ }
+ if(u.hostname==='futureify.com'&&u.pathname==='/'){
+  const m=text.match(/Flex POPULAR \$(\d+\.\d+) \$(\d+) For \$50K account (\d+)% off with code ([A-Z0-9]+) Copied!\s*Bundle of 5: \$(\d+\.\d+) each account/);
+  if(m){const p=make('Flex 50K','flex'),proof='Futureify Futures Flex 50K / price $'+m[1]+' / list $'+m[2]+' / code '+m[4];add(p,'price',+m[1],proof,{coupon:m[4],conditions:{customer:'unknown',billing:'once'},checks:['Versione Flex base; add-on non inclusi. Non usare WELCOME40 su tutti i conti']});add(p,'listPrice',+m[2],proof);add(p,'coupon',m[4],proof);add(p,'bundle',{size:5,total:round(+m[5]*5)},'Futureify Flex 50K Bundle of 5: $'+m[5]+' each account',{checks:['Prezzo del bundle pubblicato; non sommare di nuovo DEC35']});add(p,'billing','once','Futureify Flex one-time fee');if(/Activation Fee None/.test(text))add(p,'activation',0,'Futureify Flex Activation Fee None');if(/Consistency Rule 50%/.test(text))add(p,'evaluationConsistency',50,'Futureify Flex evaluation Consistency Rule 50%');if(/Payout Frequency Every 5 winning days/.test(text))add(p,'fundedDays',5,'Futureify Flex Payout Frequency Every 5 winning days');out.push(p);}
+ }
+ if(u.hostname==='thetrustedprop.com'&&u.pathname==='/checkout/halcyon-trader-funding'){
+  const m=text.match(/Deal Summary Firm Halcyon Trader Funding Challenge 50k Prime \(EOD\) Account Size\s*\$50K Original Price\s*\$(\d+(?:\.\d+)?) Discount[^]*?Total\s*\$(\d+(?:\.\d+)?) Coupon Code\s*([A-Z0-9]+)/i);if(m){const p=make('Prime 50K','prime-base');p.option='activation-unspecified';add(p,'price',+m[2],'Halcyon Futures Prime 50K base evaluation price $'+m[2]+' / coupon '+m[3],{association:'ambiguous',conditions:{customer:'unknown'},checks:['La fonte non identifica l’opzione di attivazione: importo non utilizzabile come prezzo della configurazione']});add(p,'coupon',m[3],m[0]);out.push(p);}
+ }
+ if(u.hostname==='halcyontraderfunding.kb.help'&&u.pathname==='/halcyon-prime-accounts/'){
+  const m=text.match(/minimum of three \(3\) trading days to pass under standard conditions/i);if(m){const p=make('Prime 50K','prime-base');p.option='activation-unspecified';add(p,'days',3,'Halcyon Prime base evaluation: '+m[0]);if(/End-of-Day drawdown/.test(text))add(p,'drawdown','EOD','Halcyon Prime base End-of-Day drawdown');out.push(p);}
+ }
+ return out;
+}
+module.exports={parse};

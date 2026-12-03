@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
   "runSummary": {
-    "read": 184,
-    "errors": 26,
-    "plans": 15
+    "type": "targeted",
+    "note": "Verifica mirata Instant Reserve, Futureify e Halcyon; normalizzazione alias e rimozione voci non commerciali. Nessun aggiornamento delle date delle fonti non lette.",
+    "sourcesRead": 4
   },
-  "checkedAt": "2026-12-03T12:03:41.166Z",
+  "checkedAt": "2026-12-03T21:48:32.911Z",
   "targets": [
     {
       "id": "lucid",
@@ -19705,6 +19705,580 @@
       ],
       "signals": [],
       "entityType": "plan"
+    },
+    {
+      "id": "blueguardian-specific-instant-reserve",
+      "company": "Blue Guardian Futures",
+      "companyKey": "blueguardian",
+      "plan": "Instant Reserve 50K",
+      "size": 50000,
+      "observations": [
+        {
+          "field": "price",
+          "value": 399,
+          "company": "Blue Guardian Futures",
+          "plan": "Instant Reserve 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian Futures Futures / Instant Reserve 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "{\"market\":\"futures\",\"plan\":\"Instant Reserve 50K\",\"size\":50000,\"price\":399,\"listPrice\":570,\"coupon\":\"BG25\"}",
+          "association": "matched",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown",
+            "billing": "once"
+          },
+          "checks": [
+            "Prezzo pubblicato nei dati live; il codice indicato nella scheda non è associato in modo coerente a questo importo. Coupon non confermato"
+          ],
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "listPrice",
+          "value": 570,
+          "company": "Blue Guardian Futures",
+          "plan": "Instant Reserve 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian Futures Futures / Instant Reserve 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "{\"market\":\"futures\",\"plan\":\"Instant Reserve 50K\",\"size\":50000,\"price\":399,\"listPrice\":570,\"coupon\":\"BG25\"}",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "couponReference",
+          "value": "BG25",
+          "company": "Blue Guardian Futures",
+          "plan": "Instant Reserve 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian Futures Futures / Instant Reserve 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "{\"market\":\"futures\",\"plan\":\"Instant Reserve 50K\",\"size\":50000,\"price\":399,\"listPrice\":570,\"coupon\":\"BG25\"}",
+          "association": "ambiguous",
+          "status": "pending",
+          "checks": [
+            "Codice presente nella scheda, ma percentuale e prezzo live non coincidono: non usarlo per calcolare il costo"
+          ],
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "billing",
+          "value": "once",
+          "company": "Blue Guardian Futures",
+          "plan": "Instant Reserve 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian Futures Futures / Instant Reserve 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Instant Reserve 50K / per account one-time",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "days",
+          "value": 0,
+          "company": "Blue Guardian Futures",
+          "plan": "Instant Reserve 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian Futures Futures / Instant Reserve 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Instant Reserve 50K / Skip evaluation. Funded from day one",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "fundedDays",
+          "value": 7,
+          "company": "Blue Guardian Futures",
+          "plan": "Instant Reserve 50K",
+          "size": 50000,
+          "phase": "funded",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian Futures Futures / Instant Reserve 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Instant Reserve payout: Minimum Trading Days 7; You need 7 qualifying days before requesting a payout. A day qualifies when you make over $250 profit.",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "drawdown",
+          "value": "EOD",
+          "company": "Blue Guardian Futures",
+          "plan": "Instant Reserve 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian Futures Futures / Instant Reserve 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Instant Reserve Max Loss: $$2,500 EOD Trailing",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "capacity",
+          "value": 5,
+          "company": "Blue Guardian Futures",
+          "plan": "Instant Reserve 50K",
+          "size": 50000,
+          "phase": "funded",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian Futures Futures / Instant Reserve 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Instant Reserve max funded accounts per trader: 5",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "bundle",
+          "value": {
+            "size": 5,
+            "total": 1895.25
+          },
+          "company": "Blue Guardian Futures",
+          "plan": "Instant Reserve 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian Futures Futures / Instant Reserve 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Instant Reserve: 5% off 5 accounts · Available for a limited time / 5 × $399 less 5%",
+          "association": "matched",
+          "status": "pending",
+          "checks": [
+            "Bundle applicato al prezzo pubblicato, senza sommare di nuovo BG25"
+          ],
+          "quality": {
+            "ok": true
+          }
+        }
+      ],
+      "signals": [],
+      "entityType": "plan"
+    },
+    {
+      "id": "fxify-specific-flex",
+      "company": "Futureify (FXIFY Futures)",
+      "companyKey": "fxify",
+      "plan": "Flex 50K",
+      "size": 50000,
+      "observations": [
+        {
+          "field": "price",
+          "value": 116.35,
+          "company": "Futureify (FXIFY Futures)",
+          "plan": "Flex 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://futureify.com/",
+          "sourceName": "Futureify (FXIFY Futures) Futures / Flex 50K | Trusted Futures Prop Firm for Traders Worldwide | Futureify",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T21:35:00.649Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Futureify Futures Flex 50K / price $116.35 / list $179 / code DEC35",
+          "association": "matched",
+          "status": "pending",
+          "coupon": "DEC35",
+          "conditions": {
+            "customer": "unknown",
+            "billing": "once"
+          },
+          "checks": [
+            "Versione Flex base; add-on non inclusi. Non usare WELCOME40 su tutti i conti"
+          ],
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "listPrice",
+          "value": 179,
+          "company": "Futureify (FXIFY Futures)",
+          "plan": "Flex 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://futureify.com/",
+          "sourceName": "Futureify (FXIFY Futures) Futures / Flex 50K | Trusted Futures Prop Firm for Traders Worldwide | Futureify",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T21:35:00.649Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Futureify Futures Flex 50K / price $116.35 / list $179 / code DEC35",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "coupon",
+          "value": "DEC35",
+          "company": "Futureify (FXIFY Futures)",
+          "plan": "Flex 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://futureify.com/",
+          "sourceName": "Futureify (FXIFY Futures) Futures / Flex 50K | Trusted Futures Prop Firm for Traders Worldwide | Futureify",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T21:35:00.649Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Futureify Futures Flex 50K / price $116.35 / list $179 / code DEC35",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "bundle",
+          "value": {
+            "size": 5,
+            "total": 492.25
+          },
+          "company": "Futureify (FXIFY Futures)",
+          "plan": "Flex 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://futureify.com/",
+          "sourceName": "Futureify (FXIFY Futures) Futures / Flex 50K | Trusted Futures Prop Firm for Traders Worldwide | Futureify",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T21:35:00.649Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Futureify Flex 50K Bundle of 5: $98.45 each account",
+          "association": "matched",
+          "status": "pending",
+          "checks": [
+            "Prezzo del bundle pubblicato; non sommare di nuovo DEC35"
+          ],
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "billing",
+          "value": "once",
+          "company": "Futureify (FXIFY Futures)",
+          "plan": "Flex 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://futureify.com/",
+          "sourceName": "Futureify (FXIFY Futures) Futures / Flex 50K | Trusted Futures Prop Firm for Traders Worldwide | Futureify",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T21:35:00.649Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Futureify Flex one-time fee",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "activation",
+          "value": 0,
+          "company": "Futureify (FXIFY Futures)",
+          "plan": "Flex 50K",
+          "size": 50000,
+          "phase": "funded",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://futureify.com/",
+          "sourceName": "Futureify (FXIFY Futures) Futures / Flex 50K | Trusted Futures Prop Firm for Traders Worldwide | Futureify",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T21:35:00.649Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Futureify Flex Activation Fee None",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "evaluationConsistency",
+          "value": 50,
+          "company": "Futureify (FXIFY Futures)",
+          "plan": "Flex 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://futureify.com/",
+          "sourceName": "Futureify (FXIFY Futures) Futures / Flex 50K | Trusted Futures Prop Firm for Traders Worldwide | Futureify",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T21:35:00.649Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Futureify Flex evaluation Consistency Rule 50%",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "fundedDays",
+          "value": 5,
+          "company": "Futureify (FXIFY Futures)",
+          "plan": "Flex 50K",
+          "size": 50000,
+          "phase": "funded",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://futureify.com/",
+          "sourceName": "Futureify (FXIFY Futures) Futures / Flex 50K | Trusted Futures Prop Firm for Traders Worldwide | Futureify",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T21:35:00.649Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Futureify Flex Payout Frequency Every 5 winning days",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        }
+      ],
+      "signals": [],
+      "entityType": "plan"
+    },
+    {
+      "id": "halcyon-specific-prime-base",
+      "company": "Halcyon Trader Funding",
+      "companyKey": "halcyon",
+      "plan": "Prime 50K",
+      "size": 50000,
+      "observations": [
+        {
+          "field": "price",
+          "value": 118.04,
+          "company": "Halcyon Trader Funding",
+          "plan": "Prime 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://thetrustedprop.com/checkout/halcyon-trader-funding?accountSize=50000&challenge=prime-challenge",
+          "sourceName": "Halcyon Trader Funding Futures / Prime 50K | Halcyon Trader Funding Discount Code 48% OFF | TheTrustedProp",
+          "sourceType": "secondary",
+          "method": "http",
+          "consultedAt": "2026-12-03T08:20:06.454Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Halcyon Futures Prime 50K base evaluation price $118.04 / coupon TRUSTED",
+          "association": "ambiguous",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown"
+          },
+          "checks": [
+            "La fonte non identifica l’opzione di attivazione: importo non utilizzabile come prezzo della configurazione"
+          ],
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "coupon",
+          "value": "TRUSTED",
+          "company": "Halcyon Trader Funding",
+          "plan": "Prime 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://thetrustedprop.com/checkout/halcyon-trader-funding?accountSize=50000&challenge=prime-challenge",
+          "sourceName": "Halcyon Trader Funding Futures / Prime 50K | Halcyon Trader Funding Discount Code 48% OFF | TheTrustedProp",
+          "sourceType": "secondary",
+          "method": "http",
+          "consultedAt": "2026-12-03T08:20:06.454Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Deal Summary Firm Halcyon Trader Funding Challenge 50k Prime (EOD) Account Size $50K Original Price $227 Discount (48%) -$108.96 Total $118.04 Coupon Code TRUSTED",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "days",
+          "value": 3,
+          "company": "Halcyon Trader Funding",
+          "plan": "Prime 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://halcyontraderfunding.kb.help/halcyon-prime-accounts/",
+          "sourceName": "Halcyon Trader Funding Futures / Prime 50K | Halcyon Prime Accounts | Halcyon Trader Funding LLC Help Center",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T08:20:05.676Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Halcyon Prime base evaluation: minimum of three (3) trading days to pass under standard conditions",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "drawdown",
+          "value": "EOD",
+          "company": "Halcyon Trader Funding",
+          "plan": "Prime 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://halcyontraderfunding.kb.help/halcyon-prime-accounts/",
+          "sourceName": "Halcyon Trader Funding Futures / Prime 50K | Halcyon Prime Accounts | Halcyon Trader Funding LLC Help Center",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-03T08:20:05.676Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Halcyon Prime base End-of-Day drawdown",
+          "association": "matched",
+          "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        }
+      ],
+      "signals": [],
+      "option": "activation-unspecified",
+      "entityType": "plan"
     }
   ],
   "sources": [
@@ -22599,28 +23173,6 @@
       "method": "http"
     },
     {
-      "url": "https://hub.the5ers.com/en/go/leaderboard",
-      "sourceType": "secondary",
-      "title": "The5ers",
-      "description": "The5ers",
-      "readAt": "2026-12-03T12:03:21.880Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://terminal.the5ers.com/",
-      "sourceType": "secondary",
-      "title": "5ers Trading Platform",
-      "description": "5ers Trading Platform 5ers Trading Platform Loading... Logout Loading TradingView...",
-      "readAt": "2026-12-03T12:03:22.382Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
       "url": "https://lp.the5ers.com/market-masters-2026/",
       "sourceType": "secondary",
       "title": "Market Masters | Free Masterclasses + $13K Cash Prizes",
@@ -22632,17 +23184,6 @@
       "method": "http"
     },
     {
-      "url": "https://app.the5ers.com/",
-      "sourceType": "secondary",
-      "title": "The5ers cTrader | Open Trading Platform",
-      "description": "The5ers cTrader | Open Trading Platform",
-      "readAt": "2026-12-03T12:03:24.141Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
       "url": "https://lp.the5ers.com/",
       "sourceType": "secondary",
       "title": "Careers - The5ers",
@@ -22650,17 +23191,6 @@
       "readAt": "2026-12-03T12:03:24.169Z",
       "publishedAt": "2025-11-02T07:53:51+00:00",
       "contentUpdatedAt": "2026-09-27T07:28:15+00:00",
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://mt5.the5ers.com/terminal",
-      "sourceType": "secondary",
-      "title": "Terminal",
-      "description": "Terminal",
-      "readAt": "2026-12-03T12:03:24.780Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
       "status": "read",
       "method": "http"
     },
@@ -22716,17 +23246,6 @@
       "readAt": "2026-12-03T12:03:28.620Z",
       "publishedAt": "2024-04-26T13:06:08+00:00",
       "contentUpdatedAt": "2026-11-11T09:46:52+00:00",
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://trading.uprofit.com/TradingPlatform",
-      "sourceType": "secondary",
-      "title": "Trading Platform",
-      "description": "Trading Platform {\"BVD\":\"{\\\"version\\\":3,\\\"build\\\":122,\\\"build_version\\\":8,\\\"developer_version\\\":0,\\\"date_day\\\":\\\"7.8.2026\\\",\\\"date_time\\\":\\\"19:49:45\\\",\\\"force_update\\\":false}\",\"lls\":false,\"FLS\":5,\"ER\":-1,\"LST\":null,\"SLL\":true,\"LL\":\"en\"} You need to enable JavaScript in order to visit our site!",
-      "readAt": "2026-12-03T12:03:31.437Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
       "status": "read",
       "method": "http"
     },
@@ -22861,6 +23380,30 @@
       "contentUpdatedAt": "2025-10-28T09:11:55.700Z",
       "status": "read",
       "method": "http"
+    },
+    {
+      "url": "https://blueguardian.com/home?market=futures",
+      "title": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+      "sourceType": "official",
+      "readAt": "2026-12-03T10:41:33.415Z"
+    },
+    {
+      "url": "https://futureify.com/",
+      "title": "Trusted Futures Prop Firm for Traders Worldwide | Futureify",
+      "sourceType": "official",
+      "readAt": "2026-12-03T21:35:00.649Z"
+    },
+    {
+      "url": "https://thetrustedprop.com/checkout/halcyon-trader-funding?accountSize=50000&challenge=prime-challenge",
+      "title": "Halcyon Trader Funding Discount Code 48% OFF | TheTrustedProp",
+      "sourceType": "secondary",
+      "readAt": "2026-12-03T08:20:06.454Z"
+    },
+    {
+      "url": "https://halcyontraderfunding.kb.help/halcyon-prime-accounts/",
+      "title": "Halcyon Prime Accounts | Halcyon Trader Funding LLC Help Center",
+      "sourceType": "official",
+      "readAt": "2026-12-03T08:20:05.676Z"
     }
   ],
   "attempts": [
@@ -25285,22 +25828,6 @@
       "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
     },
     {
-      "source": "https://hub.the5ers.com/en/go/leaderboard",
-      "sourceType": "secondary",
-      "sourceName": "The5ers",
-      "consultedAt": "2026-12-03T12:03:21.880Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://terminal.the5ers.com/",
-      "sourceType": "secondary",
-      "sourceName": "5ers Trading Platform",
-      "consultedAt": "2026-12-03T12:03:22.382Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
       "source": "https://lp.the5ers.com/market-masters-2026/",
       "sourceType": "secondary",
       "sourceName": "Market Masters | Free Masterclasses + $13K Cash Prizes",
@@ -25309,27 +25836,11 @@
       "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
     },
     {
-      "source": "https://app.the5ers.com/",
-      "sourceType": "secondary",
-      "sourceName": "The5ers cTrader | Open Trading Platform",
-      "consultedAt": "2026-12-03T12:03:24.141Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
       "source": "https://lp.the5ers.com/",
       "sourceType": "secondary",
       "sourceName": "Careers - The5ers",
       "consultedAt": "2026-12-03T12:03:24.169Z",
       "publishedAt": "2025-11-02T07:53:51+00:00",
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://mt5.the5ers.com/terminal",
-      "sourceType": "secondary",
-      "sourceName": "Terminal",
-      "consultedAt": "2026-12-03T12:03:24.780Z",
-      "publishedAt": null,
       "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
     },
     {
@@ -25343,58 +25854,10 @@
     {
       "source": "https://ftmo.com/en/reward-growth-and-scaling-plan/",
       "sourceType": "official",
-      "note": "Variante individuata: Scaling plan Grow up to $2M",
-      "company": "FTMO"
-    },
-    {
-      "source": "https://ftmo.com/en/reward-growth-and-scaling-plan/",
-      "sourceType": "official",
-      "note": "Variante individuata: Scaling plan",
-      "company": "FTMO"
-    },
-    {
-      "source": "https://ftmo.com/en/reward-growth-and-scaling-plan/",
-      "sourceType": "official",
       "sourceName": "Reward Growth and Scaling Plan | FTMO",
       "consultedAt": "2026-12-03T12:03:27.770Z",
       "publishedAt": "2024-04-26T13:06:08+00:00",
       "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://ftmo.com/es/reward-growth-and-scaling-plan/",
-      "sourceType": "official",
-      "note": "Variante individuata: Español",
-      "company": "FTMO"
-    },
-    {
-      "source": "https://ftmo.com/it/reward-growth-and-scaling-plan/",
-      "sourceType": "official",
-      "note": "Variante individuata: Italiano",
-      "company": "FTMO"
-    },
-    {
-      "source": "https://ftmo.com/de/reward-growth-and-scaling-plan/",
-      "sourceType": "official",
-      "note": "Variante individuata: Deutsch",
-      "company": "FTMO"
-    },
-    {
-      "source": "https://ftmo.com/es/reward-growth-and-scaling-plan/",
-      "sourceType": "official",
-      "note": "Variante individuata: Español",
-      "company": "FTMO"
-    },
-    {
-      "source": "https://ftmo.com/it/reward-growth-and-scaling-plan/",
-      "sourceType": "official",
-      "note": "Variante individuata: Italiano",
-      "company": "FTMO"
-    },
-    {
-      "source": "https://ftmo.com/de/reward-growth-and-scaling-plan/",
-      "sourceType": "official",
-      "note": "Variante individuata: Deutsch",
-      "company": "FTMO"
     },
     {
       "source": "https://ftmo.com/es/reward-growth-and-scaling-plan/",
@@ -25407,30 +25870,6 @@
     {
       "source": "https://ftmo.com/it/reward-growth-and-scaling-plan/",
       "sourceType": "official",
-      "note": "Variante individuata: Italiano",
-      "company": "FTMO"
-    },
-    {
-      "source": "https://ftmo.com/de/reward-growth-and-scaling-plan/",
-      "sourceType": "official",
-      "note": "Variante individuata: Deutsch",
-      "company": "FTMO"
-    },
-    {
-      "source": "https://ftmo.com/it/reward-growth-and-scaling-plan/",
-      "sourceType": "official",
-      "note": "Variante individuata: Italiano",
-      "company": "FTMO"
-    },
-    {
-      "source": "https://ftmo.com/de/reward-growth-and-scaling-plan/",
-      "sourceType": "official",
-      "note": "Variante individuata: Deutsch",
-      "company": "FTMO"
-    },
-    {
-      "source": "https://ftmo.com/it/reward-growth-and-scaling-plan/",
-      "sourceType": "official",
       "sourceName": "Crescita della remunerazione e Scaling Plan | FTMO",
       "consultedAt": "2026-12-03T12:03:28.232Z",
       "publishedAt": "2024-04-26T13:06:08+00:00",
@@ -25439,29 +25878,9 @@
     {
       "source": "https://ftmo.com/de/reward-growth-and-scaling-plan/",
       "sourceType": "official",
-      "note": "Variante individuata: Deutsch",
-      "company": "FTMO"
-    },
-    {
-      "source": "https://ftmo.com/de/reward-growth-and-scaling-plan/",
-      "sourceType": "official",
-      "note": "Variante individuata: Deutsch",
-      "company": "FTMO"
-    },
-    {
-      "source": "https://ftmo.com/de/reward-growth-and-scaling-plan/",
-      "sourceType": "official",
       "sourceName": "Belohnungswachstum und Skalierungsplan | FTMO",
       "consultedAt": "2026-12-03T12:03:28.620Z",
       "publishedAt": "2024-04-26T13:06:08+00:00",
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://trading.uprofit.com/TradingPlatform",
-      "sourceType": "secondary",
-      "sourceName": "Trading Platform",
-      "consultedAt": "2026-12-03T12:03:31.437Z",
-      "publishedAt": null,
       "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
     },
     {
@@ -25507,40 +25926,10 @@
     {
       "source": "https://toponefutures.com/elite-access",
       "sourceType": "official",
-      "note": "Variante individuata: Get started for only $39",
-      "company": "Top One"
-    },
-    {
-      "source": "https://toponefutures.com/elite-access",
-      "sourceType": "official",
       "sourceName": "Trade Up to $150K for $39 – Elite Access Challenge | Top One Futures",
       "consultedAt": "2026-12-03T12:03:33.291Z",
       "publishedAt": null,
       "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://phidiaspropfirm.com/rules#elite-master",
-      "sourceType": "official",
-      "note": "Variante individuata: ELITE & MASTER LIVE",
-      "company": "Phidias"
-    },
-    {
-      "source": "https://phidiaspropfirm.com/rules#elite-master",
-      "sourceType": "official",
-      "note": "Variante individuata: ELITE & MASTER LIVE Accounts",
-      "company": "Phidias"
-    },
-    {
-      "source": "https://phidiaspropfirm.com/rules#elite-master",
-      "sourceType": "official",
-      "note": "Variante individuata: ELITE & MASTER LIVE Accounts",
-      "company": "Phidias"
-    },
-    {
-      "source": "https://phidiaspropfirm.com/rules#elite-master",
-      "sourceType": "official",
-      "note": "Variante individuata: ELITE & MASTER LIVE",
-      "company": "Phidias"
     },
     {
       "source": "https://www.iqcapital.io/elite",
