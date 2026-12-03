@@ -26,18 +26,17 @@
       "lastError": "HTTP 403"
     },
     "fundednext": {
-      "status": "verified",
+      "status": "pending",
       "finalPrice": 134.99,
       "coupon": "RAPID",
-      "verifiedAt": "2026-11-17T14:18:37.823Z",
-      "source": "https://helpfutures.fundednext.com/en/articles/16295692-fundednext-futures-rapid-daily-rapid-pro-up-to-50-discount-offer",
+      "verifiedAt": "2026-12-03T08:29:18.622Z",
+      "source": "https://helpfutures.fundednext.com/en/articles/16295692-fundednext-futures-rapid-daily-rapid-pro-up-discount-offer",
       "remainingUses": null,
       "expiresAt": null,
-      "note": "Rapid Pro 50K · DLL add-on · acquisti successivi per utente esistente. Prezzo pubblicato, da confermare al checkout.",
+      "note": "Rapid Pro 50K DLL, acquisti successivi; fonte pubblica letta, da confermare al checkout.",
       "listPrice": 299.99,
-      "proof": "50K | $299.99 | $134.99",
-      "checkedAt": "2026-12-03T07:39:02.451Z",
-      "lastError": "HTTP 404"
+      "proof": "Rapid Pro 50K DLL recurring purchases: price $134.99; Coupon Code: RAPID",
+      "checkedAt": "2026-12-03T08:29:18.622Z"
     },
     "fff": {
       "status": "verified",
@@ -240,15 +239,15 @@
     {
       "id": "fundednext",
       "urls": [
-        "https://helpfutures.fundednext.com/en/articles/16295692-fundednext-futures-rapid-daily-rapid-pro-up-to-50-discount-offer",
-        "https://helpfutures.fundednext.com/en/articles/17229667-what-is-fundednext-futures-rapid-pro-daily-challenge"
+        "https://helpfutures.fundednext.com/en/articles/16295692-fundednext-futures-rapid-daily-rapid-pro-up-discount-offer",
+        "https://helpfutures.fundednext.com/en/articles/18568699-fundednext-futures-rapid-pro"
       ],
-      "checkedAt": "2026-12-03T07:39:02.451Z",
-      "lastSuccessAt": "2026-11-17T14:18:37.823Z",
+      "checkedAt": "2026-12-03T08:29:18.622Z",
+      "lastSuccessAt": "2026-12-03T08:29:18.622Z",
       "signatureVersion": 2,
-      "status": "error",
-      "error": "HTTP 404",
-      "hash": "de241838dd8c391c6aad80f25409d1df0bb7cc81a69ab4d6d4b9b0b31850ad7d"
+      "status": "ok",
+      "hash": "de241838dd8c391c6aad80f25409d1df0bb7cc81a69ab4d6d4b9b0b31850ad7d",
+      "offerStatus": "pending"
     },
     {
       "id": "futureselite",
