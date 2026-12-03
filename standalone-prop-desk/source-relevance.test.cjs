@@ -24,3 +24,13 @@ test('Named company sections in a comparative directory survive cleaning as prel
  const p={company:'Apex',companyKey:'found-apex',plan:'EOD 50K',observations:[{company:'Apex',plan:'EOD 50K',field:'activation',value:0,source:'https://tradedeskhq.io/prop-firms/no-activation-fee/',sourceName:'Futures prop firms with no activation fee',status:'pending'}]};
  const clean=R.clean({plans:[p]},[apex]);a.equal(clean.plans.length,1);a.equal(clean.plans[0].observations[0].status,'pending');
 });
+
+test('Manual verification links keep official company identity separate from third-party price evidence',()=>{
+ const row={companyKey:'apex',company:'Apex Trader Funding',quote:{source:'https://reviews.example/apex-trader-funding'},f:{sources:[{url:'https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-evaluations/'}]},observations:[{source:'https://reviews.example/apex-trader-funding',sourceType:'secondary',sourceName:'Independent coupon page',consultedAt:'2026-12-03T10:00:00Z'},{source:'javascript:alert(1)',sourceType:'official'}]},links=R.links(row);
+ a.equal(links.officialURL,'https://apextraderfunding.com/');a.equal(links.priceURL,row.quote.source);a.equal(links.documents.length,2);a.equal(links.documents.find(d=>d.url===row.quote.source).kind,'secondary');
+ const none=R.links({companyKey:'unknown',company:'Unknown',quote:{source:'https://user:secret@example.com/'},observations:[{source:'https://art.example/',sourceType:'official'}]});a.equal(none.officialURL,null);a.equal(none.priceURL,null);a.equal(none.documents[0].kind,'unclassified');
+});
+test('Official home remains available without inventing a missing specific source or its date',()=>{
+ const links=R.links({companyKey:'aqua',company:'Aqua Futures',observations:[]});a.equal(links.officialURL,'https://aquafunded.com/futures');a.equal(links.priceURL,null);a.equal(links.documents.length,0);
+ const docs=R.links({companyKey:'aqua',observations:[{source:'https://intercom.help/aquafutures-help-center/en/articles/16941660-payout-policy',sourceType:'official'}]}).documents;a.equal(docs[0].kind,'official');a.equal(docs[0].date,undefined);
+});

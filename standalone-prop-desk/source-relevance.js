@@ -24,5 +24,14 @@ function clean(wide={},firms=[]){const matches=r=>{const f=firms.find(f=>key(f)=
  const signals=(wide.signals||[]).filter(r=>r.company?relevant(r,matches(r)):byURL.has(r.url||r.source)||candidate(r));
  return {...wide,plans,sources,signals,sourceValidation:{removedSources:(wide.sources||[]).length-sources.length,policy:'Identità della società e settore prop trading; domini ufficiali distinti dagli omonimi'}};
 }
-const api={key,domains,tradableURL,sector,relevant,candidate,clean};if(typeof module==='object')module.exports=api;else root.DeskSourceRelevance=api;
+// Home pages identify the company; they never substitute for evidence of a price or rule.
+const home={apex:'https://apextraderfunding.com/',lucid:'https://lucidtrading.com/',tradeify:'https://tradeify.co/',fundednext:'https://fundednext.com/futures',fff:'https://fundedfamilyone.com/',bulenox:'https://bulenox.com/',alpha:'https://alpha-futures.com/',alphafutures:'https://alpha-futures.com/',mff:'https://myfundedfutures.com/',aqua:'https://aquafunded.com/futures',futureselite:'https://futureselite.com/',blueguardian:'https://blueguardian.com/home?market=futures',e8:'https://e8futures.com/',halcyon:'https://halcyontraderfunding.com/',iqcapital:'https://www.iqcapital.io/pricing',fxify:'https://futureify.com/',tradeday:'https://tradeday.com/',the5ers:'https://the5ers.com/futures/',ftmo:'https://ftmo.com/en/futures/',uprofit:'https://uprofit.com/',topone:'https://toponefutures.com/',phidias:'https://phidiaspropfirm.com/accounts',topstep:'https://www.topstep.com/'};
+function safeLink(url){try{const u=new URL(url);return u.protocol==='https:'&&!u.username&&!u.password&&tradableURL(url);}catch{return false;}}
+function links(row){
+ const k=key(row),official=url=>safeLink(url)&&((known[k]||[]).some(d=>inside(host(url),d))||home[k]&&host(url)===host(home[k])||k==='aqua'&&host(url)==='intercom.help'&&new URL(url).pathname.startsWith('/aquafutures-help-center/'));
+ const entries=[...(row.f?.sources||row.sources||[]).map(x=>({url:x.url,label:x.label||x.scope||'Pagina configurata',kind:official(x.url)?'official':'configured'})),...Object.values(row.f?.verifications||{}).map(v=>({url:v.source,label:'Fonte del dato configurato',kind:official(v.source)?'official':'configured',date:v.verifiedAt})),...(row.observations||[]).map(o=>({url:o.source,label:o.sourceName||'Pagina consultata',kind:official(o.source)?'official':o.sourceType==='secondary'?'secondary':'unclassified',date:o.consultedAt||o.observedAt}))];
+ const documents=new Map();for(const e of entries.filter(e=>safeLink(e.url))){const old=documents.get(e.url);if(!old||Date.parse(e.date)>Date.parse(old.date||0))documents.set(e.url,e);}
+ return {officialURL:home[k]||[...documents.values()].find(e=>e.kind==='official')?.url||null,priceURL:safeLink(row.quote?.source)?row.quote.source:null,documents:[...documents.values()]};
+}
+const api={key,domains,tradableURL,sector,relevant,candidate,clean,links};if(typeof module==='object')module.exports=api;else root.DeskSourceRelevance=api;
 })(typeof window==='object'?window:globalThis);

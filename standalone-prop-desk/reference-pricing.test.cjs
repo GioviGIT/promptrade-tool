@@ -10,3 +10,7 @@ test('Official program summaries retain the discounted fee for the exact plan an
  const doc={url:'https://www.iqcapital.io/pricing',sourceType:'official',readAt:new Date().toISOString(),html:'<h3>Core – Futures</h3><ul><li>50K · $135 · Profit Target: $3,000</li></ul><h3>Flex – Futures</h3><ul><li>25K · $95 · Profit Target: $1,500</li><li>50K · $139 · Profit Target: $3,000 · Max Drawdown: $2,000</li><li>100K · $225 · Profit Target: $6,000</li></ul>'};
  const plans=F.plansFrom(doc,{id:'iqcapital',companyKey:'iqcapital',name:'IQ Capital',plan:'Flex Futures 50K'}),q=R.quote(p,{plans});a.equal(q.price,139);a.equal(q.source,doc.url);a.equal(plans.find(x=>x.plan==='Core Futures 50K').observations[0].value,135);a.ok(plans.every(x=>x.observations[0].value!==95&&x.observations[0].value!==225));
 });
+
+test('Price reference retains its direct evidence URL even when the source registry entry is missing',()=>{
+ const plan=structuredClone(p);plan.sources=[];plan.evidence.fee.url='https://www.iqcapital.io/pricing';a.equal(R.quote(plan).source,plan.evidence.fee.url);
+});
