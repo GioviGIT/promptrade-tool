@@ -5,7 +5,7 @@
     "errors": 23,
     "plans": 15
   },
-  "checkedAt": "2026-12-07T06:37:43.047Z",
+  "checkedAt": "2026-12-07T21:25:25.721Z",
   "targets": [
     {
       "id": "lucid",
@@ -2792,14 +2792,17 @@
           "sourceName": "Économisez jusqu’à 100 % : remises sur les comptes multiples Blue Guardian Futures",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-11-03T16:34:43.393Z",
+          "consultedAt": "2026-11-29T05:50:17.141Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "5th Standard $25K–$150K 25% 30% 35% 40% 100% Direct $25K–$150K 25% 30% 35% 40% 100% Express $25K–$150K 25% 50% 50% 50% 50% Reserve $25K–$150K 25% 30% 35% 40% 50% This comparison makes one thing clear: Standard and Direct share the same disc",
           "association": "ambiguous",
           "status": "pending",
           "ambiguity": "Sconto trovato; base di calcolo/cumulabilità non dimostrate",
-          "scopeLevel": "program"
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
         },
         {
           "field": "bundle",
@@ -2819,14 +2822,17 @@
           "sourceName": "Économisez jusqu’à 100 % : remises sur les comptes multiples Blue Guardian Futures",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-11-03T16:34:43.393Z",
+          "consultedAt": "2026-11-29T05:50:17.141Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "purchases, the fifth account receives a 100% discount , meaning the promotional discount effectively makes that account free",
           "association": "ambiguous",
           "status": "pending",
           "ambiguity": "Sconto trovato; base di calcolo/cumulabilità non dimostrate",
-          "scopeLevel": "program"
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
         },
         {
           "field": "bundle",
@@ -2846,14 +2852,17 @@
           "sourceName": "Économisez jusqu’à 100 % : remises sur les comptes multiples Blue Guardian Futures",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-11-03T16:34:43.393Z",
+          "consultedAt": "2026-11-29T05:50:17.141Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "accounts, the fifth account receives a 100% discount , effectively making it free",
           "association": "ambiguous",
           "status": "pending",
           "ambiguity": "Sconto trovato; base di calcolo/cumulabilità non dimostrate",
-          "scopeLevel": "program"
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
         },
         {
           "field": "bundle",
@@ -2873,14 +2882,17 @@
           "sourceName": "Économisez jusqu’à 100 % : remises sur les comptes multiples Blue Guardian Futures",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-11-03T16:34:43.393Z",
+          "consultedAt": "2026-11-29T05:50:17.141Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "accounts receive 50% off on the fifth account",
           "association": "ambiguous",
           "status": "pending",
           "ambiguity": "Sconto trovato; base di calcolo/cumulabilità non dimostrate",
-          "scopeLevel": "program"
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
         },
         {
           "field": "bundle",
@@ -2900,14 +2912,17 @@
           "sourceName": "Économisez jusqu’à 100 % : remises sur les comptes multiples Blue Guardian Futures",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-11-03T16:34:43.393Z",
+          "consultedAt": "2026-11-29T05:50:17.141Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "accounts offer a 100% fifth-account discount? The Standard and Direct account models currently offer the 100% fifth-account discount ",
           "association": "ambiguous",
           "status": "pending",
           "ambiguity": "Sconto trovato; base di calcolo/cumulabilità non dimostrate",
-          "scopeLevel": "program"
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
         },
         {
           "field": "bundle",
@@ -2934,7 +2949,7 @@
           "sourceName": "Économisez jusqu’à 100 % : remises sur les comptes multiples Blue Guardian Futures",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-11-03T16:34:43.393Z",
+          "consultedAt": "2026-11-29T05:50:17.141Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "Standard: 1st Account 25% Off | 2nd Account 30% Off | 3rd Account 35% Off | 4th Account 40% Off | 5th Account 100% Off",
@@ -2943,7 +2958,10 @@
           "scopeLevel": "program",
           "checks": [
             "Confermare listino, modello e cumulabilità; non sommare il coupon singolo"
-          ]
+          ],
+          "quality": {
+            "ok": true
+          }
         }
       ],
       "signals": []
@@ -3020,14 +3038,17 @@
           "sourceName": "Économisez jusqu’à 100 % : remises sur les comptes multiples Blue Guardian Futures",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-11-03T16:34:43.393Z",
+          "consultedAt": "2026-11-29T05:50:17.141Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "5th Standard $25K–$150K 25% 30% 35% 40% 100% Direct $25K–$150K 25% 30% 35% 40% 100% Express $25K–$150K 25% 50% 50% 50% 50% Reserve $25K–$150K 25% 30% 35% 40% 50% This comparison makes one thing clear: Standard and Direct share the same disc",
           "association": "ambiguous",
           "status": "pending",
           "ambiguity": "Sconto trovato; base di calcolo/cumulabilità non dimostrate",
-          "scopeLevel": "program"
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
         },
         {
           "field": "bundle",
@@ -3047,14 +3068,17 @@
           "sourceName": "Économisez jusqu’à 100 % : remises sur les comptes multiples Blue Guardian Futures",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-11-03T16:34:43.393Z",
+          "consultedAt": "2026-11-29T05:50:17.141Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "purchases, the fifth account receives a 100% discount , meaning the promotional discount effectively makes that account free",
           "association": "ambiguous",
           "status": "pending",
           "ambiguity": "Sconto trovato; base di calcolo/cumulabilità non dimostrate",
-          "scopeLevel": "program"
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
         },
         {
           "field": "bundle",
@@ -3074,14 +3098,17 @@
           "sourceName": "Économisez jusqu’à 100 % : remises sur les comptes multiples Blue Guardian Futures",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-11-03T16:34:43.393Z",
+          "consultedAt": "2026-11-29T05:50:17.141Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "accounts, the fifth account receives a 100% discount , effectively making it free",
           "association": "ambiguous",
           "status": "pending",
           "ambiguity": "Sconto trovato; base di calcolo/cumulabilità non dimostrate",
-          "scopeLevel": "program"
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
         },
         {
           "field": "bundle",
@@ -3101,14 +3128,17 @@
           "sourceName": "Économisez jusqu’à 100 % : remises sur les comptes multiples Blue Guardian Futures",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-11-03T16:34:43.393Z",
+          "consultedAt": "2026-11-29T05:50:17.141Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "accounts receive 50% off on the fifth account",
           "association": "ambiguous",
           "status": "pending",
           "ambiguity": "Sconto trovato; base di calcolo/cumulabilità non dimostrate",
-          "scopeLevel": "program"
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
         },
         {
           "field": "bundle",
@@ -3128,14 +3158,17 @@
           "sourceName": "Économisez jusqu’à 100 % : remises sur les comptes multiples Blue Guardian Futures",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-11-03T16:34:43.393Z",
+          "consultedAt": "2026-11-29T05:50:17.141Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "accounts offer a 100% fifth-account discount? The Standard and Direct account models currently offer the 100% fifth-account discount ",
           "association": "ambiguous",
           "status": "pending",
           "ambiguity": "Sconto trovato; base di calcolo/cumulabilità non dimostrate",
-          "scopeLevel": "program"
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
         },
         {
           "field": "bundle",
@@ -3162,7 +3195,7 @@
           "sourceName": "Économisez jusqu’à 100 % : remises sur les comptes multiples Blue Guardian Futures",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-11-03T16:34:43.393Z",
+          "consultedAt": "2026-11-29T05:50:17.141Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "Standard: 1st Account 25% Off | 2nd Account 30% Off | 3rd Account 35% Off | 4th Account 40% Off | 5th Account 100% Off",
@@ -3171,7 +3204,10 @@
           "scopeLevel": "program",
           "checks": [
             "Confermare listino, modello e cumulabilità; non sommare il coupon singolo"
-          ]
+          ],
+          "quality": {
+            "ok": true
+          }
         }
       ],
       "signals": []
@@ -3340,7 +3376,7 @@
           "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "{\"market\":\"futures\",\"plan\":\"reserve\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"tradovate\",\"currentPrice\":83.07,\"originalPrice\":118.67}",
@@ -3375,7 +3411,7 @@
           "sourceName": "Futures bundle discounts | Blue Guardian FAQ",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T15:59:36.212Z",
+          "consultedAt": "2026-12-07T21:18:29.918Z",
           "publishedAt": null,
           "contentUpdatedAt": "2026-11-15T16:36:41.000Z",
           "evidence": "Futures Reserve: Accounts in your order: Discount on every account | 1: 25% off | 2: 30% off | 3: 35% off | 4: 40% off | 5: 40% off, plus the 5th account free Reserve: the 5th account is 50% off instead of free | Reserve: the 5th account is",
@@ -3400,7 +3436,7 @@
           "sourceName": "Reserve account rules | Blue Guardian FAQ",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T15:59:36.080Z",
+          "consultedAt": "2026-12-02T16:01:59.433Z",
           "publishedAt": null,
           "contentUpdatedAt": "2026-11-29T19:06:14.000Z",
           "evidence": "Reserve Futures uses an end-of-day trailing drawdown",
@@ -3428,7 +3464,7 @@
           "sourceName": "Reserve account rules | Blue Guardian FAQ",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T15:59:36.080Z",
+          "consultedAt": "2026-12-02T16:01:59.433Z",
           "publishedAt": null,
           "contentUpdatedAt": "2026-11-29T19:06:14.000Z",
           "evidence": "Reserve Futures: best day can't make up more than 50% of your total profit",
@@ -3456,7 +3492,7 @@
           "sourceName": "Reserve account rules | Blue Guardian FAQ",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T15:59:36.080Z",
+          "consultedAt": "2026-12-02T16:01:59.433Z",
           "publishedAt": null,
           "contentUpdatedAt": "2026-11-29T19:06:14.000Z",
           "evidence": "Reserve Futures payout: at least 5 winning days",
@@ -3488,7 +3524,7 @@
           "sourceName": "Reserve account rules | Blue Guardian FAQ",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T15:59:36.080Z",
+          "consultedAt": "2026-12-02T16:01:59.433Z",
           "publishedAt": null,
           "contentUpdatedAt": "2026-11-29T19:06:14.000Z",
           "evidence": "Reserve Futures microscalping: less than 50% of your profit may come from trades held under 10 seconds",
@@ -3516,7 +3552,7 @@
           "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "{\"market\":\"futures\",\"plan\":\"reserve\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"tradovate\",\"currentPrice\":83.07,\"originalPrice\":118.67}",
@@ -3696,7 +3732,7 @@
           "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "{\"market\":\"futures\",\"plan\":\"reserve\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"deepcharts\",\"currentPrice\":83.07,\"originalPrice\":118.67}",
@@ -3731,7 +3767,7 @@
           "sourceName": "Futures bundle discounts | Blue Guardian FAQ",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T15:59:36.212Z",
+          "consultedAt": "2026-12-07T21:18:29.918Z",
           "publishedAt": null,
           "contentUpdatedAt": "2026-11-15T16:36:41.000Z",
           "evidence": "Futures Reserve: Accounts in your order: Discount on every account | 1: 25% off | 2: 30% off | 3: 35% off | 4: 40% off | 5: 40% off, plus the 5th account free Reserve: the 5th account is 50% off instead of free | Reserve: the 5th account is",
@@ -3756,7 +3792,7 @@
           "sourceName": "Reserve account rules | Blue Guardian FAQ",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T15:59:36.080Z",
+          "consultedAt": "2026-12-02T16:01:59.433Z",
           "publishedAt": null,
           "contentUpdatedAt": "2026-11-29T19:06:14.000Z",
           "evidence": "Reserve Futures uses an end-of-day trailing drawdown",
@@ -3784,7 +3820,7 @@
           "sourceName": "Reserve account rules | Blue Guardian FAQ",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T15:59:36.080Z",
+          "consultedAt": "2026-12-02T16:01:59.433Z",
           "publishedAt": null,
           "contentUpdatedAt": "2026-11-29T19:06:14.000Z",
           "evidence": "Reserve Futures: best day can't make up more than 50% of your total profit",
@@ -3812,7 +3848,7 @@
           "sourceName": "Reserve account rules | Blue Guardian FAQ",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T15:59:36.080Z",
+          "consultedAt": "2026-12-02T16:01:59.433Z",
           "publishedAt": null,
           "contentUpdatedAt": "2026-11-29T19:06:14.000Z",
           "evidence": "Reserve Futures payout: at least 5 winning days",
@@ -3844,7 +3880,7 @@
           "sourceName": "Reserve account rules | Blue Guardian FAQ",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T15:59:36.080Z",
+          "consultedAt": "2026-12-02T16:01:59.433Z",
           "publishedAt": null,
           "contentUpdatedAt": "2026-11-29T19:06:14.000Z",
           "evidence": "Reserve Futures microscalping: less than 50% of your profit may come from trades held under 10 seconds",
@@ -3872,7 +3908,7 @@
           "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "{\"market\":\"futures\",\"plan\":\"reserve\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"deepcharts\",\"currentPrice\":83.07,\"originalPrice\":118.67}",
@@ -3967,7 +4003,7 @@
           "sourceName": "Économisez jusqu’à 100 % : remises sur les comptes multiples Blue Guardian Futures",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-11-03T16:34:43.393Z",
+          "consultedAt": "2026-11-29T05:50:17.141Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "Express: 1st Account 25% Off | 2nd Account 50% Off | 3rd Account 50% Off | 4th Account 50% Off | 5th Account 50% Off",
@@ -3976,7 +4012,10 @@
           "scopeLevel": "program",
           "checks": [
             "Confermare listino, modello e cumulabilità; non sommare il coupon singolo"
-          ]
+          ],
+          "quality": {
+            "ok": true
+          }
         }
       ],
       "signals": []
@@ -4060,7 +4099,7 @@
           "sourceName": "Économisez jusqu’à 100 % : remises sur les comptes multiples Blue Guardian Futures",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-11-03T16:34:43.393Z",
+          "consultedAt": "2026-11-29T05:50:17.141Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "Express: 1st Account 25% Off | 2nd Account 50% Off | 3rd Account 50% Off | 4th Account 50% Off | 5th Account 50% Off",
@@ -4069,7 +4108,10 @@
           "scopeLevel": "program",
           "checks": [
             "Confermare listino, modello e cumulabilità; non sommare il coupon singolo"
-          ]
+          ],
+          "quality": {
+            "ok": true
+          }
         }
       ],
       "signals": []
@@ -4153,7 +4195,7 @@
           "sourceName": "Économisez jusqu’à 100 % : remises sur les comptes multiples Blue Guardian Futures",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-11-03T16:34:43.393Z",
+          "consultedAt": "2026-11-29T05:50:17.141Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "Direct: 1st Account 25% Off | 2nd Account 30% Off | 3rd Account 35% Off | 4th Account 40% Off | 5th Account 100% Off",
@@ -4162,7 +4204,10 @@
           "scopeLevel": "program",
           "checks": [
             "Confermare listino, modello e cumulabilità; non sommare il coupon singolo"
-          ]
+          ],
+          "quality": {
+            "ok": true
+          }
         },
         {
           "field": "price",
@@ -4205,7 +4250,7 @@
           "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "{\"market\":\"futures\",\"plan\":\"direct\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"tradovate\",\"currentPrice\":325.73,\"originalPrice\":465.33}",
@@ -4229,7 +4274,7 @@
           "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "{\"market\":\"futures\",\"plan\":\"direct\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"tradovate\",\"currentPrice\":325.73,\"originalPrice\":465.33}",
@@ -4324,7 +4369,7 @@
           "sourceName": "Économisez jusqu’à 100 % : remises sur les comptes multiples Blue Guardian Futures",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-11-03T16:34:43.393Z",
+          "consultedAt": "2026-11-29T05:50:17.141Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "Direct: 1st Account 25% Off | 2nd Account 30% Off | 3rd Account 35% Off | 4th Account 40% Off | 5th Account 100% Off",
@@ -4333,7 +4378,10 @@
           "scopeLevel": "program",
           "checks": [
             "Confermare listino, modello e cumulabilità; non sommare il coupon singolo"
-          ]
+          ],
+          "quality": {
+            "ok": true
+          }
         },
         {
           "field": "price",
@@ -4376,7 +4424,7 @@
           "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "{\"market\":\"futures\",\"plan\":\"direct\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"deepcharts\",\"currentPrice\":325.73,\"originalPrice\":465.33}",
@@ -4400,7 +4448,7 @@
           "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "{\"market\":\"futures\",\"plan\":\"direct\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"deepcharts\",\"currentPrice\":325.73,\"originalPrice\":465.33}",
@@ -6577,7 +6625,7 @@
           "sourceName": "Futures bundle discounts | Blue Guardian FAQ",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T15:59:36.212Z",
+          "consultedAt": "2026-12-07T21:18:29.918Z",
           "publishedAt": null,
           "contentUpdatedAt": "2026-11-15T16:36:41.000Z",
           "evidence": "Futures Reserve: Accounts in your order: Discount on every account | 1: 25% off | 2: 30% off | 3: 35% off | 4: 40% off | 5: 40% off, plus the 5th account free Reserve: the 5th account is 50% off instead of free | Reserve: the 5th account is",
@@ -6602,7 +6650,7 @@
           "sourceName": "Reserve account rules | Blue Guardian FAQ",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T15:59:36.080Z",
+          "consultedAt": "2026-12-02T16:01:59.433Z",
           "publishedAt": null,
           "contentUpdatedAt": "2026-11-29T19:06:14.000Z",
           "evidence": "Reserve Futures uses an end-of-day trailing drawdown",
@@ -6630,7 +6678,7 @@
           "sourceName": "Reserve account rules | Blue Guardian FAQ",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T15:59:36.080Z",
+          "consultedAt": "2026-12-02T16:01:59.433Z",
           "publishedAt": null,
           "contentUpdatedAt": "2026-11-29T19:06:14.000Z",
           "evidence": "Reserve Futures: best day can't make up more than 50% of your total profit",
@@ -6658,7 +6706,7 @@
           "sourceName": "Reserve account rules | Blue Guardian FAQ",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T15:59:36.080Z",
+          "consultedAt": "2026-12-02T16:01:59.433Z",
           "publishedAt": null,
           "contentUpdatedAt": "2026-11-29T19:06:14.000Z",
           "evidence": "Reserve Futures payout: at least 5 winning days",
@@ -6690,7 +6738,7 @@
           "sourceName": "Reserve account rules | Blue Guardian FAQ",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T15:59:36.080Z",
+          "consultedAt": "2026-12-02T16:01:59.433Z",
           "publishedAt": null,
           "contentUpdatedAt": "2026-11-29T19:06:14.000Z",
           "evidence": "Reserve Futures microscalping: less than 50% of your profit may come from trades held under 10 seconds",
@@ -10299,7 +10347,7 @@
           "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "{\"market\":\"futures\",\"plan\":\"elite\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"tradovate\",\"currentPrice\":139.07,\"originalPrice\":198.67}",
@@ -10334,7 +10382,7 @@
           "sourceName": "Futures bundle discounts | Blue Guardian FAQ",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T15:59:36.212Z",
+          "consultedAt": "2026-12-07T21:18:29.918Z",
           "publishedAt": null,
           "contentUpdatedAt": "2026-11-15T16:36:41.000Z",
           "evidence": "Futures Elite: Accounts in your order: Discount on every account | 1: 25% off | 2: 30% off | 3: 35% off | 4: 40% off | 5: 40% off, plus the 5th account free Reserve: the 5th account is 50% off instead of free",
@@ -10359,7 +10407,7 @@
           "sourceName": "Elite account rules | Blue Guardian FAQ",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T15:59:35.908Z",
+          "consultedAt": "2026-12-07T21:18:29.925Z",
           "publishedAt": null,
           "contentUpdatedAt": "2026-11-29T19:05:30.000Z",
           "evidence": "Elite Futures uses an end-of-day trailing drawdown",
@@ -10387,7 +10435,7 @@
           "sourceName": "Elite account rules | Blue Guardian FAQ",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T15:59:35.908Z",
+          "consultedAt": "2026-12-07T21:18:29.925Z",
           "publishedAt": null,
           "contentUpdatedAt": "2026-11-29T19:05:30.000Z",
           "evidence": "Elite Futures: pass in as little as one trading day",
@@ -10415,7 +10463,7 @@
           "sourceName": "Elite account rules | Blue Guardian FAQ",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T15:59:35.908Z",
+          "consultedAt": "2026-12-07T21:18:29.925Z",
           "publishedAt": null,
           "contentUpdatedAt": "2026-11-29T19:05:30.000Z",
           "evidence": "Elite Futures payout: 3 days after your first trade",
@@ -10447,7 +10495,7 @@
           "sourceName": "Elite account rules | Blue Guardian FAQ",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T15:59:35.908Z",
+          "consultedAt": "2026-12-07T21:18:29.925Z",
           "publishedAt": null,
           "contentUpdatedAt": "2026-11-29T19:05:30.000Z",
           "evidence": "Elite Futures microscalping: less than 50% of your profit may come from trades held under 10 seconds",
@@ -10475,7 +10523,7 @@
           "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "{\"market\":\"futures\",\"plan\":\"elite\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"tradovate\",\"currentPrice\":139.07,\"originalPrice\":198.67}",
@@ -10487,6 +10535,64 @@
           "quality": {
             "ok": true
           }
+        },
+        {
+          "field": "activation",
+          "value": 0,
+          "company": "Blue Guardian Futures",
+          "plan": "Elite 50K",
+          "size": 50000,
+          "phase": "funded",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426760-elite-account-rules",
+          "sourceName": "Elite account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-07T21:18:29.925Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:05:30.000Z",
+          "evidence": "Elite Futures: No monthly or activation fees",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          },
+          "optionIndependent": true,
+          "checks": [
+            "Fonte generale del piano: ricontrollare che valga per l’opzione selezionata"
+          ]
+        },
+        {
+          "field": "billing",
+          "value": "once",
+          "company": "Blue Guardian Futures",
+          "plan": "Elite 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426760-elite-account-rules",
+          "sourceName": "Elite account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-07T21:18:29.925Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:05:30.000Z",
+          "evidence": "Elite Futures: one-time purchase. No monthly or activation fees",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "optionIndependent": false,
+          "quality": {
+            "ok": true
+          },
+          "checks": [
+            "Fonte generale del piano: ricontrollare che valga per l’opzione selezionata"
+          ]
         }
       ],
       "signals": [],
@@ -10620,7 +10726,7 @@
           "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "{\"market\":\"futures\",\"plan\":\"elite\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"deepcharts\",\"currentPrice\":139.07,\"originalPrice\":198.67}",
@@ -10655,7 +10761,7 @@
           "sourceName": "Futures bundle discounts | Blue Guardian FAQ",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T15:59:36.212Z",
+          "consultedAt": "2026-12-07T21:18:29.918Z",
           "publishedAt": null,
           "contentUpdatedAt": "2026-11-15T16:36:41.000Z",
           "evidence": "Futures Elite: Accounts in your order: Discount on every account | 1: 25% off | 2: 30% off | 3: 35% off | 4: 40% off | 5: 40% off, plus the 5th account free Reserve: the 5th account is 50% off instead of free",
@@ -10680,7 +10786,7 @@
           "sourceName": "Elite account rules | Blue Guardian FAQ",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T15:59:35.908Z",
+          "consultedAt": "2026-12-07T21:18:29.925Z",
           "publishedAt": null,
           "contentUpdatedAt": "2026-11-29T19:05:30.000Z",
           "evidence": "Elite Futures uses an end-of-day trailing drawdown",
@@ -10708,7 +10814,7 @@
           "sourceName": "Elite account rules | Blue Guardian FAQ",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T15:59:35.908Z",
+          "consultedAt": "2026-12-07T21:18:29.925Z",
           "publishedAt": null,
           "contentUpdatedAt": "2026-11-29T19:05:30.000Z",
           "evidence": "Elite Futures: pass in as little as one trading day",
@@ -10736,7 +10842,7 @@
           "sourceName": "Elite account rules | Blue Guardian FAQ",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T15:59:35.908Z",
+          "consultedAt": "2026-12-07T21:18:29.925Z",
           "publishedAt": null,
           "contentUpdatedAt": "2026-11-29T19:05:30.000Z",
           "evidence": "Elite Futures payout: 3 days after your first trade",
@@ -10768,7 +10874,7 @@
           "sourceName": "Elite account rules | Blue Guardian FAQ",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T15:59:35.908Z",
+          "consultedAt": "2026-12-07T21:18:29.925Z",
           "publishedAt": null,
           "contentUpdatedAt": "2026-11-29T19:05:30.000Z",
           "evidence": "Elite Futures microscalping: less than 50% of your profit may come from trades held under 10 seconds",
@@ -10796,7 +10902,7 @@
           "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "{\"market\":\"futures\",\"plan\":\"elite\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"deepcharts\",\"currentPrice\":139.07,\"originalPrice\":198.67}",
@@ -10808,6 +10914,64 @@
           "quality": {
             "ok": true
           }
+        },
+        {
+          "field": "activation",
+          "value": 0,
+          "company": "Blue Guardian Futures",
+          "plan": "Elite 50K",
+          "size": 50000,
+          "phase": "funded",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426760-elite-account-rules",
+          "sourceName": "Elite account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-07T21:18:29.925Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:05:30.000Z",
+          "evidence": "Elite Futures: No monthly or activation fees",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          },
+          "optionIndependent": true,
+          "checks": [
+            "Fonte generale del piano: ricontrollare che valga per l’opzione selezionata"
+          ]
+        },
+        {
+          "field": "billing",
+          "value": "once",
+          "company": "Blue Guardian Futures",
+          "plan": "Elite 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426760-elite-account-rules",
+          "sourceName": "Elite account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-07T21:18:29.925Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:05:30.000Z",
+          "evidence": "Elite Futures: one-time purchase. No monthly or activation fees",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "optionIndependent": false,
+          "quality": {
+            "ok": true
+          },
+          "checks": [
+            "Fonte generale del piano: ricontrollare che valga per l’opzione selezionata"
+          ]
         }
       ],
       "signals": [],
@@ -11543,7 +11707,37 @@
           "sourceName": "Pricing & Plans | IQ Capital",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T15:41:11.441Z",
+          "consultedAt": "2026-12-07T21:18:30.127Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Core – Futures / 50K · $135 · Profit Target: $3,000 · Max Drawdown: $2,000 · Profit Split: 90%",
+          "association": "matched",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown"
+          },
+          "checks": [
+            "Prezzo pubblicizzato: verificare DLL, opzioni e condizioni al checkout"
+          ],
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "price",
+          "value": 135,
+          "company": "IQ Capital",
+          "plan": "Core Futures 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://www.iqcapital.io/futures",
+          "sourceName": "Futures Funded Trading | IQ Capital",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-07T21:18:30.114Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "Core – Futures / 50K · $135 · Profit Target: $3,000 · Max Drawdown: $2,000 · Profit Split: 90%",
@@ -11585,7 +11779,37 @@
           "sourceName": "Pricing & Plans | IQ Capital",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T15:41:11.441Z",
+          "consultedAt": "2026-12-07T21:18:30.127Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Rapid – Futures / 50K · $135 · Profit Target: $3,000 · Max Drawdown: $2,000 · Profit Split: 80%",
+          "association": "matched",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown"
+          },
+          "checks": [
+            "Prezzo pubblicizzato: verificare DLL, opzioni e condizioni al checkout"
+          ],
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "price",
+          "value": 135,
+          "company": "IQ Capital",
+          "plan": "Rapid Futures 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://www.iqcapital.io/futures",
+          "sourceName": "Futures Funded Trading | IQ Capital",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-07T21:18:30.114Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "Rapid – Futures / 50K · $135 · Profit Target: $3,000 · Max Drawdown: $2,000 · Profit Split: 80%",
@@ -11627,7 +11851,37 @@
           "sourceName": "Pricing & Plans | IQ Capital",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T15:41:11.441Z",
+          "consultedAt": "2026-12-07T21:18:30.127Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "Flex – Futures / 50K · $139 · Profit Target: $3,000 · Max Drawdown: $2,000 · Profit Split: 90%",
+          "association": "matched",
+          "status": "pending",
+          "conditions": {
+            "customer": "unknown"
+          },
+          "checks": [
+            "Prezzo pubblicizzato: verificare DLL, opzioni e condizioni al checkout"
+          ],
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "price",
+          "value": 139,
+          "company": "IQ Capital",
+          "plan": "Flex Futures 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://www.iqcapital.io/futures",
+          "sourceName": "Futures Funded Trading | IQ Capital",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-07T21:18:30.114Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "Flex – Futures / 50K · $139 · Profit Target: $3,000 · Max Drawdown: $2,000 · Profit Split: 90%",
@@ -11671,7 +11925,7 @@
           "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "No consistency rule",
@@ -11735,7 +11989,7 @@
           "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "{\"market\":\"futures\",\"plan\":\"zero\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"tradovate\",\"currentPrice\":111,\"originalPrice\":158.67}",
@@ -11819,7 +12073,7 @@
           "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "{\"market\":\"futures\",\"plan\":\"zero\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"tradovate\",\"currentPrice\":111,\"originalPrice\":158.67}",
@@ -11886,7 +12140,7 @@
           "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "{\"market\":\"futures\",\"plan\":\"zero\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"deepcharts\",\"currentPrice\":111,\"originalPrice\":158.67}",
@@ -11970,7 +12224,7 @@
           "sourceName": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "{\"market\":\"futures\",\"plan\":\"zero\",\"accountType\":\"standard\",\"amount\":50000,\"platform\":\"deepcharts\",\"currentPrice\":111,\"originalPrice\":158.67}",
@@ -12009,7 +12263,7 @@
           "sourceName": "Elite account rules | Blue Guardian FAQ",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T16:01:59.239Z",
+          "consultedAt": "2026-12-07T21:18:29.925Z",
           "publishedAt": null,
           "contentUpdatedAt": "2026-11-29T19:05:30.000Z",
           "evidence": "Elite Futures uses an end-of-day trailing drawdown",
@@ -12018,7 +12272,8 @@
           "scopeLevel": "program",
           "quality": {
             "ok": true
-          }
+          },
+          "optionIndependent": false
         },
         {
           "field": "activation",
@@ -12034,7 +12289,7 @@
           "sourceName": "Elite account rules | Blue Guardian FAQ",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T16:01:59.239Z",
+          "consultedAt": "2026-12-07T21:18:29.925Z",
           "publishedAt": null,
           "contentUpdatedAt": "2026-11-29T19:05:30.000Z",
           "evidence": "Elite Futures: No monthly or activation fees",
@@ -12043,7 +12298,8 @@
           "scopeLevel": "program",
           "quality": {
             "ok": true
-          }
+          },
+          "optionIndependent": true
         },
         {
           "field": "days",
@@ -12059,7 +12315,7 @@
           "sourceName": "Elite account rules | Blue Guardian FAQ",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T16:01:59.239Z",
+          "consultedAt": "2026-12-07T21:18:29.925Z",
           "publishedAt": null,
           "contentUpdatedAt": "2026-11-29T19:05:30.000Z",
           "evidence": "Elite Futures: pass in as little as one trading day",
@@ -12068,7 +12324,8 @@
           "scopeLevel": "program",
           "quality": {
             "ok": true
-          }
+          },
+          "optionIndependent": false
         },
         {
           "field": "fundedDays",
@@ -12084,7 +12341,7 @@
           "sourceName": "Elite account rules | Blue Guardian FAQ",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T16:01:59.239Z",
+          "consultedAt": "2026-12-07T21:18:29.925Z",
           "publishedAt": null,
           "contentUpdatedAt": "2026-11-29T19:05:30.000Z",
           "evidence": "Elite Futures payout: 3 days after your first trade",
@@ -12093,7 +12350,8 @@
           "scopeLevel": "program",
           "quality": {
             "ok": true
-          }
+          },
+          "optionIndependent": false
         },
         {
           "field": "shortTradeQuota",
@@ -12113,7 +12371,7 @@
           "sourceName": "Elite account rules | Blue Guardian FAQ",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T16:01:59.239Z",
+          "consultedAt": "2026-12-07T21:18:29.925Z",
           "publishedAt": null,
           "contentUpdatedAt": "2026-11-29T19:05:30.000Z",
           "evidence": "Elite Futures microscalping: less than 50% of your profit may come from trades held under 10 seconds",
@@ -12122,7 +12380,8 @@
           "scopeLevel": "program",
           "quality": {
             "ok": true
-          }
+          },
+          "optionIndependent": false
         },
         {
           "field": "bundle",
@@ -12149,13 +12408,40 @@
           "sourceName": "Futures bundle discounts | Blue Guardian FAQ",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T16:01:59.807Z",
+          "consultedAt": "2026-12-07T21:18:29.918Z",
           "publishedAt": null,
           "contentUpdatedAt": "2026-11-15T16:36:41.000Z",
           "evidence": "Futures Elite: Accounts in your order: Discount on every account | 1: 25% off | 2: 30% off | 3: 35% off | 4: 40% off | 5: 40% off, plus the 5th account free Reserve: the 5th account is 50% off instead of free",
           "association": "matched",
           "status": "pending",
           "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          },
+          "optionIndependent": false
+        },
+        {
+          "field": "billing",
+          "value": "once",
+          "company": "Blue Guardian Futures",
+          "plan": "Elite 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/faq/articles/18426760-elite-account-rules",
+          "sourceName": "Elite account rules | Blue Guardian FAQ",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-07T21:18:29.925Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-11-29T19:05:30.000Z",
+          "evidence": "Elite Futures: one-time purchase. No monthly or activation fees",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "optionIndependent": false,
           "quality": {
             "ok": true
           }
@@ -12326,7 +12612,7 @@
           "sourceName": "Futures bundle discounts | Blue Guardian FAQ",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T16:01:59.807Z",
+          "consultedAt": "2026-12-07T21:18:29.918Z",
           "publishedAt": null,
           "contentUpdatedAt": "2026-11-15T16:36:41.000Z",
           "evidence": "Futures Reserve: Accounts in your order: Discount on every account | 1: 25% off | 2: 30% off | 3: 35% off | 4: 40% off | 5: 40% off, plus the 5th account free Reserve: the 5th account is 50% off instead of free | Reserve: the 5th account is",
@@ -12335,7 +12621,8 @@
           "scopeLevel": "program",
           "quality": {
             "ok": true
-          }
+          },
+          "optionIndependent": false
         },
         {
           "field": "bundle",
@@ -18466,7 +18753,7 @@
           "sourceName": "Blue Guardian Futures Futures / Elite 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "Elite 50K / price $139.07 / Futures 50K; identical public prices on tradovate, deepcharts",
@@ -18495,7 +18782,7 @@
           "sourceName": "Blue Guardian Futures Futures / Elite 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "Elite 50K / list price $198.67",
@@ -18519,7 +18806,7 @@
           "sourceName": "Blue Guardian Futures Futures / Elite 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "Elite 50K / code DECEMBER",
@@ -18554,7 +18841,7 @@
           "sourceName": "Futures bundle discounts | Blue Guardian FAQ",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T15:59:36.212Z",
+          "consultedAt": "2026-12-07T21:18:29.918Z",
           "publishedAt": null,
           "contentUpdatedAt": "2026-11-15T16:36:41.000Z",
           "evidence": "Futures Elite: Accounts in your order: Discount on every account | 1: 25% off | 2: 30% off | 3: 35% off | 4: 40% off | 5: 40% off, plus the 5th account free Reserve: the 5th account is 50% off instead of free",
@@ -18591,7 +18878,7 @@
           "sourceName": "Blue Guardian Futures Futures / Reserve 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "Reserve 50K / price $83.07 / Futures 50K; identical public prices on tradovate, deepcharts",
@@ -18620,7 +18907,7 @@
           "sourceName": "Blue Guardian Futures Futures / Reserve 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "Reserve 50K / list price $118.67",
@@ -18644,7 +18931,7 @@
           "sourceName": "Blue Guardian Futures Futures / Reserve 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "Reserve 50K / code DECEMBER",
@@ -18718,7 +19005,7 @@
           "sourceName": "Futures bundle discounts | Blue Guardian FAQ",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-02T15:59:36.212Z",
+          "consultedAt": "2026-12-07T21:18:29.918Z",
           "publishedAt": null,
           "contentUpdatedAt": "2026-11-15T16:36:41.000Z",
           "evidence": "Futures Reserve: Accounts in your order: Discount on every account | 1: 25% off | 2: 30% off | 3: 35% off | 4: 40% off | 5: 40% off, plus the 5th account free Reserve: the 5th account is 50% off instead of free | Reserve: the 5th account is",
@@ -18755,7 +19042,7 @@
           "sourceName": "Blue Guardian Futures Futures / Zero 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "Zero 50K / price $111 / Futures 50K; identical public prices on tradovate, deepcharts",
@@ -18784,7 +19071,7 @@
           "sourceName": "Blue Guardian Futures Futures / Zero 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "Zero 50K / list price $158.67",
@@ -18808,7 +19095,7 @@
           "sourceName": "Blue Guardian Futures Futures / Zero 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "Zero 50K / code DECEMBER",
@@ -18844,7 +19131,7 @@
           "sourceName": "Blue Guardian Futures Futures / Direct 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "Direct 50K / price $325.73 / Futures 50K; identical public prices on tradovate, deepcharts",
@@ -18873,7 +19160,7 @@
           "sourceName": "Blue Guardian Futures Futures / Direct 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "Direct 50K / list price $465.33",
@@ -18897,7 +19184,7 @@
           "sourceName": "Blue Guardian Futures Futures / Direct 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "Direct 50K / code DECEMBER",
@@ -18932,7 +19219,7 @@
           "sourceName": "Économisez jusqu’à 100 % : remises sur les comptes multiples Blue Guardian Futures",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-11-03T16:34:43.393Z",
+          "consultedAt": "2026-11-29T05:50:17.141Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "Direct: 1st Account 25% Off | 2nd Account 30% Off | 3rd Account 35% Off | 4th Account 40% Off | 5th Account 100% Off",
@@ -18941,7 +19228,10 @@
           "scopeLevel": "program",
           "checks": [
             "Confermare listino, modello e cumulabilità; non sommare il coupon singolo"
-          ]
+          ],
+          "quality": {
+            "ok": true
+          }
         }
       ],
       "signals": [],
@@ -20421,10 +20711,10 @@
           "sourceName": "Blue Guardian Futures Futures / Instant Reserve 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
-          "evidence": "{\"market\":\"futures\",\"plan\":\"Instant Reserve 50K\",\"size\":50000,\"price\":399,\"listPrice\":570,\"coupon\":\"BG25\"}",
+          "evidence": "{\"market\":\"futures\",\"plan\":\"Instant Reserve 50K\",\"size\":50000,\"price\":399,\"listPrice\":570,\"coupon\":\"DECEMBER\"}",
           "association": "matched",
           "status": "pending",
           "conditions": {
@@ -20452,10 +20742,10 @@
           "sourceName": "Blue Guardian Futures Futures / Instant Reserve 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
-          "evidence": "{\"market\":\"futures\",\"plan\":\"Instant Reserve 50K\",\"size\":50000,\"price\":399,\"listPrice\":570,\"coupon\":\"BG25\"}",
+          "evidence": "{\"market\":\"futures\",\"plan\":\"Instant Reserve 50K\",\"size\":50000,\"price\":399,\"listPrice\":570,\"coupon\":\"DECEMBER\"}",
           "association": "matched",
           "status": "pending",
           "quality": {
@@ -20503,7 +20793,7 @@
           "sourceName": "Blue Guardian Futures Futures / Instant Reserve 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "Instant Reserve 50K / per account one-time",
@@ -20527,7 +20817,7 @@
           "sourceName": "Blue Guardian Futures Futures / Instant Reserve 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "Instant Reserve 50K / Skip evaluation. Funded from day one",
@@ -20551,7 +20841,7 @@
           "sourceName": "Blue Guardian Futures Futures / Instant Reserve 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "Instant Reserve payout: Minimum Trading Days 7; You need 7 qualifying days before requesting a payout. A day qualifies when you make over $250 profit.",
@@ -20575,7 +20865,7 @@
           "sourceName": "Blue Guardian Futures Futures / Instant Reserve 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "Instant Reserve Max Loss: $$2,500 EOD Trailing",
@@ -20599,7 +20889,7 @@
           "sourceName": "Blue Guardian Futures Futures / Instant Reserve 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
           "sourceType": "official",
           "method": "http",
-          "consultedAt": "2026-12-03T10:41:33.415Z",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
           "publishedAt": null,
           "contentUpdatedAt": null,
           "evidence": "Instant Reserve max funded accounts per trader: 5",
@@ -20634,6 +20924,33 @@
           "status": "pending",
           "checks": [
             "Bundle applicato al prezzo pubblicato, senza sommare di nuovo BG25"
+          ],
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "couponReference",
+          "value": "DECEMBER",
+          "company": "Blue Guardian Futures",
+          "plan": "Instant Reserve 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://blueguardian.com/home?market=futures",
+          "sourceName": "Blue Guardian Futures Futures / Instant Reserve 50K | Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-07T21:18:29.947Z",
+          "publishedAt": null,
+          "contentUpdatedAt": null,
+          "evidence": "{\"market\":\"futures\",\"plan\":\"Instant Reserve 50K\",\"size\":50000,\"price\":399,\"listPrice\":570,\"coupon\":\"DECEMBER\"}",
+          "association": "ambiguous",
+          "status": "pending",
+          "checks": [
+            "Codice presente nella scheda, ma percentuale e prezzo live non coincidono: non usarlo per calcolare il costo"
           ],
           "quality": {
             "ok": true
@@ -21075,6 +21392,417 @@
           "evidence": "On Demand Payouts",
           "association": "matched",
           "status": "pending",
+          "quality": {
+            "ok": true
+          }
+        }
+      ],
+      "signals": [],
+      "entityType": "plan"
+    },
+    {
+      "id": "iqcapital-current-flex",
+      "company": "IQ Capital",
+      "companyKey": "iqcapital",
+      "plan": "Flex Futures 50K",
+      "size": 50000,
+      "observations": [
+        {
+          "field": "days",
+          "value": 1,
+          "company": "IQ Capital",
+          "plan": "Flex Futures 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://support.iqcapital.io/en/articles/18320032-new-flex-plan-challenge-funded",
+          "sourceName": "NEW: Flex Plan Challenge & Funded | IQ Capital Help Center",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-07T21:19:01.930Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-12-07T14:09:56Z",
+          "evidence": "Flex Futures 50K / Can pass in just one day; no minimum trading days. Base consistency still applies.",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "evaluationConsistency",
+          "value": 50,
+          "company": "IQ Capital",
+          "plan": "Flex Futures 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://support.iqcapital.io/en/articles/18320032-new-flex-plan-challenge-funded",
+          "sourceName": "NEW: Flex Plan Challenge & Funded | IQ Capital Help Center",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-07T21:19:01.930Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-12-07T14:09:56Z",
+          "evidence": "Flex Futures 50K / Base challenge Consistency 50%; No-Consistency upgrade costs $40",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "eval_profit_target",
+          "value": 3000,
+          "company": "IQ Capital",
+          "plan": "Flex Futures 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://support.iqcapital.io/en/articles/18320032-new-flex-plan-challenge-funded",
+          "sourceName": "NEW: Flex Plan Challenge & Funded | IQ Capital Help Center",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-07T21:19:01.930Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-12-07T14:09:56Z",
+          "evidence": "Flex Futures 50K / Profit Target: $3.000",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "eval_max_loss",
+          "value": 2000,
+          "company": "IQ Capital",
+          "plan": "Flex Futures 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://support.iqcapital.io/en/articles/18320032-new-flex-plan-challenge-funded",
+          "sourceName": "NEW: Flex Plan Challenge & Funded | IQ Capital Help Center",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-07T21:19:01.930Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-12-07T14:09:56Z",
+          "evidence": "Flex Futures 50K / Max Drawdown: $2.000",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "eval_dll",
+          "value": 1300,
+          "company": "IQ Capital",
+          "plan": "Flex Futures 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://support.iqcapital.io/en/articles/18320032-new-flex-plan-challenge-funded",
+          "sourceName": "NEW: Flex Plan Challenge & Funded | IQ Capital Help Center",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-07T21:19:01.930Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-12-07T14:09:56Z",
+          "evidence": "Flex Futures 50K / Daily Loss Limit (DLL): $1.300*",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "consistencyUpgrade",
+          "value": 40,
+          "company": "IQ Capital",
+          "plan": "Flex Futures 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://support.iqcapital.io/en/articles/18320032-new-flex-plan-challenge-funded",
+          "sourceName": "NEW: Flex Plan Challenge & Funded | IQ Capital Help Center",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-07T21:19:01.930Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-12-07T14:09:56Z",
+          "evidence": "Flex Futures 50K / No-Consistency-Upgrade*: $40",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "dllUpgrade",
+          "value": 30,
+          "company": "IQ Capital",
+          "plan": "Flex Futures 50K",
+          "size": 50000,
+          "phase": "evaluation",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://support.iqcapital.io/en/articles/18320032-new-flex-plan-challenge-funded",
+          "sourceName": "NEW: Flex Plan Challenge & Funded | IQ Capital Help Center",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-07T21:19:01.930Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-12-07T14:09:56Z",
+          "evidence": "Flex Futures 50K / No-DLL-Upgrade**: $30",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "activation",
+          "value": 0,
+          "company": "IQ Capital",
+          "plan": "Flex Futures 50K",
+          "size": 50000,
+          "phase": "funded",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://support.iqcapital.io/en/articles/18320032-new-flex-plan-challenge-funded",
+          "sourceName": "NEW: Flex Plan Challenge & Funded | IQ Capital Help Center",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-07T21:19:01.930Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-12-07T14:09:56Z",
+          "evidence": "Flex Futures 50K / Activation is free of charge",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "drawdown",
+          "value": "EOD",
+          "company": "IQ Capital",
+          "plan": "Flex Futures 50K",
+          "size": 50000,
+          "phase": "both",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://support.iqcapital.io/en/articles/18320032-new-flex-plan-challenge-funded",
+          "sourceName": "NEW: Flex Plan Challenge & Funded | IQ Capital Help Center",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-07T21:19:01.930Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-12-07T14:09:56Z",
+          "evidence": "Flex Futures 50K / After the first Performance Reward the End-of-Day (EOD) drawdown is adjusted to the starting balance",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "fundedDays",
+          "value": 5,
+          "company": "IQ Capital",
+          "plan": "Flex Futures 50K",
+          "size": 50000,
+          "phase": "funded",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://support.iqcapital.io/en/articles/18320032-new-flex-plan-challenge-funded",
+          "sourceName": "NEW: Flex Plan Challenge & Funded | IQ Capital Help Center",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-07T21:19:01.930Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-12-07T14:09:56Z",
+          "evidence": "Flex Futures 50K / A performance reward can be requested after 5 profitable trading days; minimum $250 per profitable day on 50K",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "onDemand",
+          "value": false,
+          "company": "IQ Capital",
+          "plan": "Flex Futures 50K",
+          "size": 50000,
+          "phase": "funded",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://support.iqcapital.io/en/articles/18320032-new-flex-plan-challenge-funded",
+          "sourceName": "NEW: Flex Plan Challenge & Funded | IQ Capital Help Center",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-07T21:19:01.930Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-12-07T14:09:56Z",
+          "evidence": "Flex Futures 50K / Each reward requires 5 profitable trading days, not unrestricted on-demand withdrawals",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "capacity",
+          "value": 5,
+          "company": "IQ Capital",
+          "plan": "Flex Futures 50K",
+          "size": 50000,
+          "phase": "funded",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://support.iqcapital.io/en/articles/18320032-new-flex-plan-challenge-funded",
+          "sourceName": "NEW: Flex Plan Challenge & Funded | IQ Capital Help Center",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-07T21:19:01.930Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-12-07T14:09:56Z",
+          "evidence": "Flex Futures 50K / Flex funded Max. Accounts 5",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "funded_min_profit_day",
+          "value": 250,
+          "company": "IQ Capital",
+          "plan": "Flex Futures 50K",
+          "size": 50000,
+          "phase": "funded",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://support.iqcapital.io/en/articles/18320032-new-flex-plan-challenge-funded",
+          "sourceName": "NEW: Flex Plan Challenge & Funded | IQ Capital Help Center",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-07T21:19:01.930Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-12-07T14:09:56Z",
+          "evidence": "Flex Futures 50K / Minimum Profit Day: $250",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "funded_dll",
+          "value": 1300,
+          "company": "IQ Capital",
+          "plan": "Flex Futures 50K",
+          "size": 50000,
+          "phase": "funded",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://support.iqcapital.io/en/articles/18320032-new-flex-plan-challenge-funded",
+          "sourceName": "NEW: Flex Plan Challenge & Funded | IQ Capital Help Center",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-07T21:19:01.930Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-12-07T14:09:56Z",
+          "evidence": "Flex Futures 50K / Daily Loss Limit (DLL): $1.300*",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "funded_consistency",
+          "value": "none",
+          "company": "IQ Capital",
+          "plan": "Flex Futures 50K",
+          "size": 50000,
+          "phase": "funded",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://support.iqcapital.io/en/articles/18320032-new-flex-plan-challenge-funded",
+          "sourceName": "NEW: Flex Plan Challenge & Funded | IQ Capital Help Center",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-07T21:19:01.930Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-12-07T14:09:56Z",
+          "evidence": "Flex Futures 50K / Funded Consistency: Keine (none)",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
+          "quality": {
+            "ok": true
+          }
+        },
+        {
+          "field": "funded_max_payouts",
+          "value": 5,
+          "company": "IQ Capital",
+          "plan": "Flex Futures 50K",
+          "size": 50000,
+          "phase": "funded",
+          "platform": null,
+          "addons": [],
+          "customerCondition": null,
+          "source": "https://support.iqcapital.io/en/articles/18320032-new-flex-plan-challenge-funded",
+          "sourceName": "NEW: Flex Plan Challenge & Funded | IQ Capital Help Center",
+          "sourceType": "official",
+          "method": "http",
+          "consultedAt": "2026-12-07T21:19:01.930Z",
+          "publishedAt": null,
+          "contentUpdatedAt": "2026-12-07T14:09:56Z",
+          "evidence": "Flex Futures 50K / The account will be closed after the fifth payout",
+          "association": "matched",
+          "status": "pending",
+          "scopeLevel": "program",
           "quality": {
             "ok": true
           }
@@ -24430,39 +25158,6 @@
       "method": "http"
     },
     {
-      "url": "https://hub.the5ers.com/en/go/leaderboard",
-      "sourceType": "secondary",
-      "title": "The5ers",
-      "description": "The5ers",
-      "readAt": "2026-12-07T06:37:17.045Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://terminal.the5ers.com/",
-      "sourceType": "secondary",
-      "title": "5ers Trading Platform",
-      "description": "5ers Trading Platform 5ers Trading Platform Loading... Logout Loading TradingView...",
-      "readAt": "2026-12-07T06:37:17.605Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://app.the5ers.com/",
-      "sourceType": "secondary",
-      "title": "The5ers cTrader | Open Trading Platform",
-      "description": "The5ers cTrader | Open Trading Platform",
-      "readAt": "2026-12-07T06:37:18.188Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
       "url": "https://the5ers.com/bootcamp/",
       "sourceType": "official",
       "title": "The Bootcamp program - $95 | The5ers | The5ers",
@@ -24507,17 +25202,6 @@
       "method": "http"
     },
     {
-      "url": "https://trader.ftmo.com/auth-error",
-      "sourceType": "secondary",
-      "title": "FTMO",
-      "description": "FTMO",
-      "readAt": "2026-12-07T06:37:24.871Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
       "url": "https://promo.ftmo.com/special-november-deal-2026/",
       "sourceType": "secondary",
       "title": "Special November Deal 2026 | FTMO",
@@ -24534,17 +25218,6 @@
       "title": "Instant Prop Trading Account | FTMO",
       "description": "Instant Prop Trading Account | FTMO Get Started Get Started Get Started New FTMO Instant Account FTMO Instant Account Direct access to an FTMO Account activated the moment you buy. Focus on your consistent simulated profits from day one. Direct access to an FTMO Account activated the moment you buy. Focus on your consistent simulated profits from day one. Direct access to an FTMO Account activated the moment you buy. Focus on your consistent profits from day one. Get Started Get Started See Why Instant See Why Instant Up to $100K Up to $100K Up to $100K 90% Reward Ratio 90% Reward Ratio 90% Reward Ratio 10% Max Loss 10% Max Loss 10% Max Loss Up to 1:100 Leverage Up to 1:100 Leverage Up to 1:100 Leverage Trustpilot Established in 2015 Clients worldwide 4.5M+ Paid in rewards $650M+ Countries served 140+ Why Choose Instant Account? The direct route to simulated capital. Your FTMO Instant Account activates on purchase, so you can put your strategy to work right away. Get Started Get Started 413x352 Sell / Buy, chart running idle live -> 413x352 position open, P/L in the header reward -> 413x221 &quot;Rewards to Claim&quot; claimed -> 463x108 becomes the &quot;Just now&quot; chip on the payout wall Deep-link any of them with a hash: #trade #live #reward #claimed Press R, or the on-screen button, to reset. INTERACTION Sell and Buy are mirrored: Buy climbs, Sell falls, both profit. Take Profit is live whenever the position is actually in profit and banks exactly the figure on screen; it goes inert only while P/L is at or below zero. Leave it alone and it plays itself through to the payout wall, then holds - it never loops back on its own. TUNING - all near the top of the script, all documented in place TICK_IDLE / TICK_LIVE ms per candle; higher = slower scroll TRADE_SPAN seconds from open to full target; retimes the whole P/L curve, its noise and the chart amplitude TARGET_PNL the profit a position runs to VOLATILITY wobble around the curve only PNL_HZ / PNL_STEP how ofte",
       "readAt": "2026-12-07T06:37:25.159Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://academy.ftmo.com/",
-      "sourceType": "secondary",
-      "title": "FTMO Academy",
-      "description": "FTMO Academy Dashboard Courses Glossary Bookmarks FAQ Dashboard Trading Education, from the Ground Up Structured theory, quizzes that check you actually got it, and interactive drills on real chart data. Browse Courses Play video Take a quick look inside What you’ll learn, how the drills work, and what you walk away with. Your complete trading curriculum Study Short, focused lessons written by FTMO traders and psychologists. Practice Interactive drills and quizzes lock in each concept. Test Pass the final test for each course and earn your certificate. Earn all 7 certificates and get 20% off your FTMO Challenge Create Account to Get More Reading is open for everyone. An account unlocks the rest — practice, tests, and a record of what you&#x27;ve done. Read all topics and lessons Search the full trading glossary Run interactive drills (requires an account) Take topic quizzes and course tests (requires an account) Earn certificates and save bookmarks (requires an account) Create account All information provided on this site is intended solely for educational purposes related to trading on financial markets and does not serve in any way as a specific investment recommendation, business recommendation, investment opportunity analysis or similar general recommendation regarding the trading of investment instruments. FTMO only provides services of simulated trading and educational tools for traders. The information on this site is not directed at residents in any country or jurisdiction where such distribution or use would be contrary to local laws or regulations. FTMO companies do not act as a broker and do not accept any deposits. The offered technical solution for the FTMO platforms and data feed is powered by liquidity providers. Made with ❤ for trading. All rights reserved. Terms & Conditions Privacy Policy Cookies",
-      "readAt": "2026-12-07T06:37:26.413Z",
       "publishedAt": null,
       "contentUpdatedAt": null,
       "status": "read",
@@ -24671,17 +25344,6 @@
       "method": "http"
     },
     {
-      "url": "https://trading.uprofit.com/TradingPlatform",
-      "sourceType": "secondary",
-      "title": "Trading Platform",
-      "description": "Trading Platform {\"BVD\":\"{\\\"version\\\":3,\\\"build\\\":122,\\\"build_version\\\":8,\\\"developer_version\\\":0,\\\"date_day\\\":\\\"7.8.2026\\\",\\\"date_time\\\":\\\"19:49:45\\\",\\\"force_update\\\":false}\",\"lls\":false,\"FLS\":5,\"ER\":-1,\"LST\":null,\"SLL\":true,\"LL\":\"en\"} You need to enable JavaScript in order to visit our site!",
-      "readAt": "2026-12-05T06:16:26.253Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
       "url": "https://propfirmmap.com/firms/uprofit",
       "sourceType": "secondary",
       "title": "Uprofit Review 2026: Grade B+ · 3.4★ · 80% Split - PropFirmMap",
@@ -24804,39 +25466,6 @@
       "title": "FXIFY",
       "description": "FXIFY Menu How it Works Plans Starter Plan Expert Plan Affiliate Support FAQs Contact us Blog Login Get Funded Get started today Sign up, select your desired challenge account and Get Funded Choose your Plan Your Time Is Now Here The FXIFY beta has opened for registration and your position in the queue means that your wait is over. See our plans below and begin your journey today. Scroll to explore Choose what&#x27;s best for you $50,000 account $100,000 account $150,000 account Our Benefits Why choose FXIFY Futures Unlock your potential as a trader with our exclusive opportunities and resources designed to help you thrive in the futures trading world. By Trading with us, you gain access to a suite of benefits tailored to enhance your trading journey Get Funded 0. 1 Relax Take your time to pass Unlimited trading days on all plans and get funded in as little as three trading days (expert plan) 0. 2 Your rules No maximum request amount Request up to full above-buffer performance after 14 calendar days 0. 3 Freedom Frequent payouts After 14 days you may request your payout and it will be processed with in 24-48 hours 0. 4 Benefit Up to 100% performance split The standard account offers an 80% split and the expert account offers a 90% split by default. Maximise your performance with a 10% increase in split at the checkout. 0. 5 Advantage Free level 1 data On all plans including standard and expert evaluation and live sim accounts. Our Most Asked Questions Can&#x27;t find the answer you need? Explore more questions and answers on the FAQ page View all Get started today with FXIFY Futures Sign up, select your desired challenge account and Get Funded © 2023 - 2025 FXIFY Futures. All rights reserved.",
       "readAt": "2026-12-07T06:37:12.065Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://mt5.the5ers.com/terminal",
-      "sourceType": "secondary",
-      "title": "Terminal",
-      "description": "Terminal",
-      "readAt": "2026-12-07T06:37:18.920Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://hub.the5ers.com/en/go/trade-talk",
-      "sourceType": "secondary",
-      "title": "The5ers",
-      "description": "The5ers",
-      "readAt": "2026-12-06T06:11:23.732Z",
-      "publishedAt": null,
-      "contentUpdatedAt": null,
-      "status": "read",
-      "method": "http"
-    },
-    {
-      "url": "https://academy.ftmo.com/en",
-      "sourceType": "secondary",
-      "title": "FTMO Academy",
-      "description": "FTMO Academy Dashboard Courses Glossary Bookmarks FAQ Dashboard Trading Education, from the Ground Up Structured theory, quizzes that check you actually got it, and interactive drills on real chart data. Browse Courses Play video Take a quick look inside What you’ll learn, how the drills work, and what you walk away with. Your complete trading curriculum Study Short, focused lessons written by FTMO traders and psychologists. Practice Interactive drills and quizzes lock in each concept. Test Pass the final test for each course and earn your certificate. Earn all 7 certificates and get 20% off your FTMO Challenge Create Account to Get More Reading is open for everyone. An account unlocks the rest — practice, tests, and a record of what you&#x27;ve done. Read all topics and lessons Search the full trading glossary Run interactive drills (requires an account) Take topic quizzes and course tests (requires an account) Earn certificates and save bookmarks (requires an account) Create account All information provided on this site is intended solely for educational purposes related to trading on financial markets and does not serve in any way as a specific investment recommendation, business recommendation, investment opportunity analysis or similar general recommendation regarding the trading of investment instruments. FTMO only provides services of simulated trading and educational tools for traders. The information on this site is not directed at residents in any country or jurisdiction where such distribution or use would be contrary to local laws or regulations. FTMO companies do not act as a broker and do not accept any deposits. The offered technical solution for the FTMO platforms and data feed is powered by liquidity providers. Made with ❤ for trading. All rights reserved. Terms & Conditions Privacy Policy Cookies",
-      "readAt": "2026-12-06T06:11:25.772Z",
       "publishedAt": null,
       "contentUpdatedAt": null,
       "status": "read",
@@ -25002,6 +25631,132 @@
       "contentUpdatedAt": "2024-11-13T21:26:03.779Z",
       "status": "read",
       "method": "http"
+    },
+    {
+      "url": "https://www.iqcapital.io/futures",
+      "readAt": "2026-12-07T21:18:30.114Z",
+      "status": "read",
+      "sourceType": "official",
+      "title": "Futures Funded Trading | IQ Capital"
+    },
+    {
+      "url": "https://www.iqcapital.io/pricing",
+      "readAt": "2026-12-07T21:18:30.127Z",
+      "status": "read",
+      "sourceType": "official",
+      "title": "Pricing & Plans | IQ Capital"
+    },
+    {
+      "url": "https://support.iqcapital.io/en/articles/18320032-new-flex-plan-challenge-funded",
+      "readAt": "2026-12-07T21:19:01.930Z",
+      "status": "read",
+      "sourceType": "official",
+      "title": "NEW: Flex Plan Challenge & Funded | IQ Capital Help Center"
+    },
+    {
+      "url": "https://blueguardian.com/home?market=futures",
+      "readAt": "2026-12-07T21:18:29.947Z",
+      "status": "read",
+      "sourceType": "official",
+      "title": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts"
+    },
+    {
+      "url": "https://blueguardian.com/faq/articles/18426760-elite-account-rules",
+      "readAt": "2026-12-07T21:18:29.925Z",
+      "status": "read",
+      "sourceType": "official",
+      "title": "Elite account rules | Blue Guardian FAQ"
+    },
+    {
+      "url": "https://blueguardian.com/faq/articles/18426642-futures-bundle-discounts",
+      "readAt": "2026-12-07T21:18:29.918Z",
+      "status": "read",
+      "sourceType": "official",
+      "title": "Futures bundle discounts | Blue Guardian FAQ"
+    },
+    {
+      "url": "https://www.iqcapital.io/futures",
+      "readAt": "2026-12-07T21:18:30.114Z",
+      "status": "read",
+      "sourceType": "official",
+      "title": "Futures Funded Trading | IQ Capital"
+    },
+    {
+      "url": "https://www.iqcapital.io/pricing",
+      "readAt": "2026-12-07T21:18:30.127Z",
+      "status": "read",
+      "sourceType": "official",
+      "title": "Pricing & Plans | IQ Capital"
+    },
+    {
+      "url": "https://support.iqcapital.io/en/articles/18320032-new-flex-plan-challenge-funded",
+      "readAt": "2026-12-07T21:19:01.930Z",
+      "status": "read",
+      "sourceType": "official",
+      "title": "NEW: Flex Plan Challenge & Funded | IQ Capital Help Center"
+    },
+    {
+      "url": "https://blueguardian.com/home?market=futures",
+      "readAt": "2026-12-07T21:18:29.947Z",
+      "status": "read",
+      "sourceType": "official",
+      "title": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts"
+    },
+    {
+      "url": "https://blueguardian.com/faq/articles/18426760-elite-account-rules",
+      "readAt": "2026-12-07T21:18:29.925Z",
+      "status": "read",
+      "sourceType": "official",
+      "title": "Elite account rules | Blue Guardian FAQ"
+    },
+    {
+      "url": "https://blueguardian.com/faq/articles/18426642-futures-bundle-discounts",
+      "readAt": "2026-12-07T21:18:29.918Z",
+      "status": "read",
+      "sourceType": "official",
+      "title": "Futures bundle discounts | Blue Guardian FAQ"
+    },
+    {
+      "url": "https://www.iqcapital.io/futures",
+      "readAt": "2026-12-07T21:18:30.114Z",
+      "status": "read",
+      "sourceType": "official",
+      "title": "Futures Funded Trading | IQ Capital"
+    },
+    {
+      "url": "https://www.iqcapital.io/pricing",
+      "readAt": "2026-12-07T21:18:30.127Z",
+      "status": "read",
+      "sourceType": "official",
+      "title": "Pricing & Plans | IQ Capital"
+    },
+    {
+      "url": "https://support.iqcapital.io/en/articles/18320032-new-flex-plan-challenge-funded",
+      "readAt": "2026-12-07T21:19:01.930Z",
+      "status": "read",
+      "sourceType": "official",
+      "title": "NEW: Flex Plan Challenge & Funded | IQ Capital Help Center"
+    },
+    {
+      "url": "https://blueguardian.com/home?market=futures",
+      "readAt": "2026-12-07T21:18:29.947Z",
+      "status": "read",
+      "sourceType": "official",
+      "title": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts"
+    },
+    {
+      "url": "https://blueguardian.com/faq/articles/18426760-elite-account-rules",
+      "readAt": "2026-12-07T21:18:29.925Z",
+      "status": "read",
+      "sourceType": "official",
+      "title": "Elite account rules | Blue Guardian FAQ"
+    },
+    {
+      "url": "https://blueguardian.com/faq/articles/18426642-futures-bundle-discounts",
+      "readAt": "2026-12-07T21:18:29.918Z",
+      "status": "read",
+      "sourceType": "official",
+      "title": "Futures bundle discounts | Blue Guardian FAQ"
     }
   ],
   "attempts": [
@@ -27408,38 +28163,6 @@
       "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
     },
     {
-      "source": "https://hub.the5ers.com/en/go/leaderboard",
-      "sourceType": "secondary",
-      "sourceName": "The5ers",
-      "consultedAt": "2026-12-07T06:37:17.045Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://terminal.the5ers.com/",
-      "sourceType": "secondary",
-      "sourceName": "5ers Trading Platform",
-      "consultedAt": "2026-12-07T06:37:17.605Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://app.the5ers.com/",
-      "sourceType": "secondary",
-      "sourceName": "The5ers cTrader | Open Trading Platform",
-      "consultedAt": "2026-12-07T06:37:18.188Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://mt5.the5ers.com/terminal",
-      "sourceType": "secondary",
-      "sourceName": "Terminal",
-      "consultedAt": "2026-12-07T06:37:18.920Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
       "source": "https://lp.the5ers.com/market-masters-2026/",
       "sourceType": "secondary",
       "sourceName": "Market Masters | Free Masterclasses + $13K Cash Prizes",
@@ -27466,58 +28189,10 @@
     {
       "source": "https://ftmo.com/en/reward-growth-and-scaling-plan/",
       "sourceType": "official",
-      "note": "Variante individuata: Scaling plan Grow up to $2M",
-      "company": "FTMO"
-    },
-    {
-      "source": "https://ftmo.com/en/reward-growth-and-scaling-plan/",
-      "sourceType": "official",
-      "note": "Variante individuata: Scaling plan",
-      "company": "FTMO"
-    },
-    {
-      "source": "https://ftmo.com/en/reward-growth-and-scaling-plan/",
-      "sourceType": "official",
       "sourceName": "Reward Growth and Scaling Plan | FTMO",
       "consultedAt": "2026-12-07T06:37:20.539Z",
       "publishedAt": "2024-04-26T13:06:08+00:00",
       "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://ftmo.com/es/reward-growth-and-scaling-plan/",
-      "sourceType": "official",
-      "note": "Variante individuata: Español",
-      "company": "FTMO"
-    },
-    {
-      "source": "https://ftmo.com/it/reward-growth-and-scaling-plan/",
-      "sourceType": "official",
-      "note": "Variante individuata: Italiano",
-      "company": "FTMO"
-    },
-    {
-      "source": "https://ftmo.com/de/reward-growth-and-scaling-plan/",
-      "sourceType": "official",
-      "note": "Variante individuata: Deutsch",
-      "company": "FTMO"
-    },
-    {
-      "source": "https://ftmo.com/es/reward-growth-and-scaling-plan/",
-      "sourceType": "official",
-      "note": "Variante individuata: Español",
-      "company": "FTMO"
-    },
-    {
-      "source": "https://ftmo.com/it/reward-growth-and-scaling-plan/",
-      "sourceType": "official",
-      "note": "Variante individuata: Italiano",
-      "company": "FTMO"
-    },
-    {
-      "source": "https://ftmo.com/de/reward-growth-and-scaling-plan/",
-      "sourceType": "official",
-      "note": "Variante individuata: Deutsch",
-      "company": "FTMO"
     },
     {
       "source": "https://ftmo.com/es/reward-growth-and-scaling-plan/",
@@ -27530,46 +28205,10 @@
     {
       "source": "https://ftmo.com/it/reward-growth-and-scaling-plan/",
       "sourceType": "official",
-      "note": "Variante individuata: Italiano",
-      "company": "FTMO"
-    },
-    {
-      "source": "https://ftmo.com/de/reward-growth-and-scaling-plan/",
-      "sourceType": "official",
-      "note": "Variante individuata: Deutsch",
-      "company": "FTMO"
-    },
-    {
-      "source": "https://ftmo.com/it/reward-growth-and-scaling-plan/",
-      "sourceType": "official",
-      "note": "Variante individuata: Italiano",
-      "company": "FTMO"
-    },
-    {
-      "source": "https://ftmo.com/de/reward-growth-and-scaling-plan/",
-      "sourceType": "official",
-      "note": "Variante individuata: Deutsch",
-      "company": "FTMO"
-    },
-    {
-      "source": "https://ftmo.com/it/reward-growth-and-scaling-plan/",
-      "sourceType": "official",
       "sourceName": "Crescita della remunerazione e Scaling Plan | FTMO",
       "consultedAt": "2026-12-07T06:37:22.745Z",
       "publishedAt": "2024-04-26T13:06:08+00:00",
       "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://ftmo.com/de/reward-growth-and-scaling-plan/",
-      "sourceType": "official",
-      "note": "Variante individuata: Deutsch",
-      "company": "FTMO"
-    },
-    {
-      "source": "https://ftmo.com/de/reward-growth-and-scaling-plan/",
-      "sourceType": "official",
-      "note": "Variante individuata: Deutsch",
-      "company": "FTMO"
     },
     {
       "source": "https://ftmo.com/de/reward-growth-and-scaling-plan/",
@@ -27604,26 +28243,10 @@
       "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
     },
     {
-      "source": "https://trader.ftmo.com/auth-error",
-      "sourceType": "secondary",
-      "sourceName": "FTMO",
-      "consultedAt": "2026-12-07T06:37:24.871Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
       "source": "https://promo.ftmo.com/instant-account/",
       "sourceType": "secondary",
       "sourceName": "Instant Prop Trading Account | FTMO",
       "consultedAt": "2026-12-07T06:37:25.159Z",
-      "publishedAt": null,
-      "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://academy.ftmo.com/",
-      "sourceType": "secondary",
-      "sourceName": "FTMO Academy",
-      "consultedAt": "2026-12-07T06:37:26.413Z",
       "publishedAt": null,
       "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
     },
@@ -27694,40 +28317,10 @@
     {
       "source": "https://toponefutures.com/elite-access",
       "sourceType": "official",
-      "note": "Variante individuata: Get started for only $39",
-      "company": "Top One"
-    },
-    {
-      "source": "https://toponefutures.com/elite-access",
-      "sourceType": "official",
       "sourceName": "Trade Up to $150K for $39 – Elite Access Challenge | Top One Futures",
       "consultedAt": "2026-12-07T06:37:32.575Z",
       "publishedAt": null,
       "note": "Fonte letta; piano/variante 50K non associati in modo univoco"
-    },
-    {
-      "source": "https://phidiaspropfirm.com/rules#elite-master",
-      "sourceType": "official",
-      "note": "Variante individuata: ELITE & MASTER LIVE",
-      "company": "Phidias"
-    },
-    {
-      "source": "https://phidiaspropfirm.com/rules#elite-master",
-      "sourceType": "official",
-      "note": "Variante individuata: ELITE & MASTER LIVE Accounts",
-      "company": "Phidias"
-    },
-    {
-      "source": "https://phidiaspropfirm.com/rules#elite-master",
-      "sourceType": "official",
-      "note": "Variante individuata: ELITE & MASTER LIVE Accounts",
-      "company": "Phidias"
-    },
-    {
-      "source": "https://phidiaspropfirm.com/rules#elite-master",
-      "sourceType": "official",
-      "note": "Variante individuata: ELITE & MASTER LIVE",
-      "company": "Phidias"
     },
     {
       "source": "https://www.iqcapital.io/elite",
@@ -27804,7 +28397,7 @@
   "omitted": 97,
   "note": "Ricerca ampia ma limitata: fonti lette e tentativi visibili. I dati sono preliminari; nessuna conferma o modifica dell’inventario.",
   "sourceValidation": {
-    "removedSources": 4,
+    "removedSources": 0,
     "policy": "Identità della società e settore prop trading; domini ufficiali distinti dagli omonimi"
   }
 }

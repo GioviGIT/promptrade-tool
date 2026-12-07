@@ -7,7 +7,7 @@ test('New IQ Capital plans can fill a weekly shortfall without requiring a confi
  const plans=F.plansFrom(doc,{id:'iqcapital',companyKey:'iqcapital',name:'IQ Capital',plan:'Flex Futures 50K'});s.wideResearch={plans:[...plans,{...structuredClone(plans[0]),id:'variant',platform:'Tradovate'}]};
  let result=O.build(s,M,P),row=result.rows.find(x=>x.qty);a.equal(row.plan,'Flex Futures 50K');a.equal(row.companyKey,'iqcapital');a.equal(row.qty,5);a.equal(row.lot.total,695);a.equal(row.confirmedQty,0);a.equal(result.rows.filter(x=>x.qty).length,1);a.equal(result.selected,5);
  // New candidates fill only spare places; saved quantities keep priority.
- const other={...structuredClone(seed.firms.find(f=>f.id==='aqua')),id:'other',companyKey:'other',offer:null};s.firms=[other];s.weeklyChoices={MIKI:{'catalog-other':{qty:5}}};s.criteria.target=10;result=O.build(s,M,P);a.equal(result.rows.find(r=>r.companyKey==='iqcapital'&&r.qty).qty,5);a.equal(result.rows.find(r=>r.id==='catalog-other').qty,5);
+ const other={...structuredClone(seed.firms.find(f=>f.id==='aqua')),id:'other',companyKey:'other',offer:offer(100,'TEST')};s.firms=[other];s.weeklyChoices={MIKI:{'catalog-other':{qty:5}}};s.criteria.target=10;result=O.build(s,M,P);a.equal(result.rows.find(r=>r.companyKey==='iqcapital'&&r.qty).qty,5);a.equal(result.rows.find(r=>r.id==='catalog-other').qty,5);
  s.criteria.target=5;result=O.build(s,M,P);a.equal(result.rows.find(r=>r.id==='catalog-other').qty,5);a.equal(result.rows.filter(r=>r.companyKey==='iqcapital').reduce((n,r)=>n+r.qty,0),0);
  s.weeklyChoices={};s.firms=[];s.criteria.target=20;
  s.purchaseStatus={MIKI:{iqcapital:{enabled:false,reason:'Bannato'}}};a.equal(O.build(s,M,P).selected,0);s.activePlayer='GIOVI';a.equal(O.build(s,M,P).selected,5);
@@ -25,8 +25,8 @@ test('Lucid inventory allows five but the actual evaluation price still has to m
  const s=fresh(),f=s.firms.find(f=>f.id==='lucid');s.firms=[f];f.offer=null;
  s.accounts=[{id:'L1',player:s.activePlayer,firmKey:'lucid',phase:'funded'}];
  const evidence='LucidPro 50K Evaluation price $140.40 List $192';
- f.agentResearch={items:[{field:'price',value:192,evidence,association:'matched',source:'https://reviews.example/lucid-trading',consultedAt:'2026-11-10T12:00:00Z'},{field:'listPrice',value:140.4,evidence,association:'matched',source:'https://reviews.example/lucid-trading',consultedAt:'2026-11-10T12:00:00Z'}]};
- s.criteria.maxPrice=140;let r=O.build(s,M,P).rows[0];a.equal(r.operational.qty,5);a.equal(r.quote.price,140.4);a.equal(r.qty,0);a.match(r.reason,/Prezzo fuori/);a.equal(r.quote.expired,true);
+ f.agentResearch={items:[{field:'price',value:192,evidence,association:'matched',source:'https://reviews.example/lucid-trading',consultedAt:at},{field:'listPrice',value:140.4,evidence,association:'matched',source:'https://reviews.example/lucid-trading',consultedAt:at}]};
+ s.criteria.maxPrice=140;let r=O.build(s,M,P).rows[0];a.equal(r.operational.qty,5);a.equal(r.quote.price,140.4);a.equal(r.qty,0);a.match(r.reason,/Prezzo fuori/);a.equal(r.quote.expired,false);
  s.criteria.maxPrice=141;r=O.build(s,M,P).rows[0];a.equal(r.qty,5);a.equal(r.confirmedQty,0);
  const parsed=F.observations({company:'Lucid Trading',plan:'Pro 50K'},{url:'https://reviews.example/lucid',sourceType:'secondary'},evidence+' One-Time Fee');a.ok(parsed.some(o=>o.field==='price'&&o.value===140.4));a.ok(parsed.some(o=>o.field==='listPrice'&&o.value===192));
 });
