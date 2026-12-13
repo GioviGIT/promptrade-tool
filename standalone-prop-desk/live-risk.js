@@ -11,8 +11,8 @@ const links={
   "tdl0": "https://tradeday.freshdesk.com/en/support/solutions/articles/103000354796-multiple-accounts",
   "tdp2": "https://tradeday.freshdesk.com/en/support/solutions/articles/103000411652",
   "xf1": "https://tradeday.freshdesk.com/en/support/solutions/articles/103000180686-what-is-a-funded-sim-account-and-what-is-a-funded-live-account-",
-  "ht0": "https://halcyontraderfunding.kb.help/halcyon-prime-reward-accounts-rewards-guide/",
-  "ht1": "https://halcyontraderfunding.kb.help/halcyon-lite-reward-accounts-rewards-guide/"
+  "ht0": "https://halcyontraderfunding.kb.help/halcyon-prime-reward-account-rewards-guide/",
+  "ht1": "https://halcyontraderfunding.kb.help/halcyon-lite-reward-account-rewards-guide/"
 ,
   "fxn":"https://futureify.com/faqs/path-to-live/futureify-live-trading-program/",
   "upa":"https://uprofit.com/zero-programs-landing",
@@ -107,7 +107,7 @@ add('fundednext','FundedNext Futures','Rapid · Flex','fn0','Regole correnti. Se
 add('rapidpro','FundedNext Futures','Rapid Pro','rd2 fn0','Rapid Pro termina dopo 5 Performance Reward. La chiusura del piano non dimostra l’invito Live. Non applico la soglia del Rapid.');
 add('futureselite','FuturesElite','Prime','fe0','Le conversioni successive richiedono 10 giornate profittevoli e un controllo.',[stop,'5|Di norma dopo 4 payout consecutivi, anche prima.',null,null,'10|Conversione progressiva di tutti i funded.','15|Sul 50K fino a 12.000 USD in riserva condizionata. Eccedenza esclusa.',null,risk]);
 add('found-phidias','Phidias','Fundamental','pp1','Resta disponibile Express to Live e 10K Drawdown.',[stop,'0|5 payout convalidati o 100.000 USD cumulati. Escluso Express to Live.','5|Due mesi e successiva approvazione.','5|Nessun nuovo Fundamental o Premium.',null,'15|Credito di drawdown fino a 750 USD per 50K attivo con saldo superiore a 50.100 USD.','20|Conversione in Live definitiva, senza facoltà di mantenere il CASH interessato.',risk]);
-add('halcyon','Halcyon Trader Funding','Prime · Lite','ha0 ht0 ht1','Possibile percorso di formazione intermedio oppure accesso diretto dopo revisione.',[null,'5|5 reward sul singolo conto, tetto di 60.000 USD o soglia cumulativa fra conti.',null,null,null,null,null,risk]);
+add('halcyon','Halcyon Trader Funding','Prime · Lite','ha0 ht0 ht1','Prime e Lite prevedono al massimo cinque reward approvati per conto. Possibile formazione intermedia o accesso diretto dopo revisione.',[null,'5|5 reward sul singolo conto, tetto di 60.000 USD o soglia cumulativa fra conti.',null,null,null,null,null,risk]);
 add('iqcapital','IQ Capital','Core · Rapid · Flex Futures','iq0','§ 4.2. La replica degli ordini non cambia il conto Sim. Il Live richiede un accordo separato. Non è una garanzia di permanenza.',[null,null,null,null,null,null,null,risk]);
 add('fff','Funded Futures Family','Prime · Standard · Max','ps pl lv','L’invito apre la fase Prestige. I 5.000 USD di profitto riguardano il successivo passaggio tecnico a Rithmic.',[null,'5|3 payout Sim approvati o 10.000 USD di payout approvati. Possibile anticipo.','5|Dopo la perdita il risk team decide fra nuova Eval ordinaria e Prestige.',null,'10|All’invito passano in transizione. Alla consegna del conto reale si chiudono anche le Eval.',null,null,risk]);
 add('found-tradeday','TradeDay','Quick Pay','ttd1 tdl0 xf1 tdp2','Fermarsi alla soglia. Il team può eccezionalmente prolungare il Sim.',[stop,'5|10.000 USD lordi per conto inclusi i prelievi, possibile accesso diretto dopo Eval.','5|3 mesi dopo perdita, poi richiesta di riammissione.',noEval,'0|Revisione separata. Gli altri Sim possono restare attivi. Massimo 5 Live.','8|Saldo trasferito secondo lo split Quick Pay. Profitti oltre la soglia persi.',null,risk]);
@@ -156,4 +156,3 @@ function assess(row,p){
 const api={criteria,profiles,lookup,assess,prefs,checked};
 if(typeof module==='object')module.exports=api;else root.LiveRisk=api;
 })(typeof window==='object'?window:globalThis);
-
