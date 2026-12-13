@@ -22,11 +22,11 @@ test('Reserve evaluation consistency and Zero funded intraday drawdown remain in
  s.wideResearch={plans:F.merge([...reserve,...zero])};const r=O.build(s,M,P);a.ok(r.rows.find(x=>x.plan==='Reserve 50K').incompatible.some(x=>x.includes('Consistency evaluation')));a.ok(r.rows.find(x=>x.plan==='Zero 50K').incompatible.some(x=>x.includes('Trailing funded')));
 });
 test('MIKI example keeps twelve saved challenges, adds five IQ and uses a three-account Elite quote to reach twenty',()=>{
- const s=structuredClone(seed);s.activePlayer='MIKI';s.firms=s.firms.filter(f=>['lucid','aqua','fundednext','blueguardian'].includes(f.id));s.accounts=[];
- for(const [key,n]of [['lucid',1],['aqua',2],['fundednext',3]])for(let i=0;i<n;i++)s.accounts.push({id:key+i,player:'MIKI',firmKey:key,phase:'funded'});
- s.accounts.push({id:'aqua-eval',player:'MIKI',firmKey:'aqua',phase:'challenge'});
- for(const [id,price]of [['lucid',126],['aqua',121.34],['fundednext',134.99]])s.firms.find(f=>f.id===id).offer={finalPrice:price,status:'pending',verifiedAt:at,source:'https://example.com/futures',proof:'50K evaluation price $'+price};
- s.weeklyChoices={MIKI:{'catalog-lucid':{qty:5},'catalog-aqua':{qty:5},'catalog-fundednext':{qty:2}}};
+ const s=structuredClone(seed);s.activePlayer='MIKI';s.firms=s.firms.filter(f=>['lucid','futureselite','fundednext','blueguardian'].includes(f.id));s.accounts=[];
+ for(const [key,n]of [['lucid',1],['futureselite',2],['fundednext',3]])for(let i=0;i<n;i++)s.accounts.push({id:key+i,player:'MIKI',firmKey:key,phase:'funded'});
+ s.accounts.push({id:'futureselite-eval',player:'MIKI',firmKey:'futureselite',phase:'challenge'});
+ for(const [id,price]of [['lucid',126],['futureselite',121.34],['fundednext',134.99]])s.firms.find(f=>f.id===id).offer={finalPrice:price,status:'pending',verifiedAt:at,source:'https://example.com/futures',proof:'50K evaluation price $'+price};
+ s.weeklyChoices={MIKI:{'catalog-lucid':{qty:5},'catalog-futureselite':{qty:5},'catalog-fundednext':{qty:2}}};
  s.wideResearch={plans:[...fixture(),{id:'iq',company:'IQ Capital',companyKey:'iqcapital',plan:'Flex Futures 50K',size:50000,targetVariant:true,observations:[{field:'price',value:139,size:50000,association:'matched',source:'https://www.iqcapital.io/pricing',sourceName:'IQ Capital Futures',consultedAt:at,evidence:'Flex Futures 50K evaluation price $139'}]}]};
  const r=O.build(s,M,P),elite=r.rows.find(x=>x.plan==='Elite 50K'&&x.qty);a.equal(r.selected,20);a.equal(r.rows.find(x=>x.companyKey==='iqcapital').qty,5);a.equal(elite.qty,3);a.equal(elite.lot.total,387.42);a.equal(r.confirmed,0);
 });
